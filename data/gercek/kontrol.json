@@ -348,7 +348,7 @@
   "yeni": 5
  },
  "ALVES": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -565,7 +565,7 @@
   "yeni": 5
  },
  "AYES": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -607,14 +607,14 @@
   "yeni": 5
  },
  "BALAT": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
   "yeni": 0
  },
  "BALSU": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -635,9 +635,11 @@
   "yeni": 5
  },
  "BASCM": {
-  "son_kontrol": "2026-11-27",
-  "durum": "hata",
-  "neden": "HTTPSConnectionPool(host='www.ekofin.net', port=443): Read timed out. (read timeout=30)"
+  "son_kontrol": "2026-12-01",
+  "durum": "tamam",
+  "tur": "sanayi",
+  "son_donem": "2026/6",
+  "yeni": 0
  },
  "BASGZ": {
   "son_kontrol": "2026-11-20",
@@ -757,7 +759,7 @@
   "yeni": 5
  },
  "BJKAS": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -820,7 +822,7 @@
   "yeni": 5
  },
  "BORSK": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -897,11 +899,11 @@
   "yeni": 5
  },
  "BTCIM": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
-  "son_donem": "2026/6",
-  "yeni": 0
+  "son_donem": "2026/9",
+  "yeni": 1
  },
  "BUCIM": {
   "son_kontrol": "2026-11-20",
@@ -1449,7 +1451,7 @@
   "yeni": 5
  },
  "EMKEL": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -1638,7 +1640,7 @@
   "yeni": 5
  },
  "FENER": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -1888,7 +1890,7 @@
   "yeni": 5
  },
  "GSRAY": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -1902,7 +1904,7 @@
   "yeni": 5
  },
  "GUNDG": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2119,7 +2121,7 @@
   "yeni": 5
  },
  "INTEK": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2161,7 +2163,7 @@
   "yeni": 5
  },
  "ISBIR": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2327,7 +2329,7 @@
   "yeni": 5
  },
  "KAYSE": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -2467,7 +2469,7 @@
   "yeni": 5
  },
  "KONTR": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2572,7 +2574,7 @@
   "yeni": 5
  },
  "KSTUR": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2605,7 +2607,7 @@
   "yeni": 5
  },
  "KUYAS": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2762,7 +2764,7 @@
   "neden": "MARMR: hasılat satırı yok; tablo biçimi tanınmadı"
  },
  "MARTI": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2776,7 +2778,7 @@
   "yeni": 5
  },
  "MAVI": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -2797,7 +2799,7 @@
   "yeni": 5
  },
  "MEGAP": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -2839,7 +2841,7 @@
   "yeni": 5
  },
  "MERKO": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -2930,7 +2932,7 @@
   "yeni": 5
  },
  "MRGYO": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3098,7 +3100,7 @@
   "yeni": 5
  },
  "ORMA": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3231,7 +3233,7 @@
   "yeni": 5
  },
  "PAPIL": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3266,7 +3268,7 @@
   "yeni": 5
  },
  "PEKGY": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3724,7 +3726,7 @@
   "yeni": 5
  },
  "SODSN": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3773,7 +3775,7 @@
   "yeni": 5
  },
  "SUMAS": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3864,7 +3866,7 @@
   "yeni": 5
  },
  "TEHOL": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -3974,7 +3976,7 @@
   "yeni": 5
  },
  "TRHOL": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -4009,7 +4011,7 @@
   "yeni": 5
  },
  "TSPOR": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/3",
@@ -4247,7 +4249,7 @@
   "yeni": 5
  },
  "YBTAS": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
@@ -4294,7 +4296,7 @@
   "yeni": 5
  },
  "YONGA": {
-  "son_kontrol": "2026-11-27",
+  "son_kontrol": "2026-12-01",
   "durum": "tamam",
   "tur": "sanayi",
   "son_donem": "2026/6",
