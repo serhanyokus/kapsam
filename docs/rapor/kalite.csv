@@ -51,7 +51,7 @@ ARENA,Arena Bilgisayar,Bilgisayar Toptancılığı,ZARAR NAKIT- BORC KUCULME
 ARFYE,Arf Bio Enerji,Elektrik Üretim,ZARAR NAKIT-
 ARMGD,Armada Gıda,Gıda,NAKIT- BORC PARASAL
 ARSAN,Arsan Holding,Tekstil Entegre,SERBEST
-ARTMS,Artemis Halı,Tekstil Entegre,PARASAL0 PARASAL FDISI KUCULME SERBEST
+ARTMS,Artemis Halı,Tekstil Entegre,PARASAL0 PARASAL FDISI KUCULME SERBEST PAHALI
 ARZUM,Arzum Ev Aletleri,Dayanıklı Tüketim,ZARAR PARASAL0 KUCULME
 ASELS,Aselsan,Savunma,SERBEST
 ASGYO,Asce GYO,GYO,NAKIT- KUCULME
@@ -204,7 +204,7 @@ EMPAE,Empa Elektronik,Teknoloji,NAKIT- PAHALI
 ENDAE,Enda Enerji,Elektrik Üretim,ZARAR KUCULME
 ENERY,Enerya Enerji,Elektrik - Doğalgaz Dağıtım,PAHALI
 ENJSA,Enerjisa Enerji,Elektrik - Doğalgaz Dağıtım,KUCULME
-ENKAI,Enka İnşaat,İnşaat- Taahhüt,
+ENKAI,Enka İnşaat,İnşaat- Taahhüt,HABER-
 ENPRA,Enpara,Bankacılık,PAHALI
 ENSRI,Ensari Deri,Deri Giyim,ZARAR PARASAL0 NAKIT- BORC KUCULME
 ENTRA,Ic Enterra Yenilenebilir,Elektrik Üretim,ZARAR PARASAL0 PARASAL KUCULME
@@ -248,7 +248,7 @@ GIPTA,Gıpta,Kırtasiye,ZARAR NAKIT- KUCULME
 GLBMD,Global Menkul Değerler,Aracı Kurumlar,ZARAR KUCULME
 GLCVY,Gelecek Varlık Yön.,Varlık Yönetim,
 GLRMK,Gülermak Ağır Sanayi,İnşaat- Taahhüt,NAKIT-
-GLRYH,Güler Yatırım Holding,Holdingler,KUCULME PAHALI
+GLRYH,Güler Yatırım Holding,Holdingler,KUCULME
 GLYHO,Global Yatırım Holding,Holdingler,BORC
 GMTAS,Gimat Mağazacılık,Perakande - Ticaret,ZARAR NAKIT- KUCULME
 GOKNR,Göknur Gıda,Gıda,KUCULME
@@ -491,7 +491,7 @@ RTALB,RTA laboratuvarlari,Sağlık ve İlaç,ZARAR PARASAL0 SERBEST
 RUBNS,Rubenis Tekstil,Tekstil Entegre,NAKIT-
 RUZYE,Ruzy Madencilik ve Enerji,Madencilik,ZARAR KUCULME SERBEST
 RYGYO,Reysaş GYO,GYO,NAKIT- FDISI KUCULME
-RYSAS,Reysaş Taşımacılık,Ulaştırma-Lojistik,NAKIT- PARASAL KUCULME HABER-
+RYSAS,Reysaş Taşımacılık,Ulaştırma-Lojistik,NAKIT- PARASAL KUCULME
 SAFKR,Safkar Ege Soğutmacılık,Dayanıklı Tüketim,
 SAHOL,Sabancı Holding,Holdingler,KUCULME SERBEST
 SAMAT,Saray Matbaacılık,Kağıt Ürünleri,PARASAL0 PARASAL NAKIT
@@ -503,7 +503,7 @@ SARKY,Sarkuysan,İnşaat Malzemeleri,NAKIT- PARASAL PAHALI
 SASA,Sasa Polyester Sanayi A.Ş.,Endüstriyel Tekstil,ZARAR PARASAL0 NAKIT- BORC
 SAYAS,Say Yenilenebilir Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,
 SDTTR,SDT Uzay,Savunma,ZARAR BORC KUCULME SERBEST
-SEGMN,Seğmen Gıda,Gıda,KUCULME
+SEGMN,Seğmen Gıda,Gıda,KUCULME PAHALI
 SEGYO,Şeker GYO,GYO,ZARAR PARASAL0 NAKIT-
 SEKUR,Sekuro Plastik,Kimyasal Ürün,ZARAR NAKIT- KUCULME
 SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME HABER-
@@ -538,7 +538,7 @@ TABGD,Tab Gıda,Gıda,KUCULME
 TARKM,Tarkim,Tarım Kimyasalları,SERBEST PAHALI
 TATEN,Tatlıpınar Enerji,Elektrik Üretim,ZARAR
 TATGD,Tat Gıda,Gıda,PARASAL0 PARASAL KUCULME
-TAVHL,TAV Holding,Havayolları ve Hizm.,PAHALI
+TAVHL,TAV Holding,Havayolları ve Hizm.,PAHALI HABER-
 TBORG,Tuborg,Meşrubat / İçecek,KUCULME
 TCELL,Turkcell,İletişim,PARASAL KUCULME
 TCKRC,Kıraç Galvaniz,Diğer,NAKIT SERBEST
@@ -548,14 +548,14 @@ TEKTU,Tek-Art Turizm,Turizm,ZARAR PARASAL0 NAKIT-
 TEZOL,Europap Tezol,Kağıt Ürünleri,ZARAR KUCULME
 TGSAS,TGS Dış Ticaret,Pazarlama,NAKIT
 THYAO,Türk Hava Yolları,Havayolları ve Hizm.,BORC FDISI
-TKFEN,Tekfen Holding,İnşaat- Taahhüt,ZARAR PARASAL0 KUCULME HABER-
+TKFEN,Tekfen Holding,İnşaat- Taahhüt,ZARAR PARASAL0 KUCULME
 TKNKA,Teknika Plastik,Petrol,ZARAR PARASAL0 PARASAL KUCULME
 TKNSA,Teknosa İç ve Dış Tic.,Perakande - Ticaret,ZARAR PARASAL0 BORC KUCULME
 TLMAN,Trabzon Liman İşletmeciliği,Ulaştırma-Lojistik,ZARAR NAKIT- KUCULME
 TMPOL,TE-MAPOL Polimer Plastik,Kimyasal Ürün,ZARAR PARASAL0 NAKIT-
 TMSN,Tümosan Motor ve Traktör,Otomotiv,ZARAR PARASAL0 KUCULME
 TNZTP,Tapdi Oksijen,Sağlık ve İlaç,NAKIT- KUCULME
-TOASO,Tofaş Fabrika,Otomotiv,NAKIT- FDISI
+TOASO,Tofaş Fabrika,Otomotiv,NAKIT- FDISI HABER-
 TRALT,Türk Altın,Madencilik,SERBEST
 TRCAS,Turcas Holding,Petrol,NAKIT-
 TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,SERBEST
@@ -605,7 +605,7 @@ YEOTK,YEO Teknoloji,İnşaat- Taahhüt,
 YESIL,Yeşil Yatırım Holding,Holdingler,ZARAR
 YGGYO,Yeni Gimat GYO,GYO,KUCULME PAHALI
 YIGIT,Yiğit Akü,Otomotiv Parçası,KUCULME SERBEST
-YKBNK,Yapı Kredi Bankası,Bankacılık,
+YKBNK,Yapı Kredi Bankası,Bankacılık,HABER-
 YKSLN,Yükselen Çelik,Demir-Çelik Temel,ZARAR
 YONGA,Yonga Mobilya Sanayi,Mobilya,ZARAR PARASAL0 KUCULME
 YUNSA,Yünsa,Tekstil Entegre,
