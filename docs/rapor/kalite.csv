@@ -1,8 +1,8 @@
 ,ad,sektor,bayraklar
 A1CAP,A1 Capital,Aracı Kurumlar,KUCULME
-A1YEN,Kartal Yenilenebili Enerji,Elektrik Üretim,NAKIT- KUCULME
+A1YEN,A1 Yenilenebilir Enerji A.Ş.,Elektrik Üretim,NAKIT- KUCULME
 AAGYO,Ağaoğlu GYO,GYO,PARASAL0 PARASAL KUCULME
-ACSEL,Acıselsan Acıpayam Selüloz,Kimyasal Ürün,PARASAL0 PARASAL PAHALI
+ACSEL,Acıselsan Acıpayam Selüloz,Kimyasal Ürün,PARASAL0 PARASAL
 ADEL,Adel Kalemcilik,Kırtasiye,ZARAR PARASAL0 BORC
 ADESE,Adese AVM,GYO,ZARAR
 ADGYO,Adra GYO,GYO,ZARAR PARASAL0 KUCULME
@@ -24,7 +24,7 @@ AKGRT,Aksigorta,Sigorta,
 AKHAN,Akhan Un,Gıda,ZARAR PARASAL0 NAKIT- BORC PARASAL
 AKMGY,Akmerkez GYO,GYO,KUCULME PAHALI
 AKSA,Aksa,Endüstriyel Tekstil,PARASAL0 PARASAL
-AKSEN,Aksa Enerji,Elektrik Üretim,BORC KUCULME SERBEST PAHALI
+AKSEN,Aksa Enerji,Elektrik Üretim,BORC KUCULME SERBEST PAHALI HABER-
 AKSGY,Akis GYO,GYO,KUCULME
 AKSUE,Aksu Enerji,Elektrik Üretim,NAKIT- KUCULME PAHALI
 AKYHO,Akdeniz Yatırım Holding,Holdingler,ZARAR KUCULME
@@ -276,7 +276,7 @@ HKTM,Hidropar,Endüstriyel Makine -Teçhizat Üretim,ZARAR BORC KUCULME SERBEST
 HLGYO,Halk GYO,GYO,NAKIT- KUCULME
 HOROZ,Horoz Lojistik,Ulaştırma-Lojistik,ZARAR PARASAL0 BORC
 HRKET,Hareket Proje,Endüstriyel Makine -Teçhizat Üretim,ZARAR PARASAL0 PARASAL
-HTTBT,Hitit Bilgisayar,Teknoloji,SERBEST
+HTTBT,Hitit Bilgisayar,Teknoloji,SERBEST PAHALI
 HUBVC,Hub Girişim Ser. Y.O.,Yatırım Ortaklıkları,ZARAR NAKIT-
 HUNER,Hun Enerji,Elektrik Üretim,ZARAR KUCULME SERBEST
 HURGZ,Hürriyet,Medya,ZARAR KUCULME SERBEST
@@ -430,7 +430,7 @@ OBASE,Obase Bilgisayar Danışmanlık,Teknoloji,ZARAR PARASAL0 KUCULME SERBEST
 ODAS,Odaş Elektrik Üretim,Elektrik Üretim,ZARAR NAKIT- KUCULME
 ODINE,Odine Solutions,Teknoloji,ZARAR SERBEST
 OFSYM,Ofis Yem,Gıda,NAKIT- KUCULME
-ONCSM,Oncosem,Sağlık ve İlaç,PAHALI
+ONCSM,Oncosem,Sağlık ve İlaç,
 ONRYT,Onur Yüksek Teknoloji,Savunma,ZARAR NAKIT- KUCULME
 ORCAY,Ortaköy Çay Sanayi,Meşrubat / İçecek,ZARAR PARASAL0 NAKIT- BORC PARASAL
 ORGE,ORGE Enerji Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,
@@ -455,7 +455,7 @@ PAHOL,Pasifik Holding,Holdingler,ZARAR PARASAL0 NAKIT- KUCULME
 PAMEL,Pamel Yenilenebilir Elekt.,Elektrik Üretim,ZARAR PARASAL0 NAKIT- KUCULME
 PAPIL,Papilon Savunma,Teknoloji,ZARAR KUCULME SERBEST
 PARSN,Parsan,Otomotiv Parçası,ZARAR BORC SERBEST
-PASEU,Pasifik Eurasia,Ulaştırma-Lojistik,NAKIT- BORC FDISI KUCULME
+PASEU,Pasifik Eurasia,Ulaştırma-Lojistik,NAKIT- BORC FDISI KUCULME PAHALI
 PATEK,Pasifik Teknoloji,Teknoloji,ZARAR NAKIT- KUCULME
 PCILT,PC İletişim ve Medya,Medya,KUCULME
 PEKGY,Peker GYO,GYO,NAKIT- BORC KUCULME
@@ -506,7 +506,7 @@ SDTTR,SDT Uzay,Savunma,ZARAR BORC KUCULME SERBEST
 SEGMN,Seğmen Gıda,Gıda,KUCULME PAHALI
 SEGYO,Şeker GYO,GYO,ZARAR PARASAL0 NAKIT-
 SEKUR,Sekuro Plastik,Kimyasal Ürün,ZARAR NAKIT- KUCULME
-SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME HABER-
+SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME
 SELVA,Selva Gıda,Gıda,ZARAR PARASAL0 NAKIT- BORC KUCULME
 SERNT,Seranit Granit,İnşaat Malzemeleri,ZARAR BORC KUCULME
 SEYKM,Seyitler Kimya,Kimyasal Ürün,PAHALI
@@ -538,7 +538,7 @@ TABGD,Tab Gıda,Gıda,KUCULME
 TARKM,Tarkim,Tarım Kimyasalları,SERBEST PAHALI
 TATEN,Tatlıpınar Enerji,Elektrik Üretim,ZARAR
 TATGD,Tat Gıda,Gıda,PARASAL0 PARASAL KUCULME
-TAVHL,TAV Holding,Havayolları ve Hizm.,PAHALI HABER-
+TAVHL,TAV Holding,Havayolları ve Hizm.,PAHALI
 TBORG,Tuborg,Meşrubat / İçecek,KUCULME
 TCELL,Turkcell,İletişim,PARASAL KUCULME
 TCKRC,Kıraç Galvaniz,Diğer,NAKIT SERBEST
@@ -555,7 +555,7 @@ TLMAN,Trabzon Liman İşletmeciliği,Ulaştırma-Lojistik,ZARAR NAKIT- KUCULME
 TMPOL,TE-MAPOL Polimer Plastik,Kimyasal Ürün,ZARAR PARASAL0 NAKIT-
 TMSN,Tümosan Motor ve Traktör,Otomotiv,ZARAR PARASAL0 KUCULME
 TNZTP,Tapdi Oksijen,Sağlık ve İlaç,NAKIT- KUCULME
-TOASO,Tofaş Fabrika,Otomotiv,NAKIT- FDISI HABER-
+TOASO,Tofaş Fabrika,Otomotiv,NAKIT- FDISI
 TRALT,Türk Altın,Madencilik,SERBEST
 TRCAS,Turcas Holding,Petrol,NAKIT-
 TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,SERBEST
@@ -605,7 +605,7 @@ YEOTK,YEO Teknoloji,İnşaat- Taahhüt,
 YESIL,Yeşil Yatırım Holding,Holdingler,ZARAR
 YGGYO,Yeni Gimat GYO,GYO,KUCULME PAHALI
 YIGIT,Yiğit Akü,Otomotiv Parçası,KUCULME SERBEST
-YKBNK,Yapı Kredi Bankası,Bankacılık,HABER-
+YKBNK,Yapı Kredi Bankası,Bankacılık,
 YKSLN,Yükselen Çelik,Demir-Çelik Temel,ZARAR
 YONGA,Yonga Mobilya Sanayi,Mobilya,ZARAR PARASAL0 KUCULME
 YUNSA,Yünsa,Tekstil Entegre,
