@@ -1031,7 +1031,13 @@ def step_screen(p: Paths, st: Status, universe_df: pd.DataFrame | None = None,
             st.ok("kiyas", f"{int((kd['grup'] == 'Faizi geçiyor').sum())} şirket faizi, {int((kd['grup'] == 'Enflasyonu geçiyor').sum())} enflasyonu geçiyor")
         except Exception as e:  # noqa: BLE001
             st.fail("kiyas", e)
-        perf_html = ""
+        perf_html, nav, olay_html, ol = "", None, "", {}
+        try:                                                  # haber başlıklarından şirket olayları (temettü, bedelsiz, geri alım…)
+            from . import ozet
+            ol = ozet.olaylar(gd_now or {})
+            olay_html = ozet.olay_section(ol)
+        except Exception as e:  # noqa: BLE001
+            st.fail("olaylar", e)
         try:                                                  # model portföyün ileriye dönük gerçekleşen performansı
             from . import oranlar, portfoy_takip
             pxs = {t: float(v) for t, v in pd.to_numeric(sc.get("fiyat"), errors="coerce").items() if pd.notna(v)}
@@ -1044,14 +1050,23 @@ def step_screen(p: Paths, st: Status, universe_df: pd.DataFrame | None = None,
         except Exception as e:  # noqa: BLE001
             st.fail("portfoy_takip", e)
         (p.out / "siniflar.html").write_text(theme.restyle(siniflar.page(sc, st.started, deger.changes_section(ch), infl, gd_now, ch,
-                                                                         perf_html + kiyas_html), "siniflar.html", "",
+                                                                         perf_html + kiyas_html + olay_html), "siniflar.html", "",
                                                            "tr", "siniflar.html"), encoding="utf-8")
         (p.out / "deger.html").write_text("<!doctype html><meta charset='utf-8'><meta http-equiv='refresh' content='0;url=siniflar.html'>"
                                           "<a href='siniflar.html'>Seviyeler ve değerleme</a>", encoding="utf-8")
-        cols = ["ad", "sektor", "seviye", "gerekce", "fiyat", "deger", "potansiyel", "hedef_12a", "guven", "azaltma", "bayraklar", "yontem",
+        cols = ["ad", "sektor", "seviye", "gerekce", "fiyat", "deger", "deger_kotu", "deger_iyi", "potansiyel", "hedef_12a", "guven", "azaltma", "bayraklar", "yontem",
                 "deger_not", "islem_hacmi_tl", "karantina", "kural"]
         sc[[c for c in cols if c in sc]].to_csv(p.out / "siniflar.csv")
         siniflar.model_portfolio(sc).to_csv(p.out / "model_portfoy.csv")
+        try:                                                  # günlük özet: dosya + iş özeti + (tanımlıysa) Telegram/e-posta
+            from . import kiyas as _ky, ozet
+            text = ozet.metin(sc, ch, siniflar.model_portfolio(sc), nav, _ky.esikler(p.root), ol,
+                              pd.Timestamp.now(tz="Europe/Istanbul").strftime("%Y-%m-%d"))
+            ozet.yaz(p.out, text)
+            sent = ozet.gonder(text)
+            st.ok("ozet", "günlük özet yazıldı" + (f"; gönderildi: {', '.join(sent)}" if sent else "; gönderim kanalı tanımlı değil"))
+        except Exception as e:  # noqa: BLE001
+            st.fail("ozet", e)
     else:                                                     # herkese açık sürüm: yalnızca nötr kalite bayrakları (seviye/öneri yok)
         try:
             from . import gundem as _gdp, siniflar

@@ -46,6 +46,7 @@ def _f(v) -> float:
         return np.nan
 
 
+SENARYO = {"aosm": 0.015, "marj": 0.15, "roe": 0.03}   # kötümser/iyimser senaryo farkları
 FIN_YIL = 3                  # banka/sigorta: bugünkü reel ÖK kârlılığının kalıcı düzeye yaklaşma süresi (yıl)
 
 
@@ -81,7 +82,7 @@ def _cpi_today_factor(root: Path, base: pd.Period, cpi_q: pd.Series) -> tuple[fl
 def value_one(t: str, a, price: float, mcap: float, beta: float, k_today: float, infl: float, sector_margin: float = np.nan,
               sector: str = "", erp: float = ERP) -> dict:
     out = {"fiyat": price, "deger": np.nan, "potansiyel": np.nan, "hedef_12a": np.nan, "yontem": "", "aosm_reel": np.nan,
-           "buyume": np.nan, "marj": np.nan, "tv_payi": np.nan, "guven": "", "deger_not": ""}
+           "buyume": np.nan, "marj": np.nan, "tv_payi": np.nan, "guven": "", "deger_not": "", "deger_kotu": np.nan, "deger_iyi": np.nan}
     if not (price > 0 and mcap > 0):
         out["deger_not"] = "fiyat veya piyasa değeri yok"
         return out
@@ -107,6 +108,8 @@ def value_one(t: str, a, price: float, mcap: float, beta: float, k_today: float,
         roe = (1 + roe_nom) / (1 + pi) - 1
         g = FIN_G_REAL
         pb = fin_pb(roe, coe_real, g)
+        out["deger_kotu"] = fin_pb(roe - SENARYO["roe"], coe_real + SENARYO["aosm"], g) * eq / shares
+        out["deger_iyi"] = fin_pb(roe + SENARYO["roe"], max(coe_real - SENARYO["aosm"], g + 0.01), g) * eq / shares
         out.update(deger=pb * eq / shares, aosm_reel=coe_real, buyume=g, marj=roe,
                    deger_not=f"reel ÖK kârlılığı %{roe*100:.0f} (nominal %{roe_nom*100:.0f}, beklenen enflasyon %{pi*100:.1f}); "
                              f"{FIN_YIL} yılda kalıcı düzeye yaklaşır, PD/DD {pb:.2f}")
@@ -162,6 +165,13 @@ def value_one(t: str, a, price: float, mcap: float, beta: float, k_today: float,
             out["deger_not"] = str(e)[:80]
             return out
         out.update(deger=r["per_share"] * k_today, aosm_reel=w, buyume=g0, marj=mt, tv_payi=r["tv_share"])
+        for ad, dw, gm, mm in (("deger_kotu", SENARYO["aosm"], 0.5, 1 - SENARYO["marj"]), ("deger_iyi", -SENARYO["aosm"], 1.5, 1 + SENARYO["marj"])):
+            try:                                              # senaryo: AOSM ±, büyüme ×0,5/×1,5, hedef marj ±%15
+                rr = val.dcf(replace(inp, real_wacc=float(np.clip(w + dw, WACC_MIN - 0.02, WACC_MAX + 0.02)),
+                                     growth_high=float(np.clip(g0 * gm, G_MIN, G_MAX)), ebit_margin=float(np.clip(mt * mm, 0.0, MARGIN_MAX))))
+                out[ad] = rr["per_share"] * k_today
+            except ValueError:
+                pass
         weak = []
         if "holding" in (sector or "").lower() or "gayrimenkul" in (sector or "").lower():
             weak.append("holding/GYO: İNA yerine NAV uygun")

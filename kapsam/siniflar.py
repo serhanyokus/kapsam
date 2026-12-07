@@ -181,7 +181,9 @@ def gerekce(r: pd.Series, fl: list[str], sinif: str, sektor_fk: float = np.nan) 
     dv = _f(r.get("deger"))
     hab = str(r.get("haber_ozet") or "")
     hab = f" Gündem: {hab}." if hab and hab != "nan" else ""
-    ina = (f"İNA değeri {_tl(dv)} TL, fiyat {_tl(r.get('fiyat'))} TL, potansiyel {_pct(pot)} (güven: {guv})"
+    lo_, hi_ = _f(r.get("deger_kotu")), _f(r.get("deger_iyi"))
+    rng = f", senaryo aralığı {_tl(min(lo_, hi_))}–{_tl(max(lo_, hi_))} TL" if pd.notna(lo_) and pd.notna(hi_) else ""
+    ina = (f"İNA değeri {_tl(dv)} TL{rng}, fiyat {_tl(r.get('fiyat'))} TL, potansiyel {_pct(pot)} (güven: {guv})"
            if pd.notna(dv) else f"İNA değeri hesaplanamadı ({r.get('deger_not') or 'veri yok'})")
     q = ("kalite bayrağı yok" if not [f for f in fl if f not in ("INA-", "INA0", "PAHALI", "HABER-")]
          else "kalite sorunları: " + ", ".join(ACIKLAMA[f] for f in fl if f not in ("INA-", "INA0", "PAHALI", "HABER-")))
@@ -257,7 +259,8 @@ def build(sc: pd.DataFrame, al_esik: float = 0.15) -> pd.DataFrame:
 
 
 COLS = [("seviye", "Seviye", "t"), ("ad", "Şirket", "t"), ("gerekce", "Gerekçe (her iş günü yeniden yazılır)", "t"),
-        ("fiyat", "Fiyat (TL)", "n"), ("deger", "İNA değeri (TL)", "n"), ("potansiyel", "Potansiyel", "p"), ("hedef_12a", "12 ay hedef (TL)", "n"),
+        ("fiyat", "Fiyat (TL)", "n"), ("deger", "İNA değeri (TL)", "n"), ("deger_kotu", "Kötümser (TL)", "n"), ("deger_iyi", "İyimser (TL)", "n"),
+        ("potansiyel", "Potansiyel", "p"), ("hedef_12a", "12 ay hedef (TL)", "n"),
         ("guven", "İNA güveni", "t"), ("azaltma", "Azaltma oranı", "p"), ("bayraklar", "Bayraklar", "t"), ("sektor", "Sektör", "t"),
         ("fk_ttm", "F/K", "x"), ("pd_dd", "PD/DD", "x"), ("ozkaynak_karliligi_yillik", "Temel ÖK kârlılığı", "p"),
         ("parasal_kazanc_net_kar_ytd", "Parasal / net kâr", "p"), ("nakit_donusumu", "İşl. NA / net kâr", "n"),
@@ -449,7 +452,7 @@ hepsi birden sağlanmalıdır: İNA değeri fiyatın altında kalan bir hisse AL
 içermez. 12 ay hedef = İNA değeri × (1 + son 12 ay TÜFE {_pct(infl)}). {e(stamp[:16].replace('T', ' '))} UTC.</div>
 <div class="kpis">{tiles}</div>
 <p class="muted">{badge('VERİ YOK')} {int(counts.get('Veri Eksik', 0))} şirket · <a href='#degisenler'>Seviye değişenler</a> ·
-<a href='#yorum'>Günün yorumu</a> · <a href='#gundem'>Gündem</a> · <a href='#model-portfoy'>Model portföy</a> · <a href='#performans'>Portföy performansı</a> · <a href='#kiyas'>Faiz/enflasyon/kurum</a> ·
+<a href='#yorum'>Günün yorumu</a> · <a href='#gundem'>Gündem</a> · <a href='#model-portfoy'>Model portföy</a> · <a href='#performans'>Portföy performansı</a> · <a href='#kiyas'>Faiz/enflasyon/kurum</a> · <a href='#olaylar'>Şirket olayları</a> ·
 <a href='#potansiyel'>En yüksek potansiyel</a> · <a href='#veri-yok'>Veri yok listesi</a></p>
 <input id="q" placeholder="Kod, şirket ya da seviye ara (tüm tablolarda)" oninput="f()">
 {yorum(df, gdict, ch, infl)}
