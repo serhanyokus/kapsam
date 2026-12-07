@@ -23,7 +23,7 @@ ARAMA = {
     "politika_faizi": {"grup": ["politika faiz", "faiz oran", "açık piyasa", "repo"],
                        "seri": [["bir hafta", "repo", "faiz"], ["politika faiz"], ["1 hafta", "repo", "faiz"]]},
     "enflasyon_beklentisi_12a": {"grup": ["piyasa katılımcıları", "beklenti anketi", "market participants"],
-                                 "seri": [["12 ay sonra", "tüfe"], ["12 ay sonra", "enflasyon"], ["12 ay", "yıllık", "tüfe"]]},
+                                 "seri": [["12 ay sonra", "tüfe"], ["12 ay sonra", "enflasyon"], ["12 ay", "yıllık", "tüfe"], ["12 ay sonra", "yıllık"]]},
 }
 HABER = {
     "politika_faizi": ("TCMB politika faizi", re.compile(r"politika faiz\w*\D{0,40}?(?:yüzde|%)\s*(\d{1,2}(?:[.,]\d{1,2})?)", re.I)),
@@ -72,8 +72,11 @@ def _evds(client, key: str, cache: dict, debug: dict | None = None) -> tuple[flo
         cands = [g for g in groups if any(w in norm(g.get("DATAGROUP_NAME", "")) or w in norm(g.get("DATAGROUP_NAME_ENG", "")) for w in gw)]
         if debug is not None:
             debug[key] = {"grup_sayisi": len(groups), "aday": [f"{g.get('DATAGROUP_CODE')}: {g.get('DATAGROUP_NAME')}" for g in cands[:8]]}
-        for g in cands[:8]:
-            for s_ in client._meta(f"serieList/type=json&code={g.get('DATAGROUP_CODE')}"):
+        for gi, g in enumerate(cands[:8]):
+            sl = client._meta(f"serieList/type=json&code={g.get('DATAGROUP_CODE')}")
+            if debug is not None and gi < 3:
+                debug[key].setdefault("seriler", {})[str(g.get("DATAGROUP_CODE"))] = [f"{x.get('SERIE_CODE')}: {x.get('SERIE_NAME')}" for x in sl[:15]]
+            for s_ in sl:
                 name = norm(s_.get("SERIE_NAME", ""))
                 if any(all(norm(w) in name for w in ws) for ws in spec["seri"]):
                     code = s_.get("SERIE_CODE")
