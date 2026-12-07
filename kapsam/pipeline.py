@@ -184,7 +184,7 @@ def screen(folder: str | Path, cpi: pd.Series, fx: pd.Series, prices: dict[str, 
                         row["fiyatlanan_faaliyet_marji"] = _val.implied_margin(mcap + nd, replace(inp, net_debt=nd))
                     except (ValueError, KeyError) as e:
                         notes.append(f"değerleme: {e}")
-            row.update(_quality(a, reps, cpi, p, item, kind))
+            row.update(_quality(a, reps, cpi, p, item, kind, fx))
             row["not"] = "; ".join(notes)
             rows[t] = row
         except Exception as e:  # noqa: BLE001
@@ -192,12 +192,12 @@ def screen(folder: str | Path, cpi: pd.Series, fx: pd.Series, prices: dict[str, 
     return pd.DataFrame(rows).T.replace([np.inf, -np.inf], np.nan)
 
 
-def _quality(a: "Analysis", reps: list, cpi: pd.Series, p: pd.Period, item: str, kind: str) -> dict:
+def _quality(a: "Analysis", reps: list, cpi: pd.Series, p: pd.Period, item: str, kind: str, fx: pd.Series | None = None) -> dict:
     """Kâr kalitesi, nakit üretimi ve bilanço göstergeleri (son 12 ay, baz tarih TL'si; mn TL).
     İşletme nakit akışı − yatırım harcaması serbest nakit akışı (FCFF) değildir; kaba göstergedir."""
     nan = float("nan")
     out = {k: nan for k in ("net_kar_ana_ttm_mn", "isletme_na_ttm_mn", "capex_ttm_mn", "serbest_nakit_ttm_mn", "nakit_donusumu",
-                            "faaliyet_disi_pay", "net_borc_mn", "net_borc_favok", "reel_hasilat_9a")}
+                            "faaliyet_disi_pay", "net_borc_mn", "net_borc_favok", "reel_hasilat_9a", "usd_hasilat_9a")}
 
     def ttm(k):
         try:
@@ -227,4 +227,6 @@ def _quality(a: "Analysis", reps: list, cpi: pd.Series, p: pd.Period, item: str,
             x, y = cur[0].values[p].get("revenue", nan), prev[0].values[p - 4].get("revenue", nan)
             if pd.notna(x) and pd.notna(y) and y > 0:
                 out["reel_hasilat_9a"] = x / (y * cpi[p] / cpi[p - 4]) - 1
+                if fx is not None and p in fx.index and (p - 4) in fx.index and fx[p] > 0 and fx[p - 4] > 0:
+                    out["usd_hasilat_9a"] = (x / fx[p]) / (y / fx[p - 4]) - 1   # dolar bazlı büyüme (dönem sonu kur)
     return out

@@ -6,7 +6,7 @@ Sanayi şirketleri: reel FCFF İNA (valuation.dcf). Girdiler son 12 ay TMS 29 d�
   - reel AOSM: özkaynak maliyeti (reel risksiz %4 + beta × %6) ile vergi sonrası reel borç maliyetinin (%6) ağırlıklı ortalaması, %8–%16
   - net borç: son bilanço; azınlık payı: toplam özkaynak × (1 − ana ortaklık kârı / toplam kâr)
   - değer baz tarih TL'sinden bugünün TL'sine son aylık TÜFE ile taşınır
-Banka ve sigorta: kalıntı gelir (gerekçeli PD/DD) = (reel ÖK kârlılığı − %2) / (reel özkaynak maliyeti − %2), 0,3–4 aralığı;
+Banka ve sigorta: çok aşamalı kalıntı gelir; reel ÖK kârlılığı 3 yılda kalıcı düzeye (özkaynak maliyeti + bugünkü fazlanın yarısı) yaklaşır, PD/DD 0,3–4 aralığı;
   reel ÖK kârlılığı = (1 + nominal) / (1 + 12 ay sonrası beklenen TÜFE, TCMB anketi) − 1 — sanayi İNA ile aynı reel çerçeve.
 Potansiyeli %100'ün üstündeki değerler "düşük güven" sayılır.
 12 aylık nominal hedef = bugünkü değer × (1 + son 12 ay TÜFE): fiyatın değere 12 ayda yakınsadığı varsayımı.
@@ -44,6 +44,24 @@ def _f(v) -> float:
         return v if np.isfinite(v) else np.nan
     except (TypeError, ValueError):
         return np.nan
+
+
+FIN_YIL = 3                  # banka/sigorta: bugünkü reel ÖK kârlılığının kalıcı düzeye yaklaşma süresi (yıl)
+
+
+def fin_pb(roe0: float, coe: float, g: float = FIN_G_REAL, years: int = FIN_YIL) -> float:
+    """Çok aşamalı kalıntı gelir: reel ÖK kârlılığı `years` yılda kalıcı düzeye (L) doğrusal yaklaşır.
+    L = özkaynak maliyeti + bugünkü fazlanın yarısı (fazla yoksa özkaynak maliyeti: uzun vadede değer yaratmaz, yıkmaz da).
+    Dezenflasyon döneminde bankaların son 12 ay kârlılığı geçici olarak düşük kalabildiği için tek aşamalı Gordon yerine kullanılır."""
+    L = coe + 0.5 * max(roe0 - coe, 0.0)
+    b, pv = 1.0, 0.0
+    for t in range(1, years + 1):
+        r = roe0 + (L - roe0) * t / years
+        pv += (r - coe) * b / (1 + coe) ** t
+        b *= 1 + g
+    if coe > g:
+        pv += (L - coe) * b / (coe - g) / (1 + coe) ** years
+    return float(np.clip(1.0 + pv, 0.3, 4.0))
 
 
 def _cpi_today_factor(root: Path, base: pd.Period, cpi_q: pd.Series) -> tuple[float, float]:
@@ -88,9 +106,12 @@ def value_one(t: str, a, price: float, mcap: float, beta: float, k_today: float,
         pi = BEKLENEN_ENF if pd.notna(BEKLENEN_ENF) else (infl if pd.notna(infl) else UZUN_ENF)
         roe = (1 + roe_nom) / (1 + pi) - 1
         g = FIN_G_REAL
-        pb = float(np.clip((roe - g) / (coe_real - g), 0.3, 4.0))
+        pb = fin_pb(roe, coe_real, g)
         out.update(deger=pb * eq / shares, aosm_reel=coe_real, buyume=g, marj=roe,
-                   deger_not=f"reel ÖK kârlılığı %{roe*100:.0f} (nominal %{roe_nom*100:.0f}, beklenen enflasyon %{pi*100:.1f})")
+                   deger_not=f"reel ÖK kârlılığı %{roe*100:.0f} (nominal %{roe_nom*100:.0f}, beklenen enflasyon %{pi*100:.1f}); "
+                             f"{FIN_YIL} yılda kalıcı düzeye yaklaşır, PD/DD {pb:.2f}")
+        if roe < coe_real - 0.05:                             # değer, kârlılığın normalleşmesi varsayımına dayanıyor
+            out["_orta"] = True
     else:
         out["yontem"] = "reel FCFF İNA"
         try:
@@ -167,8 +188,9 @@ def value_one(t: str, a, price: float, mcap: float, beta: float, k_today: float,
         elif abs(p) > 1:
             out["guven"] = "orta"
         else:
-            out["guven"] = "yüksek"
+            out["guven"] = "orta" if out.get("_orta") else "yüksek"
     out.pop("_zayif", None)
+    out.pop("_orta", None)
     return out
 
 
@@ -331,7 +353,7 @@ model şirketi iyi temsil etmiyor olabilir. 12 ay hedef = bugünkü değer × (1
 büyümesi, %0–%15 aralığında, 5 yıl sonra %2'ye iner; marj son 12 ay esas faaliyet marjından 10 yılda şirket ve sektör medyanının ortasına yaklaşır;
 reel AOSM = özkaynak maliyeti (%{RF_REAL*100:.0f} + beta × %{ERP*100:.0f}) ile vergi sonrası reel borç maliyeti (%{KD_REAL*100:.0f}) ağırlıklı ortalaması
 (%{WACC_MIN*100:.0f}–%{WACC_MAX*100:.0f}); net borç ve azınlık payı düşülür; değer son aylık TÜFE ile bugünün TL'sine taşınır.
-Banka ve sigorta: gerekçeli PD/DD = (ÖK kârlılığı − %{UZUN_ENF*100:.0f}) / (özkaynak maliyeti − %{UZUN_ENF*100:.0f}), 0,3–4 aralığı; %{UZUN_ENF*100:.0f} uzun vadeli enflasyon varsayımı.
+Banka ve sigorta: çok aşamalı kalıntı gelir; reel ÖK kârlılığı 3 yılda kalıcı düzeye yaklaşır, PD/DD 0,3–4 aralığı.
 Azaltma oranı (yalnızca AZALT/SAT): %25 taban, her ağır bayrak +%25, 2'yi aşan her hafif bayrak +%10, potansiyel −%20'nin altındaysa +%15, en fazla %75; SAT %100.</p>
 {SORT_JS}</body></html>"""
     return badgify(body)

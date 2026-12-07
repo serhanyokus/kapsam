@@ -564,6 +564,11 @@ def step_oran_kurum(p: Paths, st: Status, universe_df: pd.DataFrame | None) -> N
             raise RuntimeError("hisse listesi yok")
         px = {k: v for k, v in zip(universe_df["kod"], pd.to_numeric(universe_df.get("kapanis"), errors="coerce")) if pd.notna(v)}
         r = kurumlar.guncelle(p.root, universe_df, px)
+        try:
+            kods = sorted(set(pd.read_csv(p.root.joinpath(*kurumlar.KAYIT))["kod"].dropna()))
+            kurumlar.bolunmeler(p.root, kods)
+        except Exception as e:  # noqa: BLE001
+            r["hatalar"].append(f"bölünme: {e}")
         st.ok("kurum_hedef", f"{r['haber']} haber açıldı, {r['yeni']} yeni hedef, toplam {r['toplam']} kayıt"
               + (f"; {len(r['hatalar'])} uyarı" if r["hatalar"] else ""))
     except Exception as e:  # noqa: BLE001
@@ -1026,7 +1031,20 @@ def step_screen(p: Paths, st: Status, universe_df: pd.DataFrame | None = None,
             st.ok("kiyas", f"{int((kd['grup'] == 'Faizi geçiyor').sum())} şirket faizi, {int((kd['grup'] == 'Enflasyonu geçiyor').sum())} enflasyonu geçiyor")
         except Exception as e:  # noqa: BLE001
             st.fail("kiyas", e)
-        (p.out / "siniflar.html").write_text(theme.restyle(siniflar.page(sc, st.started, deger.changes_section(ch), infl, gd_now, ch, kiyas_html), "siniflar.html", "",
+        perf_html = ""
+        try:                                                  # model portföyün ileriye dönük gerçekleşen performansı
+            from . import oranlar, portfoy_takip
+            pxs = {t: float(v) for t, v in pd.to_numeric(sc.get("fiyat"), errors="coerce").items() if pd.notna(v)}
+            b100 = ((gd_now or {}).get("gostergeler", {}).get("XU100.IS", {}) or {}).get("son", np.nan)
+            nav = portfoy_takip.guncelle(p.root, siniflar.model_portfolio(sc), pxs, float(b100) if b100 is not None else np.nan,
+                                         oranlar.deger(p.root, "politika_faizi")[0])
+            perf_html = portfoy_takip.section(nav)
+            st.ok("portfoy_takip", f"{len(nav)} kayıt; model {nav['model'].iloc[-1]:.1f}, BIST 100 {nav['bist100'].iloc[-1]:.1f}, "
+                                   f"mevduat {nav['mevduat'].iloc[-1]:.1f} (başlangıç 100)")
+        except Exception as e:  # noqa: BLE001
+            st.fail("portfoy_takip", e)
+        (p.out / "siniflar.html").write_text(theme.restyle(siniflar.page(sc, st.started, deger.changes_section(ch), infl, gd_now, ch,
+                                                                         perf_html + kiyas_html), "siniflar.html", "",
                                                            "tr", "siniflar.html"), encoding="utf-8")
         (p.out / "deger.html").write_text("<!doctype html><meta charset='utf-8'><meta http-equiv='refresh' content='0;url=siniflar.html'>"
                                           "<a href='siniflar.html'>Seviyeler ve değerleme</a>", encoding="utf-8")

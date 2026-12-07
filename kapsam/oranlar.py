@@ -20,9 +20,9 @@ TAZE_GUN = 75                       # bu kadar günden eski canlı değer yerine
 
 # EVDS üst verisinde aranacak adlar (küçük harf)
 ARAMA = {
-    "politika_faizi": {"grup": ["politika faiz", "tcmb faiz oran", "açık piyasa işlem"],
-                       "seri": [["bir hafta", "repo"], ["politika faiz"], ["1 hafta", "repo"]]},
-    "enflasyon_beklentisi_12a": {"grup": ["piyasa katılımcıları anketi"],
+    "politika_faizi": {"grup": ["politika faiz", "faiz oran", "açık piyasa", "repo"],
+                       "seri": [["bir hafta", "repo", "faiz"], ["politika faiz"], ["1 hafta", "repo", "faiz"]]},
+    "enflasyon_beklentisi_12a": {"grup": ["piyasa katılımcıları", "beklenti anketi", "market participants"],
                                  "seri": [["12 ay sonra", "tüfe"], ["12 ay sonra", "enflasyon"], ["12 ay", "yıllık", "tüfe"]]},
 }
 HABER = {
@@ -62,16 +62,20 @@ def deger(root: Path, key: str, today: pd.Timestamp | None = None) -> tuple[floa
     return VARSAYILAN[key], "", "varsayılan"
 
 
-def _evds(client, key: str, cache: dict) -> tuple[float, str, str] | None:
+def _evds(client, key: str, cache: dict, debug: dict | None = None) -> tuple[float, str, str] | None:
+    from .textutil import norm
     code = cache.get(key, {}).get("kod")
     if not code:
         groups = client._meta("datagroups/mode=0&type=json")
         spec = ARAMA[key]
-        cands = [g for g in groups if any(w in str(g.get("DATAGROUP_NAME", "")).lower() for w in spec["grup"])]
+        gw = [norm(w) for w in spec["grup"]]
+        cands = [g for g in groups if any(w in norm(g.get("DATAGROUP_NAME", "")) or w in norm(g.get("DATAGROUP_NAME_ENG", "")) for w in gw)]
+        if debug is not None:
+            debug[key] = {"grup_sayisi": len(groups), "aday": [f"{g.get('DATAGROUP_CODE')}: {g.get('DATAGROUP_NAME')}" for g in cands[:8]]}
         for g in cands[:8]:
             for s_ in client._meta(f"serieList/type=json&code={g.get('DATAGROUP_CODE')}"):
-                name = str(s_.get("SERIE_NAME", "")).lower()
-                if any(all(w in name for w in ws) for ws in spec["seri"]):
+                name = norm(s_.get("SERIE_NAME", ""))
+                if any(all(norm(w) in name for w in ws) for ws in spec["seri"]):
                     code = s_.get("SERIE_CODE")
                     break
             if code:
@@ -117,7 +121,8 @@ def guncelle(root: Path, client=None, rss=None) -> dict:
         got = None
         if client is not None:
             try:
-                got = _evds(client, key, old)
+                dbg = out.setdefault("evds_arama", {})
+                got = _evds(client, key, old, dbg)
             except Exception as e:  # noqa: BLE001
                 out["hatalar"].append(f"EVDS {key}: {e}")
         if got is None:

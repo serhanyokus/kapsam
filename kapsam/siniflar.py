@@ -11,7 +11,7 @@ Bayraklar (A: ağır, H: hafif):
   PARASAL (H) yılbaşından beri net kârın > %30'u parasal kazanç
   NAKIT   (H) işletme nakit akışı / net kâr < 0,5
   FDISI   (H) net kâr > 1,5 × esas faaliyet kârı (iştirak, finansman veya parasal kalemlere dayalı kâr)
-  KUCULME (H) 9 aylık (yılbaşından beri) reel hasılat < −%15
+  KUCULME (H) 9 aylık (yılbaşından beri) reel hasılat < −%15 (döviz gelirli şirketlerde dolar bazlı büyüme de < −%15 olmalı)
   SERBEST (H) işletme nakit akışı − yatırım harcaması < 0
   PAHALI  (H) F/K sektör medyanının 1,5 katından fazla
 
@@ -60,6 +60,18 @@ def badgify(page_html: str) -> str:
         page_html = page_html.replace(f"<td class='l'>{e}</td>", f"<td class='l'>{badge(lv)}</td>")
         page_html = page_html.replace(f"<td data-v='{e}' class='l'>{e}</td>", f"<td data-v='{e}' class='l'>{badge(lv)}</td>")
     return page_html
+# Döviz geliri ağırlıklı (ihracatçı / yurt dışı operasyonlu) şirketler: TMS 29'da TL reel değer kazandığında yabancı para satışları
+# reel olarak küçülmüş görünür. Bunlarda "reel küçülme" bayrağı için dolar bazlı büyümenin de −%15'in altında olması gerekir.
+DOVIZ_SEKTOR = {"Havayolları ve Hizm.", "Otomotiv", "Otomotiv Parçası", "Otomotiv Lastiği", "Dayanıklı Tüketim", "Demir-Çelik Temel",
+                "Demir-Çelik Döküm", "Cam", "Tekstil Entegre", "Endüstriyel Tekstil", "Savunma", "Petrol", "Kimyasal Ürün", "Madencilik",
+                "Turizm", "Seramik", "Kablo", "Endüstriyel Makine -Teçhizat Üretim"}
+DOVIZ_HISSE = {"CCOLA", "AEFES", "ULKER", "TAVHL", "CLEBI", "SISE", "ARCLK", "VESTL", "TTRAK", "KORDS", "PGSUS", "THYAO", "ASELS"}
+
+
+def doviz_gelirli(r: pd.Series) -> bool:
+    return str(r.name) in DOVIZ_HISSE or str(r.get("sektor", "")) in DOVIZ_SEKTOR
+
+
 SINIR = {"parasal": 0.30, "nakit": 0.5, "fdisi": 1.5, "kuculme": -0.15, "borc_favok": 3.0, "borc_ok": 1.0,
          "pahali": 1.5, "fk_max": 15.0, "roe_min": 0.15}
 ACIKLAMA = {"ZARAR": "son 12 ay zarar", "PARASAL0": "parasal kazanç olmasa zarar", "NAKIT-": "işletme nakit akışı negatif",
@@ -111,7 +123,9 @@ def flags(r: pd.Series, sektor_fk: float = np.nan) -> list[str]:
         if g("faaliyet_disi_pay") > SINIR["fdisi"]:
             out.append("FDISI")
         if g("reel_hasilat_9a") < SINIR["kuculme"]:
-            out.append("KUCULME")
+            usd = g("usd_hasilat_9a")
+            if not (doviz_gelirli(r) and pd.notna(usd) and usd >= SINIR["kuculme"]):
+                out.append("KUCULME")
         if g("serbest_nakit_ttm_mn") < 0 and "NAKIT-" not in out:
             out.append("SERBEST")
     fk = g("fk_ttm")
@@ -435,7 +449,7 @@ hepsi birden sağlanmalıdır: İNA değeri fiyatın altında kalan bir hisse AL
 içermez. 12 ay hedef = İNA değeri × (1 + son 12 ay TÜFE {_pct(infl)}). {e(stamp[:16].replace('T', ' '))} UTC.</div>
 <div class="kpis">{tiles}</div>
 <p class="muted">{badge('VERİ YOK')} {int(counts.get('Veri Eksik', 0))} şirket · <a href='#degisenler'>Seviye değişenler</a> ·
-<a href='#yorum'>Günün yorumu</a> · <a href='#gundem'>Gündem</a> · <a href='#model-portfoy'>Model portföy</a> · <a href='#kiyas'>Faiz/enflasyon/kurum</a> ·
+<a href='#yorum'>Günün yorumu</a> · <a href='#gundem'>Gündem</a> · <a href='#model-portfoy'>Model portföy</a> · <a href='#performans'>Portföy performansı</a> · <a href='#kiyas'>Faiz/enflasyon/kurum</a> ·
 <a href='#potansiyel'>En yüksek potansiyel</a> · <a href='#veri-yok'>Veri yok listesi</a></p>
 <input id="q" placeholder="Kod, şirket ya da seviye ara (tüm tablolarda)" oninput="f()">
 {yorum(df, gdict, ch, infl)}
@@ -451,7 +465,7 @@ içermez. 12 ay hedef = İNA değeri × (1 + son 12 ay TÜFE {_pct(infl)}). {e(s
 <h3>Bayraklar</h3><table><tr><th class='l'>Bayrak</th><th class='l'>Ağırlık</th><th class='l'>Anlamı</th></tr>{rules}</table>
 <p class="m">İNA: sanayide reel FCFF (10 yıl + sürekli dönem; büyüme son çeyreğin reel yıllık büyümesi, %0–%15, 5 yılda %2'ye iner; marj son 12 ay esas
 faaliyet marjından şirket ve sektör medyanının ortasına yaklaşır; reel AOSM özkaynak maliyeti %{_dg.RF_REAL*100:.0f} + beta × %{_dg.ERP*100:.0f} ile vergi
-sonrası reel borç maliyetinin ağırlıklı ortalaması, %{_dg.WACC_MIN*100:.0f}–%{_dg.WACC_MAX*100:.0f}). Banka ve sigortada gerekçeli PD/DD.
+sonrası reel borç maliyetinin ağırlıklı ortalaması, %{_dg.WACC_MIN*100:.0f}–%{_dg.WACC_MAX*100:.0f}). Banka ve sigortada çok aşamalı kalıntı gelir (reel ÖK kârlılığı 3 yılda kalıcı düzeye yaklaşır).
 İNA güveni: holding/GYO, marjı %3'ün altında, borç ağırlığı yüksek ya da uç değer payı %85'in üstünde olanlarda "düşük".
 Azaltma oranı (AZALT): %25 taban, her ağır bayrak +%25, 2'yi aşan her hafif bayrak +%10, potansiyel −%20'nin altındaysa +%15, en fazla %75; SAT %100.
 İşletme nakit akışı − yatırım harcaması serbest nakit akışı (FCFF) değildir.</p>

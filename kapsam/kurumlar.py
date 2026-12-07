@@ -306,6 +306,35 @@ def guncelle(root: Path, universe: pd.DataFrame, prices: dict[str, float] | None
     return {"yeni": len(new), "toplam": len(allr), "haber": opened, "hatalar": errs}
 
 
+BOLUNME = ("data", "gercek", "bolunmeler.json")
+
+
+def bolunmeler(root: Path, kodlar: list[str], fetch=None, yenile_gun: int = 7) -> dict[str, str]:
+    """Hisse başına son bölünme/bedelsiz tarihi (Yahoo Finance 'splits'). Haftada bir yenilenir; data/gercek/bolunmeler.json."""
+    f = Path(root).joinpath(*BOLUNME)
+    try:
+        cache = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        cache = {}
+    today = pd.Timestamp.today().normalize()
+    if fetch is None:
+        def fetch(t):
+            import yfinance as yf
+            sp = yf.Ticker(t + ".IS").splits
+            return sp.index.max().strftime("%Y-%m-%d") if len(sp) else ""
+    for t in kodlar:
+        c = cache.get(t) or {}
+        if c.get("kontrol") and (today - pd.Timestamp(c["kontrol"])).days < yenile_gun:
+            continue
+        try:
+            cache[t] = {"son": fetch(t), "kontrol": today.strftime("%Y-%m-%d")}
+        except Exception:  # noqa: BLE001
+            continue
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+    return {t: v.get("son", "") for t, v in cache.items()}
+
+
 def ozet(root: Path, prices: dict[str, float] | None = None, today: pd.Timestamp | None = None) -> pd.DataFrame:
     """Son PENCERE_GUN günde her kurumun son hedefi → kod başına kurum sayısı, medyan hedef, al payı, son tarih, kurumlar."""
     kf = Path(root).joinpath(*KAYIT)
@@ -315,6 +344,12 @@ def ozet(root: Path, prices: dict[str, float] | None = None, today: pd.Timestamp
     d["tarih"] = pd.to_datetime(d["tarih"], errors="coerce")
     today = today or pd.Timestamp.today().normalize()
     d = d[d["tarih"] >= today - pd.Timedelta(days=PENCERE_GUN)]
+    try:                                                        # bölünme/bedelsiz öncesi hedefler fiyatla karşılaştırılamaz
+        sp = {k: v.get("son") for k, v in json.loads(Path(root).joinpath(*BOLUNME).read_text(encoding="utf-8")).items()}
+        cut = pd.to_datetime(d["kod"].map(sp), errors="coerce")
+        d = d[cut.isna() | (d["tarih"] > cut)]
+    except Exception:  # noqa: BLE001
+        pass
     if prices:
         px = d["kod"].map(prices)
         d = d[px.isna() | ((d["hedef"] / px).between(0.4, 4.0))]
