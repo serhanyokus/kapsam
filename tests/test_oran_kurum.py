@@ -71,3 +71,38 @@ def test_table_page():
     assert r == [{"kod": "TUPRS", "kurum": "Ziraat Yatırım", "hedef": 490.0, "tavsiye": "AL", "tarih": "2026-11-11",
                   "cumle": "Ziraat Yatırım | 11 Kasım 2026 | 490,00 | Al"}]
     assert kurumlar.parse("2026 yılında en yüksek hedef fiyat 510,00 TL (Vakıf Yatırım) oldu.", {"TUPRS"}, {"tupras": "TUPRS"}) == []
+
+
+def test_split_cut_and_bank_pb(tmp_path):
+    (tmp_path / "data" / "gercek").mkdir(parents=True)
+    pd.DataFrame([
+        {"tarih": "2026-09-01", "kod": "FROTO", "kurum": "A", "hedef": 140, "tavsiye": "AL", "cumle": "", "kaynak": ""},
+        {"tarih": "2026-11-10", "kod": "FROTO", "kurum": "B", "hedef": 95, "tavsiye": "AL", "cumle": "", "kaynak": ""},
+    ]).to_csv(tmp_path / "data" / "gercek" / "kurum_hedefleri.csv", index=False)
+    kurumlar.bolunmeler(tmp_path, ["FROTO"], fetch=lambda t: "2026-10-01")
+    o = kurumlar.ozet(tmp_path, {"FROTO": 70}, pd.Timestamp("2026-11-22"))
+    assert o.loc["FROTO", "kurum_sayisi"] == 1 and o.loc["FROTO", "medyan_hedef"] == 95
+    from kapsam.deger import fin_pb
+    assert 0.85 < fin_pb(-0.05, 0.10) < 1.0 and fin_pb(0.20, 0.10) > 1.3 and abs(fin_pb(0.10, 0.10) - 1.0) < 1e-9
+
+
+def test_portfolio_tracking(tmp_path):
+    from kapsam import portfoy_takip
+    mp = pd.DataFrame({"agirlik": [0.15]}, index=["AAA"])
+    n1 = portfoy_takip.guncelle(tmp_path, mp, {"AAA": 10.0}, 10000.0, 0.365, "2026-12-01")
+    assert n1["model"].iloc[-1] == 100.0
+    n2 = portfoy_takip.guncelle(tmp_path, mp, {"AAA": 11.0}, 10100.0, 0.365, "2026-12-02")
+    dep = 1.365 ** (1 / 365) - 1
+    assert abs(n2["model"].iloc[-1] - 100 * (1 + 0.15 * 0.10 + 0.85 * dep)) < 1e-9
+    assert abs(n2["bist100"].iloc[-1] - 101.0) < 1e-9
+    n3 = portfoy_takip.guncelle(tmp_path, mp, {"AAA": 12.0}, 10100.0, 0.365, "2026-12-02")   # aynı gün tekrar
+    assert len(n3) == 2 and "Model portföy" in portfoy_takip.section(n3)
+
+
+def test_kuculme_usd_exemption():
+    from kapsam import siniflar
+    base = {"tur": "sanayi", "net_kar_ana_ttm_mn": 100.0, "isletme_na_ttm_mn": 150.0, "reel_hasilat_9a": -0.20}
+    ex = pd.Series({**base, "sektor": "Otomotiv", "usd_hasilat_9a": 0.05}, name="FROTO")
+    dom = pd.Series({**base, "sektor": "Gıda", "usd_hasilat_9a": 0.05}, name="XYZ")
+    bad = pd.Series({**base, "sektor": "Otomotiv", "usd_hasilat_9a": -0.25}, name="FROTO")
+    assert "KUCULME" not in siniflar.flags(ex) and "KUCULME" in siniflar.flags(dom) and "KUCULME" in siniflar.flags(bad)
