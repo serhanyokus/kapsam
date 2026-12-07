@@ -58,7 +58,7 @@ def test_oranlar_evds_then_news(tmp_path):
     v, t, src = oranlar.deger(tmp_path, "politika_faizi", pd.Timestamp("2026-11-22"))
     assert v == 0.36 and "EVDS" in src
     news = lambda q, **k: [{"baslik": "Merkez Bankası politika faizini yüzde 35'e indirdi", "tarih": "2026-12-10", "kaynak": "X"}] \
-        if "politika" in q else [{"baslik": "12 ay sonrası enflasyon beklentisi yüzde 22,8 oldu", "tarih": "2026-12-12", "kaynak": "Y"}]
+        if "politika" in q else [{"baslik": "TCMB Piyasa Katılımcıları Anketi: 12 ay sonrası enflasyon beklentisi yüzde 22,8 oldu", "tarih": "2026-12-12", "kaynak": "Y"}]
     o2 = oranlar.guncelle(tmp_path / "b", client=None, rss=news)
     assert o2["politika_faizi"]["deger"] == 0.35 and abs(o2["enflasyon_beklentisi_12a"]["deger"] - 0.228) < 1e-9
 
@@ -106,3 +106,9 @@ def test_kuculme_usd_exemption():
     dom = pd.Series({**base, "sektor": "Gıda", "usd_hasilat_9a": 0.05}, name="XYZ")
     bad = pd.Series({**base, "sektor": "Otomotiv", "usd_hasilat_9a": -0.25}, name="FROTO")
     assert "KUCULME" not in siniflar.flags(ex) and "KUCULME" in siniflar.flags(dom) and "KUCULME" in siniflar.flags(bad)
+
+
+def test_news_rejects_household_expectation(tmp_path):
+    news = lambda q, **k: [{"baslik": "Hanehalkı 12 ay sonrası enflasyon beklentisi yüzde 43,75", "tarih": "2026-10-24", "kaynak": "X"}]
+    o = oranlar.guncelle(tmp_path, client=None, rss=news)
+    assert "enflasyon_beklentisi_12a" not in o
