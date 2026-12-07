@@ -25,10 +25,13 @@ ARAMA = {
     "enflasyon_beklentisi_12a": {"grup": ["piyasa katılımcıları", "beklenti anketi", "market participants"],
                                  "seri": [["12 ay sonra", "tüfe"], ["12 ay sonra", "enflasyon"], ["12 ay", "yıllık", "tüfe"], ["12 ay sonra", "yıllık"]]},
 }
+ONCELIKLI_GRUP = {"enflasyon_beklentisi_12a": ["bie_pkauo"]}   # TCMB PKA, uygun ortalamalar (güncel seri)
+HARIC = ("arsiv", "olasilik", "gozlem sayisi", "dagilim")
+ARALIK = {"politika_faizi": (0.02, 0.80), "enflasyon_beklentisi_12a": (0.02, 0.40)}
 HABER = {
     "politika_faizi": ("TCMB politika faizi", re.compile(r"politika faiz\w*\D{0,40}?(?:yüzde|%)\s*(\d{1,2}(?:[.,]\d{1,2})?)", re.I)),
     "enflasyon_beklentisi_12a": ("piyasa katılımcıları anketi 12 ay sonrası enflasyon beklentisi",
-                                 re.compile(r"12 ay sonrası\D{0,60}?(?:yüzde|%)\s*(\d{1,2}(?:[.,]\d{1,2})?)", re.I)),
+                                 re.compile(r"piyasa katılımcıları anketi.{0,80}?12 ay sonrası\D{0,60}?(?:yüzde|%)\s*(\d{1,2}(?:[.,]\d{1,2})?)", re.I)),
 }
 
 
@@ -69,7 +72,15 @@ def _evds(client, key: str, cache: dict, debug: dict | None = None) -> tuple[flo
         groups = client._meta("datagroups/mode=0&type=json")
         spec = ARAMA[key]
         gw = [norm(w) for w in spec["grup"]]
-        cands = [g for g in groups if any(w in norm(g.get("DATAGROUP_NAME", "")) or w in norm(g.get("DATAGROUP_NAME_ENG", "")) for w in gw)]
+        pri = ONCELIKLI_GRUP.get(key, [])
+        cands = [g for g in groups if str(g.get("DATAGROUP_CODE")) in pri]
+        cands += [g for g in groups if g not in cands and not any(h in norm(g.get("DATAGROUP_NAME", "")) for h in HARIC)
+                  and any(w in norm(g.get("DATAGROUP_NAME", "")) or w in norm(g.get("DATAGROUP_NAME_ENG", "")) for w in gw)]
+        if not any(str(g.get("DATAGROUP_CODE")) in pri for g in cands):
+            cands = [{"DATAGROUP_CODE": c, "DATAGROUP_NAME": c} for c in pri] + cands
+        if debug is not None:
+            debug.setdefault("_ilgili_gruplar", [f"{g.get('DATAGROUP_CODE')}: {g.get('DATAGROUP_NAME')}" for g in groups
+                                                 if any(w in norm(g.get("DATAGROUP_NAME", "")) for w in ("politika", "anket", "beklenti"))][:40])
         if debug is not None:
             debug[key] = {"grup_sayisi": len(groups), "aday": [f"{g.get('DATAGROUP_CODE')}: {g.get('DATAGROUP_NAME')}" for g in cands[:8]]}
         for gi, g in enumerate(cands[:8]):
@@ -78,6 +89,8 @@ def _evds(client, key: str, cache: dict, debug: dict | None = None) -> tuple[flo
                 debug[key].setdefault("seriler", {})[str(g.get("DATAGROUP_CODE"))] = [f"{x.get('SERIE_CODE')}: {x.get('SERIE_NAME')}" for x in sl[:15]]
             for s_ in sl:
                 name = norm(s_.get("SERIE_NAME", ""))
+                if any(h in name for h in HARIC):
+                    continue
                 if any(all(norm(w) in name for w in ws) for ws in spec["seri"]):
                     code = s_.get("SERIE_CODE")
                     break
@@ -91,7 +104,8 @@ def _evds(client, key: str, cache: dict, debug: dict | None = None) -> tuple[flo
         return None
     v = float(s.iloc[-1])
     v = v / 100 if v > 1 else v
-    if not 0.0 < v < 1.5:
+    lo, hi = ARALIK[key]
+    if not lo < v < hi:
         return None
     return v, s.index[-1].strftime("%Y-%m-%d"), f"TCMB EVDS {code}"
 
@@ -102,7 +116,8 @@ def _haber(key: str, rss) -> tuple[float, str, str] | None:
         m = rx.search(it.get("baslik", ""))
         if m:
             v = float(m.group(1).replace(",", ".")) / 100
-            if 0.02 < v < 1.0:
+            lo, hi = ARALIK[key]
+            if lo < v < hi:
                 return v, it.get("tarih", ""), f"haber: {it.get('kaynak', '')}"
     return None
 
@@ -138,7 +153,7 @@ def guncelle(root: Path, client=None, rss=None) -> dict:
             out[key] = {"deger": round(v, 4), "tarih": t, "kaynak": src}
             if src.startswith("TCMB EVDS"):
                 out[key]["kod"] = src.split()[-1]
-        elif old.get(key):
+        elif isinstance(old.get(key), dict) and ARALIK[key][0] < float(old[key].get("deger", -1)) < ARALIK[key][1]:
             out[key] = old[key]
     yol(root).parent.mkdir(parents=True, exist_ok=True)
     yol(root).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
