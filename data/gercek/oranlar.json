@@ -1,14 +1,120 @@
 {
- "guncelleme": "2026-12-04T22:50+00:00",
+ "guncelleme": "2026-12-08T04:44+00:00",
  "hatalar": [],
+ "evds_arama": {
+  "_ilgili_gruplar": [
+   "bie_enfbek: Sektörel Enflasyon Beklentileri",
+   "bie_bkea: Banka Kredileri Eğilim Anketi",
+   "bie_bekodtufeyeni: Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları",
+   "bie_bekodtufe: Piyasa Katılımcıları Anketi Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları (Arşiv)",
+   "bie_mbgven: Tüketici Güven Endeksi ve Tüketici Eğilim Anketi Sorularına İlişkin Endeksler (Arşiv)",
+   "bie_uriyaw: İktisadi Yönelim Anketi (Ağırlıklı-NACE REV.1.1) (Arşiv)",
+   "bie_uriyau: İktisadi Yönelim Anketi (Ağırlıksız-NACE REV.1.1) (Arşiv) (Arşiv)",
+   "bie_uriyaintm: İktisadi Yönelim Anketi-Ara Malları (Ağırlıklı-NACE REV.1.1) (Arşiv)",
+   "bie_urbeka: Piyasa Katılımcıları Anketi Tanımsal İstatistikleri (15/8/2001 - 31/12/2012 Tarihleri Arası 15 Günlük Veriler (Arşiv)",
+   "bie_uriyacndu: İktisadi Yönelim Anketi-Dayanıksız Tüketim Malları (Ağırlıklı- NACE REV.1.1) (Arşiv)",
+   "bie_uriyafobe: İktisadi Yönelim Anketi-Gıda ve İçecekler (Ağırlıklı-NACE REV.1.1) (Arşiv)",
+   "bie_uriyacdur: İktisadi Yönelim Anketi-Dayanıklı Tüketim Malları (Ağırlıklı-NACE REV.1.1) (Arşiv)",
+   "bie_uriyainve: İktisadi Yönelim Anketi-Yatırım Malları (Ağırlıklı-NACE REV.1.1) (Arşiv)",
+   "bie_uriya: İktisadi Yönelim Anketi (Özel Sektör) (Arşiv)",
+   "bie_mbtkeg: Tüketici Eğilim Anketi (Arşiv)",
+   "bie_uriyacons: İktisadi Yönelim Anketi-Tüketim Malları (Ağırlıklı-NACE REV.1.1) (Arşiv)",
+   "bie_hanebek: Hanehalkı Beklenti İstatistikleri",
+   "bie_hanebekdag: Hanehalkı Enflasyon Beklentilerinin Dağılımları",
+   "bie_senfbek: Sektörel Enflasyon Beklentileri (Arşiv)",
+   "bie_bispolfaiz: Merkez Bankaları Politika Faiz Oranı"
+  ],
+  "politika_faizi": {
+   "grup_sayisi": 705,
+   "aday": [
+    "bie_pyrepo: Açık Piyasa Repo ve Ters Repo İşlemleri",
+    "bie_bisttlref: Türk Lirası Gecelik Referans Faiz Oranı (BIST-TLREF)",
+    "bie_mt210as: Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları",
+    "bie_mt210ak: Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları",
+    "bie_reesavans: Reeskont ve Avans Faiz Oranları",
+    "bie_fs101a: Finansman Şirketleri Kredi Faiz Oranları (Stok)",
+    "bie_mt100h: Mevduat Faiz Oranları (Akım)",
+    "bie_onrepofbap: Borsa İstanbul Gecelik Repo Faiz Oranları"
+   ],
+   "seriler": {
+    "bie_pyrepo": [
+     "TP.API.REP.ORT.A12: (1-2 AYLIK)Ağırlıklı Ortalama Faiz (REPO)",
+     "TP.API.REP.ORT.A23: (2-3 AYLIK)Ağırlıklı Ortalama Faiz (REPO)",
+     "TP.API.REP.ORT.G1: (1 GÜN)Ağırlıklı Ortalama Faiz (REPO)",
+     "TP.API.REP.ORT.G1530: (15-30 GÜN)Ağırlıklı Ortalama Faiz (REPO)",
+     "TP.API.REP.ORT.G214: (2-14 GÜN)Ağırlıklı Ortalama Faiz (REPO)",
+     "TP.API.REP.TL.A12: (1-2 AYLIK)TL Karşılığı Tutar (REPO)",
+     "TP.API.REP.TL.A23: (2-3 AYLIK)TL Karşılığı Tutar (REPO)",
+     "TP.API.REP.TL.G1: (1 GÜN)TL Karşılığı Tutar (Bin TL)(REPO)",
+     "TP.API.REP.TL.G1530: (15-30 GÜN)TL Karşılığı Tutar (REPO)",
+     "TP.API.REP.TL.G214: (2-14 GÜN)TL Karşılığı Tutar (REPO)",
+     "TP.API.TREP.ORT.A12: (1-2 AYLIK)Ağırlıklı Ortalama Faiz (TERS REPO)",
+     "TP.API.TREP.ORT.A23: (2-3 AYLIK)Ağırlıklı Ortalama Faiz (TERS REPO)",
+     "TP.API.TREP.ORT.G1: (1 GÜN)Ağırlıklı Ortalama Faiz (TERS REPO)",
+     "TP.API.TREP.ORT.G1530: (15-30 GÜN)Ağırlıklı Ortalama Faiz (TERS REPO)",
+     "TP.API.TREP.ORT.G214: (2-14 GÜN)Ağırlıklı Ortalama Faiz (TERS REPO)"
+    ],
+    "bie_bisttlref": [
+     "TP.BISTTLREF.ORAN: BIST TLREF -Türk Lirası Gecelik Referans Faiz Oranı (ISIN:TRIXIST00015)",
+     "TP.BISTTLREF.KAPANIS: BIST TLREF Endeksi - Kapanış Değeri (Endeks Kodu: BISTTLREF - TL)",
+     "TP.BISTTLREF.DUSUK: BIST TLREF Endeksi - En Düşük Değer (Endeks Kodu: BISTTLREF - TL)",
+     "TP.BISTTLREF.YUKSEK: BIST TLREF Endeksi - En Yüksek Değer (Endeks Kodu: BISTTLREF - TL)"
+    ],
+    "bie_mt210as": [
+     "TP.EUR.MT01.S: 1 Aya Kadar Vadeli (Euro, %)",
+     "TP.EUR.MT02.S: 3 Aya Kadar Vadeli (Euro, %)",
+     "TP.EUR.MT03.S: 6 Aya Kadar Vadeli (Euro, %)",
+     "TP.EUR.MT04.S: 1 Yıla Kadar Vadeli (Euro, %)",
+     "TP.EUR.MT05.S: 1 Yıl ve Daha Uzun Vadeli (Euro, %)",
+     "TP.TRY.MT01.S: 1 Aya Kadar Vadeli (TL, %)",
+     "TP.TRY.MT02.S: 3 Aya Kadar Vadeli (TL, %)",
+     "TP.TRY.MT03.S: 6 Aya Kadar Vadeli (TL, %)",
+     "TP.TRY.MT04.S: 1 Yıla Kadar Vadeli (TL, %)",
+     "TP.TRY.MT05.S: 1 Yıl ve Daha Uzun Vadeli (TL, %)",
+     "TP.USD.MT01.S: 1 Aya Kadar Vadeli (ABD doları, %)",
+     "TP.USD.MT02.S: 3 Aya Kadar Vadeli (ABD doları, %)",
+     "TP.USD.MT03.S: 6 Aya Kadar Vadeli (ABD doları, %)",
+     "TP.USD.MT04.S: 1 Yıla Kadar Vadeli (ABD doları, %)",
+     "TP.USD.MT05.S: 1 Yıl ve Daha Uzun Vadeli (ABD doları, %)"
+    ]
+   }
+  },
+  "enflasyon_beklentisi_12a": {
+   "grup_sayisi": 705,
+   "aday": [
+    "bie_pkauo: Uygun Ortalamalar",
+    "bie_urbeka: Piyasa Katılımcıları Anketi Tanımsal İstatistikleri (15/8/2001 - 31/12/2012 Tarihleri Arası 15 Günlük Veriler (Arşiv)"
+   ],
+   "seriler": {
+    "bie_pkauo": [
+     "TP.PKAUO.S01.A.U: Cari Ayın Aylık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.B.U: 1 Ay Sonrasının Aylık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.C.U: 2 Ay Sonrasının Aylık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.D.U: Cari Yıl Sonu Yıllık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.E.U: 12 Ay Sonrasının Yıllık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.I.U: Gelecek Yıl Sonu Yıllık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.F.U: 24 Ay Sonrasının Yıllık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S01.G.U: 5 Yıl Sonrasının Yıllık TÜFE Beklentisi (% Değişim)",
+     "TP.PKAUO.S03.A.U: Cari Ay Sonu BİST Repo_Ters Repo Pazarında Oluşan Gecelik Faiz Oranı Beklentisi (%)",
+     "TP.PKAUO.S04.A.U: Cari Ay Sonu TCMB Bir Hafta Vadeli Repo İhale Faiz Oranı Beklentisi (%)",
+     "TP.PKAUO.S04.B.U: 3 Ay Sonrasının TCMB Bir Hafta Vadeli Repo İhale Faiz Oranı Beklentisi (%)",
+     "TP.PKAUO.S04.C.U: İlk Toplantı İçin TCMB Politika Faiz Oranı Beklentisi (%)",
+     "TP.PKAUO.S04.F.U: İkinci Toplantı İçin TCMB Politika Faiz Oranı Beklentisi (%)",
+     "TP.PKAUO.S04.G.U: Üçüncü Toplantı İçin TCMB Politika Faiz Oranı Beklentisi (%)",
+     "TP.PKAUO.S04.H.U: Cari Yıl Sonu TCMB Politika Faiz Oranı Beklentisi (%)"
+    ]
+   }
+  }
+ },
  "politika_faizi": {
   "deger": 0.36,
-  "tarih": "2026-10-22",
-  "kaynak": "haber: Anadolu Ajansı"
+  "tarih": "2026-12-02",
+  "kaynak": "haber: Afyon Star Haber"
  },
  "enflasyon_beklentisi_12a": {
-  "deger": 0.2389,
-  "tarih": "2026-10-23",
-  "kaynak": "haber: Anka Haber"
+  "deger": 0.2404,
+  "tarih": "2026-11-30",
+  "kaynak": "TCMB EVDS TP.PKAUO.S01.E.U",
+  "kod": "TP.PKAUO.S01.E.U"
  }
 }
