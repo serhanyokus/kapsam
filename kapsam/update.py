@@ -513,8 +513,36 @@ def step_tamamla(p: Paths, st: Status, universe_df: pd.DataFrame | None, today: 
         rec.update({t: str(today.date()) for t in done})
         tf.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
     left = isyatirim.incomplete(p.kap, todo)
+    geri = _geri_doldur(p, universe_df, max(0, min(GERI_LIMIT, limit - len(todo))), fetcher) if gizli() else 0   # geçmiş testi yalnız gizli sürümde
     st.ok("tamamla", f"{len(todo)} eksik şirket denendi, {len(done)} tamamlandı (İş Yatırım), {len(left)} hâlâ eksik"
-          + (f"; {len(fail)} hata" if fail else ""))
+          + (f"; {len(fail)} hata" if fail else "") + (f"; geçmiş {geri} şirket için geriye dolduruldu" if geri else ""))
+
+
+GERI_BAS = pd.Period("2023Q4")   # geçmiş testi için tablo geçmişi bu döneme kadar geriye doldurulur (TMS 29'un ilk yıl sonu)
+GERI_LIMIT = 40                  # günde en fazla bu kadar şirket (kibar kullanım; kalanlar sonraki günlere)
+
+
+def _geri_doldur(p: Paths, universe_df: pd.DataFrame, limit: int, fetcher=None) -> int:
+    """En eski raporu GERI_BAS'tan yeni olan şirketlerin önceki 8 çeyreğini İş Yatırım'dan indirir (geçmiş testi için)."""
+    from .data import isyatirim
+    if limit <= 0:
+        return 0
+    adaylar = []
+    for t in universe_df["kod"]:
+        have = [pd.Period(year=int(f.stem.split("_")[-2]), quarter=int(f.stem.split("_")[-1]) // 3, freq="Q") for f in p.kap.glob(f"{t}_*.csv")]
+        if have and min(have) > GERI_BAS:
+            adaylar.append((min(have), t))
+    n = 0
+    for first, t in sorted(adaylar, reverse=True)[:limit]:     # en kısa geçmişi olanlar önce
+        try:
+            fin = isyatirim.is_financial(p.kap, t)
+            data = isyatirim.fetch(t, first - 1, fin=fin) if fetcher is None else fetcher(t, first - 1)
+            data = {k: v for k, v in (data or {}).items() if k >= GERI_BAS}
+            if data and isyatirim.write(t, data, p.kap):
+                n += 1
+        except Exception:  # noqa: BLE001
+            continue
+    return n
 
 
 def write_seo_files(out: Path) -> int:
@@ -1032,6 +1060,30 @@ def step_screen(p: Paths, st: Status, universe_df: pd.DataFrame | None = None,
         except Exception as e:  # noqa: BLE001
             st.fail("kiyas", e)
         perf_html, nav, olay_html, ol = "", None, "", {}
+        gt_html = ""
+        try:                                                  # geçmiş testi: haftada bir (cuma) ya da ilk kez; geçmiş yeterliyse
+            from . import gecmis_test as _gt
+            gf = p.out / "gecmis_test.csv"
+            eski = sum(1 for f in p.kap.glob("*_2024_12.csv"))
+            if eski < 150:
+                gt_html = _gt.section(pd.DataFrame())
+                st.skip("gecmis_test", f"geçmiş henüz yetersiz ({eski} şirketin 2024 yıl sonu raporu var; 150 gerekiyor)")
+            elif pd.Timestamp.today().weekday() == 4 or not gf.exists():
+                import yfinance as yf
+                from .data.market import yahoo_symbol
+                kods = list(universe_df["kod"]) if universe_df is not None else list(sc.index)
+                raw = yf.download([yahoo_symbol(k) for k in kods] + ["XU100.IS"], start="2025-01-01", auto_adjust=True, progress=False)["Close"]
+                px = raw.rename(columns={yahoo_symbol(k): k for k in kods})
+                bist = px.pop("XU100.IS").dropna() if "XU100.IS" in px else pd.Series(dtype=float)
+                cpi_s, fx_s = pipeline.load_macro_csv(p.data / "makro_ceyrek.csv")
+                gd = _gt.calistir(p.kap, cpi_s, fx_s, universe_df if universe_df is not None else pd.DataFrame({"kod": list(sc.index)}), px, bist)
+                gd.to_csv(gf, index=False)
+                gt_html = _gt.section(gd)
+                st.ok("gecmis_test", f"{len(gd)} dönem; portföy {gd['portfoy_kum'].iloc[-1]-100:+.1f}%, BIST 100 {gd['bist100_kum'].iloc[-1]-100:+.1f}%")
+            else:
+                gt_html = _gt.section(pd.read_csv(gf))
+        except Exception as e:  # noqa: BLE001
+            st.fail("gecmis_test", e)
         try:                                                  # haber başlıklarından şirket olayları (temettü, bedelsiz, geri alım…)
             from . import ozet
             ol = ozet.olaylar(gd_now or {})
@@ -1050,7 +1102,7 @@ def step_screen(p: Paths, st: Status, universe_df: pd.DataFrame | None = None,
         except Exception as e:  # noqa: BLE001
             st.fail("portfoy_takip", e)
         (p.out / "siniflar.html").write_text(theme.restyle(siniflar.page(sc, st.started, deger.changes_section(ch), infl, gd_now, ch,
-                                                                         perf_html + kiyas_html + olay_html), "siniflar.html", "",
+                                                                         perf_html + gt_html + kiyas_html + olay_html), "siniflar.html", "",
                                                            "tr", "siniflar.html"), encoding="utf-8")
         (p.out / "deger.html").write_text("<!doctype html><meta charset='utf-8'><meta http-equiv='refresh' content='0;url=siniflar.html'>"
                                           "<a href='siniflar.html'>Seviyeler ve değerleme</a>", encoding="utf-8")
@@ -1165,6 +1217,11 @@ def run(root: Path = ROOT, evds_client=None, market: Market | None = None, sourc
         step_gundem(p, st, uni)
         if gizli():
             step_oran_kurum(p, st, uni)
+            try:                                              # ikinci piyasa: ABD (S&P 500), SEC EDGAR
+                from . import abd
+                st.ok("abd", abd.step(p.root, p.out))
+            except Exception as e:  # noqa: BLE001
+                st.fail("abd", e)
     sc = None
     try:
         sc = step_screen(p, st, uni, rk)

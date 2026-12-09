@@ -452,7 +452,7 @@ hepsi birden sağlanmalıdır: İNA değeri fiyatın altında kalan bir hisse AL
 içermez. 12 ay hedef = İNA değeri × (1 + son 12 ay TÜFE {_pct(infl)}). {e(stamp[:16].replace('T', ' '))} UTC.</div>
 <div class="kpis">{tiles}</div>
 <p class="muted">{badge('VERİ YOK')} {int(counts.get('Veri Eksik', 0))} şirket · <a href='#degisenler'>Seviye değişenler</a> ·
-<a href='#yorum'>Günün yorumu</a> · <a href='#gundem'>Gündem</a> · <a href='#model-portfoy'>Model portföy</a> · <a href='#performans'>Portföy performansı</a> · <a href='#kiyas'>Faiz/enflasyon/kurum</a> · <a href='#olaylar'>Şirket olayları</a> ·
+<a href='#yorum'>Günün yorumu</a> · <a href='#gundem'>Gündem</a> · <a href='#model-portfoy'>Model portföy</a> · <a href='#performans'>Portföy performansı</a> · <a href='#gecmis-test'>Geçmiş testi</a> · <a href='#kiyas'>Faiz/enflasyon/kurum</a> · <a href='#olaylar'>Şirket olayları</a> · <a href='abd.html'>ABD (S&amp;P 500)</a> ·
 <a href='#potansiyel'>En yüksek potansiyel</a> · <a href='#veri-yok'>Veri yok listesi</a></p>
 <input id="q" placeholder="Kod, şirket ya da seviye ara (tüm tablolarda)" oninput="f()">
 {yorum(df, gdict, ch, infl)}
