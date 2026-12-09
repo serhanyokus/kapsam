@@ -112,3 +112,23 @@ def test_news_rejects_household_expectation(tmp_path):
     news = lambda q, **k: [{"baslik": "Hanehalkı 12 ay sonrası enflasyon beklentisi yüzde 43,75", "tarih": "2026-10-24", "kaynak": "X"}]
     o = oranlar.guncelle(tmp_path, client=None, rss=news)
     assert "enflasyon_beklentisi_12a" not in o
+
+
+def test_backfill_history(tmp_path):
+    from kapsam import update
+    kap = tmp_path / "kap"
+    kap.mkdir()
+    pd.DataFrame({"Kalem": ["Hasılat"], "2025/9": [1.0]}).to_csv(kap / "AAA_2025_9.csv", index=False)
+
+    class P:
+        pass
+    p = P()
+    p.kap = kap
+    calls = []
+
+    def fetcher(t, last):
+        calls.append(str(last))
+        return {last - i: {"Hasılat": 1.0, "Dönem Karı (Zararı)": 1.0} for i in range(8)}
+    n = update._geri_doldur(p, pd.DataFrame({"kod": ["AAA"]}), 5, fetcher)
+    names = sorted(f.name for f in kap.glob("AAA_*.csv"))
+    assert n == 1 and calls == ["2025Q2"] and "AAA_2023_12.csv" in names and "AAA_2023_9.csv" not in names
