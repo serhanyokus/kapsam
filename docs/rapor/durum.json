@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-08T04:35:45+00:00",
+ "guncelleme": "2026-12-09T01:26:30+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
-   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-08"
+   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-09"
   },
   "evren": {
    "durum": "tamam",
@@ -11,11 +11,11 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-07"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-08"
   },
   "tablo": {
    "durum": "tamam",
-   "detay": "32 hisse kontrol edildi, 0 yeni rapor kaydedildi; MARTI: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir.; MRGYO: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir."
+   "detay": "Yeni rapor beklenen hisse yok (tüm kayıtlar güncel)"
   },
   "tamamla": {
    "durum": "tamam",
@@ -27,15 +27,15 @@
   },
   "oranlar": {
    "durum": "tamam",
-   "detay": "politika_faizi: %36.00 (2026-12-02, haber: Afyon Star Haber); enflasyon_beklentisi_12a: %24.04 (2026-11-30, TCMB EVDS TP.PKAUO.S01.E.U)"
+   "detay": "politika_faizi: %39.00 (2026-12-08, haber: Para Analiz); enflasyon_beklentisi_12a: %24.04 (2026-11-30, TCMB EVDS TP.PKAUO.S01.E.U)"
   },
   "gundem": {
    "durum": "tamam",
-   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %0"
+   "detay": "12 gösterge, 45 makro başlık, 57 şirketin haberleri; risk primi eki %0; 6 uyarı"
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "45 şirkette bayrak yok, 572 şirkette en az bir bayrak"
+   "detay": "46 şirkette bayrak yok, 571 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",

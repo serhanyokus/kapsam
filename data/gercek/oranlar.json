@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T04:44+00:00",
+ "guncelleme": "2026-12-09T01:32+00:00",
  "hatalar": [],
  "evds_arama": {
   "_ilgili_gruplar": [
@@ -78,38 +78,12 @@
      "TP.USD.MT05.S: 1 Yıl ve Daha Uzun Vadeli (ABD doları, %)"
     ]
    }
-  },
-  "enflasyon_beklentisi_12a": {
-   "grup_sayisi": 705,
-   "aday": [
-    "bie_pkauo: Uygun Ortalamalar",
-    "bie_urbeka: Piyasa Katılımcıları Anketi Tanımsal İstatistikleri (15/8/2001 - 31/12/2012 Tarihleri Arası 15 Günlük Veriler (Arşiv)"
-   ],
-   "seriler": {
-    "bie_pkauo": [
-     "TP.PKAUO.S01.A.U: Cari Ayın Aylık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.B.U: 1 Ay Sonrasının Aylık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.C.U: 2 Ay Sonrasının Aylık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.D.U: Cari Yıl Sonu Yıllık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.E.U: 12 Ay Sonrasının Yıllık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.I.U: Gelecek Yıl Sonu Yıllık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.F.U: 24 Ay Sonrasının Yıllık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S01.G.U: 5 Yıl Sonrasının Yıllık TÜFE Beklentisi (% Değişim)",
-     "TP.PKAUO.S03.A.U: Cari Ay Sonu BİST Repo_Ters Repo Pazarında Oluşan Gecelik Faiz Oranı Beklentisi (%)",
-     "TP.PKAUO.S04.A.U: Cari Ay Sonu TCMB Bir Hafta Vadeli Repo İhale Faiz Oranı Beklentisi (%)",
-     "TP.PKAUO.S04.B.U: 3 Ay Sonrasının TCMB Bir Hafta Vadeli Repo İhale Faiz Oranı Beklentisi (%)",
-     "TP.PKAUO.S04.C.U: İlk Toplantı İçin TCMB Politika Faiz Oranı Beklentisi (%)",
-     "TP.PKAUO.S04.F.U: İkinci Toplantı İçin TCMB Politika Faiz Oranı Beklentisi (%)",
-     "TP.PKAUO.S04.G.U: Üçüncü Toplantı İçin TCMB Politika Faiz Oranı Beklentisi (%)",
-     "TP.PKAUO.S04.H.U: Cari Yıl Sonu TCMB Politika Faiz Oranı Beklentisi (%)"
-    ]
-   }
   }
  },
  "politika_faizi": {
-  "deger": 0.36,
-  "tarih": "2026-12-02",
-  "kaynak": "haber: Afyon Star Haber"
+  "deger": 0.39,
+  "tarih": "2026-12-08",
+  "kaynak": "haber: Para Analiz"
  },
  "enflasyon_beklentisi_12a": {
   "deger": 0.2404,
