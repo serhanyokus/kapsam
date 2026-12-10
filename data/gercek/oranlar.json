@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T01:32+00:00",
+ "guncelleme": "2026-12-10T06:07+00:00",
  "hatalar": [],
  "evds_arama": {
   "_ilgili_gruplar": [
@@ -25,7 +25,7 @@
    "bie_bispolfaiz: Merkez Bankaları Politika Faiz Oranı"
   ],
   "politika_faizi": {
-   "grup_sayisi": 705,
+   "grup_sayisi": 702,
    "aday": [
     "bie_pyrepo: Açık Piyasa Repo ve Ters Repo İşlemleri",
     "bie_bisttlref: Türk Lirası Gecelik Referans Faiz Oranı (BIST-TLREF)",

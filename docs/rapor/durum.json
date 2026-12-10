@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-09T01:26:30+00:00",
+ "guncelleme": "2026-12-10T05:56:14+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
-   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-09"
+   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-10"
   },
   "evren": {
    "durum": "tamam",
@@ -11,7 +11,7 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-08"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-09"
   },
   "tablo": {
    "durum": "tamam",
@@ -19,7 +19,7 @@
   },
   "tamamla": {
    "durum": "tamam",
-   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik"
+   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik; 12 hata"
   },
   "risk": {
    "durum": "tamam",
@@ -31,11 +31,11 @@
   },
   "gundem": {
    "durum": "tamam",
-   "detay": "12 gösterge, 45 makro başlık, 57 şirketin haberleri; risk primi eki %0; 6 uyarı"
+   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %0"
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "46 şirkette bayrak yok, 571 şirkette en az bir bayrak"
+   "detay": "45 şirkette bayrak yok, 572 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",
