@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T06:07+00:00",
+ "guncelleme": "2026-12-11T07:59+00:00",
  "hatalar": [],
  "evds_arama": {
   "_ilgili_gruplar": [
@@ -81,13 +81,13 @@
   }
  },
  "politika_faizi": {
-  "deger": 0.39,
-  "tarih": "2026-12-08",
-  "kaynak": "haber: Para Analiz"
+  "deger": 0.36,
+  "tarih": "2026-12-10",
+  "kaynak": "haber: Foreks.com"
  },
  "enflasyon_beklentisi_12a": {
-  "deger": 0.2404,
-  "tarih": "2026-11-30",
+  "deger": 0.2411,
+  "tarih": "2026-12-31",
   "kaynak": "TCMB EVDS TP.PKAUO.S01.E.U",
   "kod": "TP.PKAUO.S01.E.U"
  }

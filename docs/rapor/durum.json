@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-10T05:56:14+00:00",
+ "guncelleme": "2026-12-11T07:47:22+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
-   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-10"
+   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-11"
   },
   "evren": {
    "durum": "tamam",
@@ -11,31 +11,31 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-09"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-11"
   },
   "tablo": {
    "durum": "tamam",
-   "detay": "Yeni rapor beklenen hisse yok (tüm kayıtlar güncel)"
+   "detay": "32 hisse kontrol edildi, 2 yeni rapor kaydedildi; MARTI: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir.; MRGYO: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir."
   },
   "tamamla": {
    "durum": "tamam",
-   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik; 12 hata"
+   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik"
   },
   "risk": {
    "durum": "tamam",
-   "detay": "628 hisse; medyan yıllık oynaklık %53, medyan beta 0.81, ort. korelasyon 0.23; korelasyon, kovaryans ve Ledoit–Wolf matrisleri 628 hisse (az veri: 20)"
+   "detay": "628 hisse; medyan yıllık oynaklık %53, medyan beta 0.81, ort. korelasyon 0.24; korelasyon, kovaryans ve Ledoit–Wolf matrisleri 628 hisse (az veri: 20)"
   },
   "oranlar": {
    "durum": "tamam",
-   "detay": "politika_faizi: %39.00 (2026-12-08, haber: Para Analiz); enflasyon_beklentisi_12a: %24.04 (2026-11-30, TCMB EVDS TP.PKAUO.S01.E.U)"
+   "detay": "politika_faizi: %36.00 (2026-12-10, haber: Foreks.com); enflasyon_beklentisi_12a: %24.11 (2026-12-31, TCMB EVDS TP.PKAUO.S01.E.U)"
   },
   "gundem": {
    "durum": "tamam",
-   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %0"
+   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %1"
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "45 şirkette bayrak yok, 572 şirkette en az bir bayrak"
+   "detay": "47 şirkette bayrak yok, 570 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",
