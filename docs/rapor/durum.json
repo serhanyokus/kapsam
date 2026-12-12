@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T07:47:22+00:00",
+ "guncelleme": "2026-12-12T07:49:59+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
@@ -15,7 +15,7 @@
   },
   "tablo": {
    "durum": "tamam",
-   "detay": "32 hisse kontrol edildi, 2 yeni rapor kaydedildi; MARTI: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir.; MRGYO: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir."
+   "detay": "Yeni rapor beklenen hisse yok (tüm kayıtlar güncel)"
   },
   "tamamla": {
    "durum": "tamam",
@@ -23,7 +23,7 @@
   },
   "risk": {
    "durum": "tamam",
-   "detay": "628 hisse; medyan yıllık oynaklık %53, medyan beta 0.81, ort. korelasyon 0.24; korelasyon, kovaryans ve Ledoit–Wolf matrisleri 628 hisse (az veri: 20)"
+   "detay": "628 hisse; medyan yıllık oynaklık %53, medyan beta 0.81, ort. korelasyon 0.23; korelasyon, kovaryans ve Ledoit–Wolf matrisleri 628 hisse (az veri: 20)"
   },
   "oranlar": {
    "durum": "tamam",
@@ -31,11 +31,11 @@
   },
   "gundem": {
    "durum": "tamam",
-   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %1"
+   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %0"
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "47 şirkette bayrak yok, 570 şirkette en az bir bayrak"
+   "detay": "46 şirkette bayrak yok, 571 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",
