@@ -53,6 +53,40 @@ class Market:
         return self.shares_lookup(yahoo_symbol(ticker))
 
 
+TZ = "Europe/Istanbul"
+SESSION_DONE = (18, 30)     # BIST kapanış seansı 18:10'da biter; 18:30'dan önceki bugünkü satır kapanış değil, anlık fiyattır
+
+
+def completed_sessions(px: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFrame:
+    """Yalnızca kapanmış seansları bırakır: seans sürerken indirilen bugünkü satır (anlık fiyat) atılır."""
+    if px.empty:
+        return px
+    now = pd.Timestamp.now(tz=TZ) if now is None else (now.tz_convert(TZ) if now.tzinfo else now.tz_localize(TZ))
+    today = pd.Timestamp(now.date())
+    keep = px.index <= today if (now.hour, now.minute) >= SESSION_DONE else px.index < today
+    return px[keep]
+
+
+def fill_last_close(px: pd.DataFrame, closes: dict, max_move: float = 0.25) -> tuple[pd.DataFrame, list[str]]:
+    """Son seans satırında boş kalan hisse fiyatlarını başka kaynaktaki son kapanışla doldurur.
+
+    Yahoo, BIST'te bir önceki seansın günlük kapanışını çoğu zaman bir sonraki seans kapanana kadar boş verir
+    (endeks gelir, hisseler gelmez). İş Yatırım evren tablosundaki 'kapanış' ise son kapanmış seansın fiyatıdır.
+    Yalnızca boş hücreler doldurulur; önceki kapanıştan `max_move`'dan fazla sapan değer alınmaz."""
+    if px.empty or not closes:
+        return px, []
+    out, filled, last = px.copy(), [], px.index[-1]
+    for t in px.columns:
+        if t == "XU100" or t not in closes or pd.notna(px.at[last, t]):
+            continue
+        v, prev = closes[t], px[t].iloc[:-1].dropna()
+        if prev.empty or not (pd.notna(v) and v > 0) or abs(float(v) / float(prev.iloc[-1]) - 1) > max_move:
+            continue
+        out.at[last, t] = float(v)
+        filled.append(t)
+    return out, filled
+
+
 def returns(prices: pd.DataFrame) -> pd.DataFrame:
     """Günlük basit getiriler."""
     return prices.pct_change(fill_method=None).iloc[1:]

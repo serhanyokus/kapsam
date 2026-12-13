@@ -30,7 +30,7 @@ import pandas as pd
 from . import graph as kg
 from . import i18n, pipeline, report, risk, sectors, theme, valuation
 from .data import evds as evds_mod
-from .data.market import Market, returns, summary
+from .data.market import Market, completed_sessions, fill_last_close, returns, summary
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -151,7 +151,8 @@ def _download_chunks(m: Market, tickers: list[str], start: str, chunk: int = 60,
     return px, failed
 
 
-def step_prices(p: Paths, cfg: dict, st: Status, market: Market | None = None, universe_df: pd.DataFrame | None = None):
+def step_prices(p: Paths, cfg: dict, st: Status, market: Market | None = None, universe_df: pd.DataFrame | None = None,
+                now: pd.Timestamp | None = None):
     """Takip listesi + (evren='tum' ise) borsadaki TÜM hisselerin günlük düzeltilmiş fiyatları.
     Tüm hisseler data/gercek/fiyat/YYYY.csv dosyalarına yıllara bölünerek yazılır; fiyatlar.csv takip listesidir."""
     watch = [h["kod"] for h in cfg["hisseler"]]
@@ -165,6 +166,13 @@ def step_prices(p: Paths, cfg: dict, st: Status, market: Market | None = None, u
         px, failed = _download_chunks(m, tickers, cfg["baslangic"], pause=0 if market else 1.0)
         if px.empty:
             raise ValueError("Fiyat verisi boş")
+        px = completed_sessions(px, now)                       # seans içindeki anlık fiyatı kapanış diye kaydetme
+        if px.empty:
+            raise ValueError("Kapanmış seans fiyatı yok")
+        closes = {}
+        if universe_df is not None and universe_df.attrs.get("taze") and "kapanis" in universe_df:
+            closes = pd.to_numeric(universe_df.set_index("kod")["kapanis"], errors="coerce").dropna().to_dict()
+        px, filled = fill_last_close(px, closes)               # Yahoo'nun boş bıraktığı son kapanışlar: İş Yatırım
         p.data.mkdir(parents=True, exist_ok=True)
         cols = [c for c in watch if c in px.columns] + (["XU100"] if "XU100" in px.columns else [])
         px[cols].dropna(how="all").to_csv(p.data / "fiyatlar.csv", index_label="tarih")
@@ -176,8 +184,14 @@ def step_prices(p: Paths, cfg: dict, st: Status, market: Market | None = None, u
         (p.data / "hisse_sayilari.json").write_text(json.dumps(shares, indent=1), encoding="utf-8")
         have = [t for t in tickers if t in px.columns and px[t].notna().any()]
         miss_w = [t for t in watch if t not in have]
-        st.ok("fiyat", f"{len(have)}/{len(tickers)} hisse (takip listesi {len(watch) - len(miss_w)}/{len(watch)}), "
-              f"son tarih {px.index[-1]:%Y-%m-%d}" + (f"; takipte eksik: {', '.join(miss_w)}" if miss_w else ""))
+        bos = [t for t in watch if t in px.columns and px[t].notna().any() and pd.isna(px[t].iloc[-1])]
+        detail = (f"{len(have)}/{len(tickers)} hisse (takip listesi {len(watch) - len(miss_w)}/{len(watch)}), "
+                  f"son tarih {px.index[-1]:%Y-%m-%d}" + (f"; takipte eksik: {', '.join(miss_w)}" if miss_w else "")
+                  + (f"; son kapanış İş Yatırım'dan: {len(filled)} hisse" if filled else ""))
+        if bos:
+            st.fail("fiyat", f"{detail}; son gün ({px.index[-1]:%Y-%m-%d}) fiyatı boş: {', '.join(bos)}; değerleme önceki kapanışla yapıldı")
+        else:
+            st.ok("fiyat", detail)
     except Exception as e:  # noqa: BLE001
         st.fail("fiyat", e)
 
@@ -395,6 +409,7 @@ def step_universe(p: Paths, cfg: dict, st: Status, getter=None) -> pd.DataFrame 
             raise ValueError(f"yalnızca {len(df)} hisse okundu; kaynak düzeni değişmiş olabilir")
         path.parent.mkdir(parents=True, exist_ok=True)
         df.to_csv(path, index=False)
+        df.attrs["taze"] = True        # bu çalıştırmada indirildi: 'kapanis' son kapanmış seansın fiyatı
         counts = df["tur"].value_counts().to_dict()
         st.ok("evren", f"{len(df)} hisse ({', '.join(f'{k}: {v}' for k, v in counts.items())})")
         return df
