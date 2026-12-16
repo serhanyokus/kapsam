@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-15T12:11:29+00:00",
+ "guncelleme": "2026-12-16T07:27:47+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
-   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-15"
+   "detay": "TÜFE son: 2026-11 (resmi 2003=100 son: 2026-01; 2025=100 serisiyle zincirlendi, son: 2026-11; 2025=100 kodu: TP.TUKFIY2025.GENEL), kur son: 2026-12-16"
   },
   "evren": {
    "durum": "tamam",
@@ -11,15 +11,15 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-14; son kapanış İş Yatırım'dan: 1 hisse"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-15; son kapanış İş Yatırım'dan: 625 hisse"
   },
   "tablo": {
    "durum": "tamam",
-   "detay": "30 hisse kontrol edildi, 0 yeni rapor kaydedildi; MARTI: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir.; MRGYO: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir."
+   "detay": "Yeni rapor beklenen hisse yok (tüm kayıtlar güncel)"
   },
   "tamamla": {
    "durum": "tamam",
-   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik"
+   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik; 5 hata"
   },
   "risk": {
    "durum": "tamam",
@@ -31,11 +31,11 @@
   },
   "gundem": {
    "durum": "tamam",
-   "detay": "12 gösterge, 60 makro başlık, 54 şirketin haberleri; risk primi eki %0; 6 uyarı"
+   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %0"
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "46 şirkette bayrak yok, 571 şirkette en az bir bayrak"
+   "detay": "47 şirkette bayrak yok, 570 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",
