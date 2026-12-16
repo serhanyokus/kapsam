@@ -142,7 +142,7 @@ CIMSA,Çimsa,Çimento,PARASAL KUCULME SERBEST
 CITAS,Çitlekçi Gıda,Gıda,PARASAL
 CLEBI,Çelebi,Havayolları ve Hizm.,
 CMBTN,Çimbeton,Çimento,ZARAR PARASAL0 KUCULME
-CMENT,Çimentaş,Çimento,KUCULME SERBEST
+CMENT,Çimentaş,Çimento,KUCULME SERBEST PAHALI
 CONSE,Consus Enerji,Elektrik Üretim,PARASAL0 BORC PARASAL SERBEST
 COSMO,Cosmos Yatırım Holding,Holdingler,ZARAR NAKIT- KUCULME
 CRFSA,Carrefoursa,Perakande - Ticaret,ZARAR PARASAL0 BORC KUCULME
@@ -373,7 +373,7 @@ LKMNH,Lokman Hekim Engurusag,Sağlık ve İlaç,KUCULME SERBEST
 LMKDC,Limak Doğu Anadolu Çimento,Çimento,KUCULME
 LOGO,Logo Yazılım,Teknoloji,KUCULME
 LRSHO,Loras Holding,Holdingler,ZARAR NAKIT-
-LUKSK,Lüks Kadife,Tekstil Entegre,FDISI PAHALI
+LUKSK,Lüks Kadife,Tekstil Entegre,FDISI
 LXGYO,Luxera GYO,GYO,ZARAR PARASAL0 NAKIT- KUCULME
 LYDHO,Lydia Holding,Holdingler,ZARAR KUCULME
 LYDYE,Lydia Yeşil Enerji,Gıda,ZARAR NAKIT- KUCULME
@@ -430,7 +430,7 @@ OBASE,Obase Bilgisayar Danışmanlık,Teknoloji,ZARAR PARASAL0 KUCULME SERBEST
 ODAS,Odaş Elektrik Üretim,Elektrik Üretim,ZARAR NAKIT- KUCULME
 ODINE,Odine Solutions,Teknoloji,ZARAR SERBEST
 OFSYM,Ofis Yem,Gıda,NAKIT- KUCULME
-ONCSM,Oncosem,Sağlık ve İlaç,PAHALI
+ONCSM,Oncosem,Sağlık ve İlaç,
 ONRYT,Onur Yüksek Teknoloji,Savunma,ZARAR NAKIT- KUCULME
 ORCAY,Ortaköy Çay Sanayi,Meşrubat / İçecek,ZARAR PARASAL0 NAKIT- BORC PARASAL
 ORGE,ORGE Enerji Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,
@@ -463,7 +463,7 @@ PENGD,Penguen Gıda,Gıda,ZARAR PARASAL0 KUCULME
 PENTA,Penta Teknoloji,Bilgisayar Toptancılığı,PAHALI
 PETKM,Petkim,Petrol,ZARAR PARASAL0 PARASAL
 PETUN,Pınar Et ve Un,Gıda,PARASAL KUCULME
-PGSUS,Pegasus Hava Taşımacılığı,Havayolları ve Hizm.,ZARAR BORC
+PGSUS,Pegasus Hava Taşımacılığı,Havayolları ve Hizm.,ZARAR BORC HABER-
 PINSU,Pınar Su,Meşrubat / İçecek,PARASAL0 PARASAL KUCULME
 PKART,Plastikkart A.Ş,Teknoloji,
 PKENT,Petrokent,Turizm,SERBEST
@@ -556,7 +556,7 @@ TMPOL,TE-MAPOL Polimer Plastik,Kimyasal Ürün,ZARAR PARASAL0 NAKIT-
 TMSN,Tümosan Motor ve Traktör,Otomotiv,ZARAR PARASAL0 KUCULME
 TNZTP,Tapdi Oksijen,Sağlık ve İlaç,NAKIT- KUCULME
 TOASO,Tofaş Fabrika,Otomotiv,NAKIT- FDISI
-TRALT,Türk Altın,Madencilik,SERBEST HABER-
+TRALT,Türk Altın,Madencilik,SERBEST
 TRCAS,Turcas Holding,Petrol,NAKIT-
 TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,SERBEST
 TRGYO,Torunlar GYO,GYO,PAHALI

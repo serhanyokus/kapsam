@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T07:27:47+00:00",
+ "guncelleme": "2026-12-16T22:45:22+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
@@ -11,7 +11,7 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-15; son kapanış İş Yatırım'dan: 625 hisse"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-16; son kapanış İş Yatırım'dan: 625 hisse"
   },
   "tablo": {
    "durum": "tamam",
@@ -19,7 +19,7 @@
   },
   "tamamla": {
    "durum": "tamam",
-   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik; 5 hata"
+   "detay": "12 eksik şirket denendi, 0 tamamlandı (İş Yatırım), 12 hâlâ eksik"
   },
   "risk": {
    "durum": "tamam",
@@ -35,7 +35,7 @@
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "47 şirkette bayrak yok, 570 şirkette en az bir bayrak"
+   "detay": "48 şirkette bayrak yok, 569 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",
