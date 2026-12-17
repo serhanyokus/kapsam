@@ -142,7 +142,7 @@ CIMSA,Çimsa,Çimento,PARASAL KUCULME SERBEST
 CITAS,Çitlekçi Gıda,Gıda,PARASAL
 CLEBI,Çelebi,Havayolları ve Hizm.,
 CMBTN,Çimbeton,Çimento,ZARAR PARASAL0 KUCULME
-CMENT,Çimentaş,Çimento,KUCULME SERBEST PAHALI
+CMENT,Çimentaş,Çimento,KUCULME SERBEST
 CONSE,Consus Enerji,Elektrik Üretim,PARASAL0 BORC PARASAL SERBEST
 COSMO,Cosmos Yatırım Holding,Holdingler,ZARAR NAKIT- KUCULME
 CRFSA,Carrefoursa,Perakande - Ticaret,ZARAR PARASAL0 BORC KUCULME
@@ -202,7 +202,7 @@ EMKEL,Emek Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,ZARAR
 EMNIS,Eminiş Ambalaj,Boya,NAKIT KUCULME
 EMPAE,Empa Elektronik,Teknoloji,NAKIT- PAHALI
 ENDAE,Enda Enerji,Elektrik Üretim,ZARAR KUCULME
-ENERY,Enerya Enerji,Elektrik - Doğalgaz Dağıtım,PAHALI HABER-
+ENERY,Enerya Enerji,Elektrik - Doğalgaz Dağıtım,PAHALI
 ENJSA,Enerjisa Enerji,Elektrik - Doğalgaz Dağıtım,KUCULME
 ENKAI,Enka İnşaat,İnşaat- Taahhüt,
 ENPRA,Enpara,Bankacılık,PAHALI
@@ -296,7 +296,7 @@ INFO,İnfo Yatırım,Aracı Kurumlar,KUCULME PAHALI
 INGRM,İngram Bilişim,Bilgisayar Toptancılığı,ZARAR NAKIT- BORC
 INTEK,Innosa Teknoloji,Teknoloji,ZARAR PARASAL0 KUCULME
 INTEM,İntema,İnşaat Malzemeleri,KUCULME PAHALI
-INTET,Intetra Teknoloji,Teknoloji,NAKIT- PAHALI
+INTET,Intetra Teknoloji,Teknoloji,NAKIT-
 INVEO,İnveo Yatırım Holding,Holdingler,ZARAR PARASAL0 KUCULME
 INVES,Investco Holding,Holdingler,ZARAR NAKIT- HABER-
 ISATR,İş Bankası (A),Bankacılık,
@@ -463,7 +463,7 @@ PENGD,Penguen Gıda,Gıda,ZARAR PARASAL0 KUCULME
 PENTA,Penta Teknoloji,Bilgisayar Toptancılığı,PAHALI
 PETKM,Petkim,Petrol,ZARAR PARASAL0 PARASAL
 PETUN,Pınar Et ve Un,Gıda,PARASAL KUCULME
-PGSUS,Pegasus Hava Taşımacılığı,Havayolları ve Hizm.,ZARAR BORC HABER-
+PGSUS,Pegasus Hava Taşımacılığı,Havayolları ve Hizm.,ZARAR BORC
 PINSU,Pınar Su,Meşrubat / İçecek,PARASAL0 PARASAL KUCULME
 PKART,Plastikkart A.Ş,Teknoloji,
 PKENT,Petrokent,Turizm,SERBEST
@@ -591,7 +591,7 @@ VERTU,Verusatürk Girişim Sermayesi,Yatırım Ortaklıkları,ZARAR
 VERUS,Verusa Holding,Holdingler,ZARAR PARASAL0 KUCULME
 VESBE,Vestel Beyaz Esya,Dayanıklı Tüketim,ZARAR PARASAL0 NAKIT- KUCULME
 VESTL,Vestel Elektronik,Dayanıklı Tüketim,ZARAR PARASAL0 NAKIT- BORC KUCULME
-VEYAS,Vangölü Enerj,Elektrik - Doğalgaz Dağıtım,NAKIT-
+VEYAS,Vangölü Enerj,Elektrik - Doğalgaz Dağıtım,NAKIT- HABER-
 VKFYO,Vakıf YO,Yatırım Ortaklıkları,ZARAR NAKIT-
 VKGYO,Vakıf GYO,GYO,PAHALI
 VKING,Viking Kağıt,Kağıt Ürünleri,ZARAR PARASAL0 NAKIT- KUCULME
