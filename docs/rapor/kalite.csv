@@ -28,7 +28,7 @@ AKSEN,Aksa Enerji,Elektrik Üretim,BORC KUCULME SERBEST PAHALI
 AKSGY,Akis GYO,GYO,KUCULME
 AKSUE,Aksu Enerji,Elektrik Üretim,NAKIT- KUCULME PAHALI
 AKYHO,Akdeniz Yatırım Holding,Holdingler,ZARAR KUCULME
-ALARK,Alarko Holding,Holdingler,SERBEST
+ALARK,Alarko Holding,Holdingler,SERBEST HABER-
 ALBRK,Albaraka Türk,Bankacılık,
 ALBTN,Albayrak Hazır Beton,Çimento,PARASAL0 NAKIT- PARASAL PAHALI
 ALCAR,Alarko Carrier,Dayanıklı Tüketim,ZARAR PARASAL0 KUCULME
@@ -71,7 +71,7 @@ AVPGY,Avrupakent GYO,GYO,KUCULME PAHALI
 AVTUR,Avrasya Petrol&Turistik Tesis,Turizm,NAKIT-
 AYCES,Altınyunus Çesme,Turizm,ZARAR PARASAL0 KUCULME SERBEST
 AYDEM,Aydem Enerji,Elektrik Üretim,NAKIT- BORC PARASAL KUCULME PAHALI
-AYEN,Ayen Enerji,Elektrik Üretim,KUCULME
+AYEN,Ayen Enerji,Elektrik Üretim,KUCULME PAHALI
 AYES,Ayes Çelik Hasır & Çit,İnşaat Malzemeleri,NAKIT FDISI KUCULME SERBEST
 AYGAZ,Aygaz,Petrol,NAKIT FDISI SERBEST
 AZTEK,Aztek Teknoloji,Teknoloji,ZARAR BORC KUCULME
@@ -142,7 +142,7 @@ CIMSA,Çimsa,Çimento,PARASAL KUCULME SERBEST
 CITAS,Çitlekçi Gıda,Gıda,PARASAL
 CLEBI,Çelebi,Havayolları ve Hizm.,
 CMBTN,Çimbeton,Çimento,ZARAR PARASAL0 KUCULME
-CMENT,Çimentaş,Çimento,KUCULME SERBEST
+CMENT,Çimentaş,Çimento,KUCULME SERBEST PAHALI
 CONSE,Consus Enerji,Elektrik Üretim,PARASAL0 BORC PARASAL SERBEST
 COSMO,Cosmos Yatırım Holding,Holdingler,ZARAR NAKIT- KUCULME
 CRFSA,Carrefoursa,Perakande - Ticaret,ZARAR PARASAL0 BORC KUCULME
@@ -204,7 +204,7 @@ EMPAE,Empa Elektronik,Teknoloji,NAKIT- PAHALI
 ENDAE,Enda Enerji,Elektrik Üretim,ZARAR KUCULME
 ENERY,Enerya Enerji,Elektrik - Doğalgaz Dağıtım,PAHALI
 ENJSA,Enerjisa Enerji,Elektrik - Doğalgaz Dağıtım,KUCULME
-ENKAI,Enka İnşaat,İnşaat- Taahhüt,
+ENKAI,Enka İnşaat,İnşaat- Taahhüt,HABER-
 ENPRA,Enpara,Bankacılık,PAHALI
 ENSRI,Ensari Deri,Deri Giyim,ZARAR PARASAL0 NAKIT- BORC KUCULME
 ENTRA,Ic Enterra Yenilenebilir,Elektrik Üretim,ZARAR PARASAL0 PARASAL KUCULME
@@ -387,7 +387,7 @@ MARBL,Tureks Turunç,Madencilik,PAHALI
 MARMR,Marmara Holding,Kimyasal Ürün,
 MARTI,Martı Otel İşletmeleri,Turizm,ZARAR BORC
 MASFN,Masfen Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,FDISI
-MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,PAHALI
+MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,
 MCARD,MetropolCard,Teknoloji,SERBEST
 MEDTR,Meditera Tıbbi Malzeme,Sağlık ve İlaç,KUCULME PAHALI
 MEGAP,Mega Polietilen Köpük,Tekstil Entegre,ZARAR NAKIT- KUCULME
@@ -534,7 +534,7 @@ SUNTK,Sun Tekstil,Tekstil Entegre,KUCULME
 SURGY,Sur GYO,GYO,ZARAR PARASAL0 NAKIT- PARASAL
 SUWEN,Suwen Tekstil,Tekstil Entegre,ZARAR PARASAL0 BORC KUCULME
 SVGYO,Savur GYO,GYO,NAKIT- KUCULME PAHALI
-TABGD,Tab Gıda,Gıda,KUCULME
+TABGD,Tab Gıda,Gıda,KUCULME PAHALI
 TARKM,Tarkim,Tarım Kimyasalları,SERBEST PAHALI
 TATEN,Tatlıpınar Enerji,Elektrik Üretim,ZARAR
 TATGD,Tat Gıda,Gıda,PARASAL0 PARASAL KUCULME
@@ -558,7 +558,7 @@ TNZTP,Tapdi Oksijen,Sağlık ve İlaç,NAKIT- KUCULME
 TOASO,Tofaş Fabrika,Otomotiv,NAKIT- FDISI
 TRALT,Türk Altın,Madencilik,SERBEST
 TRCAS,Turcas Holding,Petrol,NAKIT-
-TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,SERBEST
+TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,SERBEST PAHALI
 TRGYO,Torunlar GYO,GYO,PAHALI
 TRHOL,Tera Finansal Yat. Holding,Holdingler,NAKIT KUCULME
 TRILC,Turk İlaç ve Serum Sanayi,Sağlık ve İlaç,ZARAR BORC KUCULME
@@ -579,7 +579,7 @@ UFUK,Ufuk Yat.Yön.ve Gay. AŞ.,Fin.Kiralama ve Faktoring,NAKIT-
 ULAS,Ulaşlar Turizm Yatırımları,Turizm,ZARAR NAKIT-
 ULKER,Ülker Bisküvi,Gıda,PARASAL0 PARASAL
 ULUSE,Ulusoy Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,PARASAL0 NAKIT- PARASAL
-ULUUN,Ulusoy Un,Gıda,
+ULUUN,Ulusoy Un,Gıda,PAHALI
 UNLU,Ünlü Yatırım Holding,Aracı Kurumlar,ZARAR NAKIT-
 USAK,Uşak Seramik,Seramik,ZARAR PARASAL0 NAKIT-
 USHOL,Marka Yatırım Holding,Holdingler,ZARAR KUCULME
