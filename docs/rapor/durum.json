@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T20:49:58+00:00",
+ "guncelleme": "2026-12-27T16:17:29+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
@@ -11,11 +11,11 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-25; son kapanış İş Yatırım'dan: 4 hisse"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-25; son kapanış İş Yatırım'dan: 1 hisse"
   },
   "tablo": {
    "durum": "tamam",
-   "detay": "Yeni rapor beklenen hisse yok (tüm kayıtlar güncel)"
+   "detay": "30 hisse kontrol edildi, 0 yeni rapor kaydedildi; MARTI: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir.; MRGYO: net parasal pozisyon satırı yok; şirket TMS 29 uygulamıyor olabilir (ör. fonksiyonel para birimi USD). Nominal modda analiz edilir."
   },
   "tamamla": {
    "durum": "tamam",
