@@ -388,6 +388,7 @@ def to_english(page: str, depth: int, here: str) -> str:
     page = re.sub(r"<nav class='nav'>.*?</nav>", theme.nav_html(active.group(1) if active else "", root, "en", here), page, count=1, flags=re.S)
     page = re.sub(r"<footer>.*?</footer>", lambda m: theme.foot_html("en", root), page, count=1, flags=re.S)
     page = page.replace('<html lang="tr">', '<html lang="en">', 1)
+    page = page.replace(" hisse analizi: bilanço ve değerleme · KAPSAM</title>", " stock analysis: financials and valuation · KAPSAM</title>", 1)
     # metin, öznitelik ve betik içindeki sabit ifadeler; sayılar yalnızca metin düğümlerinde
     parts = re.split(r"(<style>.*?</style>|<script.*?</script>|<[^>]+>)", page, flags=re.S)
     out = []

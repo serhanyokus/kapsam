@@ -127,11 +127,14 @@ def seo_head(title: str, lang: str = "tr", here: str = "") -> str:
     here = here or "index.html"
     tr_url, en_url = SITE + here, SITE + "en/" + here
     url = tr_url if lang == "tr" else en_url
+    if here == "index.html":                       # ana sayfanın tek adresi: klasörün kendisi
+        tr_url, en_url = SITE, SITE + "en/"
+        url = tr_url if lang == "tr" else en_url
     t = _h.escape(re.sub(r"\s+", " ", title).strip() or "KAPSAM")
     desc = ({"tr": f"{t} — TMS 29'a göre düzeltilmiş çeyrekler, temel kâr, İNA (DCF) değerlemesi, kâr kalitesi ve risk göstergeleri. "
                    "Borsa İstanbul, her iş günü güncellenir.",
              "en": f"{t} — IAS 29-adjusted quarters, core earnings, DCF valuation, earnings quality and risk metrics. "
-                   "Borsa Istanbul, updated every business day."})[lang]
+                   "Borsa Istanbul, updated every business day."})[lang].replace("'", "&#39;")      # kesme işareti özniteliği kapatmasın
     img = SITE + "og.png"
     return ("<!--seo-->"
             f"<meta name='google-site-verification' content='{GSC_VERIFY}'>"
@@ -150,6 +153,21 @@ def _title_of(page: str) -> str:
     m = re.search(r"<title>(.*?)</title>", page, flags=re.S)
     import html as _h
     return _h.unescape(m.group(1)) if m else "KAPSAM"
+
+
+def company_title(page: str, lang: str = "tr") -> str:
+    """Şirket sayfasının sekme ve arama başlığı: ad, kod ve sayfanın ne olduğu. Başka sayfada başlık değişmez."""
+    import html as _h
+    old = _title_of(page)
+    m = re.match(r"([A-Z0-9]{3,6}) · KAPSAM ", old)
+    h = re.search(r"<h1[^>]*>(.*?)</h1>", page, flags=re.S)
+    if not m or not h:
+        return page
+    name = _h.unescape(re.sub(r"<[^>]+>", "", h.group(1))).split(" · ", 1)
+    name = name[1].split(":")[0].strip() if len(name) == 2 else ""
+    who = f"{name} ({m.group(1)})" if name and name != m.group(1) else m.group(1)
+    new = who + {"tr": " hisse analizi: bilanço ve değerleme · KAPSAM", "en": " stock analysis: financials and valuation · KAPSAM"}[lang]
+    return re.sub(r"<title>.*?</title>", lambda _: f"<title>{_h.escape(new, quote=False)}</title>", page, count=1, flags=re.S)
 
 
 def pct(v, d: int = 1, sign: bool = False) -> str:
@@ -197,6 +215,7 @@ def restyle(page: str, active: str = "", root: str = "", lang: str = "tr", here:
         page = page.replace("</head>", "<style>" + CSS + "</style></head>", 1)
     nav = nav_html(active, root, lang, here) + "<main>"
     foot = "</main>" + foot_html(lang, root)
+    page = company_title(page, lang)
     if "<!--seo-->" not in page:
         page = page.replace("</head>", seo_head(_title_of(page), lang, here) + "</head>", 1)
     page = re.sub(r"<body[^>]*>", lambda m: m.group(0) + nav, page, count=1)
