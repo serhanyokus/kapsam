@@ -78,7 +78,7 @@ AZTEK,Aztek Teknoloji,Teknoloji,ZARAR BORC KUCULME
 BAGFS,Bandırma Gübre Fabrikaları A.Ş,Tarım Kimyasalları,ZARAR PARASAL0 BORC KUCULME
 BAHKM,Bahadır Kimya,Kimyasal Ürün,ZARAR KUCULME
 BAKAB,Bak Ambalaj,Kağıt Ürünleri,PARASAL KUCULME
-BALAT,Balatacılar Balatacılık,Otomotiv Parçası,NAKIT- KUCULME PAHALI
+BALAT,Balatacılar Balatacılık,Otomotiv Parçası,NAKIT- KUCULME
 BALSU,Balsu Gıda,Gıda,PARASAL0 NAKIT- KUCULME
 BANVT,Banvit,Hayvancılık,ZARAR PARASAL0 NAKIT- KUCULME
 BARMA,Barem Ambalaj,Kağıt Ürünleri,ZARAR PARASAL0 BORC SERBEST
@@ -276,7 +276,7 @@ HKTM,Hidropar,Endüstriyel Makine -Teçhizat Üretim,ZARAR BORC KUCULME SERBEST
 HLGYO,Halk GYO,GYO,NAKIT- KUCULME
 HOROZ,Horoz Lojistik,Ulaştırma-Lojistik,ZARAR PARASAL0 BORC
 HRKET,Hareket Proje,Endüstriyel Makine -Teçhizat Üretim,ZARAR PARASAL0 PARASAL
-HTTBT,Hitit Bilgisayar,Teknoloji,SERBEST PAHALI
+HTTBT,Hitit Bilgisayar,Teknoloji,SERBEST
 HUBVC,Hub Girişim Ser. Y.O.,Yatırım Ortaklıkları,ZARAR NAKIT-
 HUNER,Hun Enerji,Elektrik Üretim,ZARAR KUCULME SERBEST
 HURGZ,Hürriyet,Medya,ZARAR KUCULME SERBEST
@@ -387,7 +387,7 @@ MARBL,Tureks Turunç,Madencilik,PAHALI
 MARMR,Marmara Holding,Kimyasal Ürün,
 MARTI,Martı Otel İşletmeleri,Turizm,ZARAR BORC
 MASFN,Masfen Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,FDISI
-MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,
+MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,PAHALI
 MCARD,MetropolCard,Teknoloji,SERBEST
 MEDTR,Meditera Tıbbi Malzeme,Sağlık ve İlaç,KUCULME PAHALI
 MEGAP,Mega Polietilen Köpük,Tekstil Entegre,ZARAR NAKIT- KUCULME
@@ -506,7 +506,7 @@ SDTTR,SDT Uzay,Savunma,ZARAR BORC KUCULME SERBEST
 SEGMN,Seğmen Gıda,Gıda,KUCULME PAHALI
 SEGYO,Şeker GYO,GYO,ZARAR PARASAL0 NAKIT-
 SEKUR,Sekuro Plastik,Kimyasal Ürün,ZARAR NAKIT- KUCULME
-SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME
+SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME PAHALI
 SELVA,Selva Gıda,Gıda,ZARAR PARASAL0 NAKIT- BORC KUCULME
 SERNT,Seranit Granit,İnşaat Malzemeleri,ZARAR BORC KUCULME
 SEYKM,Seyitler Kimya,Kimyasal Ürün,PAHALI
