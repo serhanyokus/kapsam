@@ -6,7 +6,7 @@ ACSEL,Acıselsan Acıpayam Selüloz,Kimyasal Ürün,PARASAL0 PARASAL
 ADEL,Adel Kalemcilik,Kırtasiye,ZARAR PARASAL0 BORC
 ADESE,Adese AVM,GYO,ZARAR
 ADGYO,Adra GYO,GYO,ZARAR PARASAL0 KUCULME
-AEFES,Anadolu Efes,Meşrubat / İçecek,PARASAL
+AEFES,Anadolu Efes,Meşrubat / İçecek,PARASAL HABER-
 AFYON,Afyon Çimento,Çimento,
 AGESA,Agesa Hayat ve Emeklilik,Sigorta,
 AGHOL,Anadolu Grubu Holding,Holdingler,PARASAL0 PARASAL KUCULME PAHALI
@@ -171,7 +171,7 @@ DOAS,Doğuş Otomotiv,Otomotiv,ZARAR PARASAL0 PARASAL KUCULME
 DOFER,Dofer Yapı,Demir-Çelik Temel,ZARAR
 DOFRB,Dof Robotik,Teknoloji,NAKIT- FDISI PAHALI
 DOGUB,Doğusan,İnşaat Malzemeleri,ZARAR PARASAL0 KUCULME
-DOHOL,Doğan Holding,Holdingler,KUCULME
+DOHOL,Doğan Holding,Holdingler,KUCULME HABER-
 DOKTA,Döktaş Dökümcülük,Otomotiv Parçası,ZARAR BORC
 DUNYH,Dünya Holding,Gıda,ZARAR
 DURDO,Duran Doğan Basım,Kağıt Ürünleri,ZARAR PARASAL0 KUCULME
@@ -251,7 +251,7 @@ GLRMK,Gülermak Ağır Sanayi,İnşaat- Taahhüt,NAKIT-
 GLRYH,Güler Yatırım Holding,Holdingler,KUCULME PAHALI
 GLYHO,Global Yatırım Holding,Holdingler,BORC
 GMTAS,Gimat Mağazacılık,Perakande - Ticaret,ZARAR NAKIT- KUCULME
-GOKNR,Göknur Gıda,Gıda,KUCULME PAHALI
+GOKNR,Göknur Gıda,Gıda,KUCULME
 GOLDA,Golda Gıda,Gıda,ZARAR KUCULME
 GOLTS,Göltaş Çimento,Çimento,BORC PARASAL FDISI
 GOODY,Goodyear,Otomotiv Lastiği,ZARAR PARASAL0 KUCULME
@@ -276,7 +276,7 @@ HKTM,Hidropar,Endüstriyel Makine -Teçhizat Üretim,ZARAR BORC KUCULME SERBEST
 HLGYO,Halk GYO,GYO,NAKIT- KUCULME
 HOROZ,Horoz Lojistik,Ulaştırma-Lojistik,ZARAR PARASAL0 BORC
 HRKET,Hareket Proje,Endüstriyel Makine -Teçhizat Üretim,ZARAR PARASAL0 PARASAL
-HTTBT,Hitit Bilgisayar,Teknoloji,SERBEST
+HTTBT,Hitit Bilgisayar,Teknoloji,SERBEST PAHALI
 HUBVC,Hub Girişim Ser. Y.O.,Yatırım Ortaklıkları,ZARAR NAKIT-
 HUNER,Hun Enerji,Elektrik Üretim,ZARAR KUCULME SERBEST
 HURGZ,Hürriyet,Medya,ZARAR KUCULME SERBEST
@@ -387,7 +387,7 @@ MARBL,Tureks Turunç,Madencilik,PAHALI
 MARMR,Marmara Holding,Kimyasal Ürün,
 MARTI,Martı Otel İşletmeleri,Turizm,ZARAR BORC
 MASFN,Masfen Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,FDISI
-MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,PAHALI
+MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,
 MCARD,MetropolCard,Teknoloji,SERBEST
 MEDTR,Meditera Tıbbi Malzeme,Sağlık ve İlaç,KUCULME PAHALI
 MEGAP,Mega Polietilen Köpük,Tekstil Entegre,ZARAR NAKIT- KUCULME
@@ -506,7 +506,7 @@ SDTTR,SDT Uzay,Savunma,ZARAR BORC KUCULME SERBEST
 SEGMN,Seğmen Gıda,Gıda,KUCULME PAHALI
 SEGYO,Şeker GYO,GYO,ZARAR PARASAL0 NAKIT-
 SEKUR,Sekuro Plastik,Kimyasal Ürün,ZARAR NAKIT- KUCULME
-SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME PAHALI
+SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,NAKIT- KUCULME HABER-
 SELVA,Selva Gıda,Gıda,ZARAR PARASAL0 NAKIT- BORC KUCULME
 SERNT,Seranit Granit,İnşaat Malzemeleri,ZARAR BORC KUCULME
 SEYKM,Seyitler Kimya,Kimyasal Ürün,PAHALI
@@ -548,7 +548,7 @@ TEKTU,Tek-Art Turizm,Turizm,ZARAR PARASAL0 NAKIT-
 TEZOL,Europap Tezol,Kağıt Ürünleri,ZARAR KUCULME
 TGSAS,TGS Dış Ticaret,Pazarlama,NAKIT
 THYAO,Türk Hava Yolları,Havayolları ve Hizm.,BORC FDISI
-TKFEN,Tekfen Holding,İnşaat- Taahhüt,ZARAR PARASAL0 KUCULME
+TKFEN,Tekfen Holding,İnşaat- Taahhüt,ZARAR PARASAL0 KUCULME HABER-
 TKNKA,Teknika Plastik,Petrol,ZARAR PARASAL0 PARASAL KUCULME
 TKNSA,Teknosa İç ve Dış Tic.,Perakande - Ticaret,ZARAR PARASAL0 BORC KUCULME
 TLMAN,Trabzon Liman İşletmeciliği,Ulaştırma-Lojistik,ZARAR NAKIT- KUCULME
@@ -579,7 +579,7 @@ UFUK,Ufuk Yat.Yön.ve Gay. AŞ.,Fin.Kiralama ve Faktoring,NAKIT-
 ULAS,Ulaşlar Turizm Yatırımları,Turizm,ZARAR NAKIT-
 ULKER,Ülker Bisküvi,Gıda,PARASAL0 PARASAL
 ULUSE,Ulusoy Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,PARASAL0 NAKIT- PARASAL
-ULUUN,Ulusoy Un,Gıda,PAHALI
+ULUUN,Ulusoy Un,Gıda,
 UNLU,Ünlü Yatırım Holding,Aracı Kurumlar,ZARAR NAKIT-
 USAK,Uşak Seramik,Seramik,ZARAR PARASAL0 NAKIT-
 USHOL,Marka Yatırım Holding,Holdingler,ZARAR KUCULME

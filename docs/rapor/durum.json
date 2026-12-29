@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T00:17:19+00:00",
+ "guncelleme": "2026-12-29T21:54:53+00:00",
  "adimlar": {
   "makro": {
    "durum": "tamam",
@@ -11,7 +11,7 @@
   },
   "fiyat": {
    "durum": "tamam",
-   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-28; son kapanış İş Yatırım'dan: 625 hisse"
+   "detay": "629/629 hisse (takip listesi 32/32), son tarih 2026-12-29; son kapanış İş Yatırım'dan: 625 hisse"
   },
   "tablo": {
    "durum": "tamam",
@@ -23,7 +23,7 @@
   },
   "risk": {
    "durum": "tamam",
-   "detay": "628 hisse; medyan yıllık oynaklık %53, medyan beta 0.82, ort. korelasyon 0.24; korelasyon, kovaryans ve Ledoit–Wolf matrisleri 628 hisse (az veri: 15)"
+   "detay": "628 hisse; medyan yıllık oynaklık %53, medyan beta 0.82, ort. korelasyon 0.24; korelasyon, kovaryans ve Ledoit–Wolf matrisleri 628 hisse (az veri: 14)"
   },
   "oranlar": {
    "durum": "tamam",
@@ -31,11 +31,11 @@
   },
   "gundem": {
    "durum": "tamam",
-   "detay": "12 gösterge, 60 makro başlık, 59 şirketin haberleri; risk primi eki %0; 1 uyarı"
+   "detay": "12 gösterge, 60 makro başlık, 60 şirketin haberleri; risk primi eki %0"
   },
   "kalite": {
    "durum": "tamam",
-   "detay": "46 şirkette bayrak yok, 571 şirkette en az bir bayrak"
+   "detay": "48 şirkette bayrak yok, 569 şirkette en az bir bayrak"
   },
   "tarama": {
    "durum": "tamam",
