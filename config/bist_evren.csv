@@ -1,630 +1,630 @@
 kod,ad,sektor,kapanis,piyasa_degeri_mn_tl,sermaye_mn_tl,tur
-A1CAP,A1 Capital,Aracı Kurumlar,2.6,1755.0,675.0,sanayi
-A1YEN,A1 Yenilenebilir Enerji A.Ş.,Elektrik Üretim,1.21,726.0,600.0,sanayi
-AAGYO,Ağaoğlu GYO,GYO,7.64,5355.6,701.0,sanayi
-ACSEL,Acıselsan Acıpayam Selüloz,Kimyasal Ürün,75.75,812.2,10.7,sanayi
-ADEL,Adel Kalemcilik,Kırtasiye,18.4,4781.7,259.9,sanayi
-ADESE,Adese AVM,GYO,0.42,2116.8,5040.0,sanayi
-ADGYO,Adra GYO,GYO,47.22,25775.2,545.9,sanayi
-AEFES,Anadolu Efes,Meşrubat / İçecek,14.39,85203.9,5921.1,sanayi
-AFYON,Afyon Çimento,Çimento,9.82,3928.0,400.0,sanayi
-AGESA,Agesa Hayat ve Emeklilik,Sigorta,217.2,39096.0,180.0,sigorta
-AGHOL,Anadolu Grubu Holding,Holdingler,23.46,57133.2,2435.3,sanayi
-AGROT,Agrotech Yüksek Teknoloji,Diğer,0.98,2352.0,2400.0,sanayi
-AGYO,Atakule GYO,GYO,5.59,1472.1,263.3,sanayi
-AHGAZ,Ahlatçı Doğalgaz,Elektrik - Doğalgaz Dağıtım,50.95,132470.0,2600.0,sanayi
-AHSGY,Ahes GYO,GYO,7.38,5324.7,721.5,sanayi
-AKBNK,Akbank,Bankacılık,59.3,308360.0,5200.0,banka
-AKCNS,Akçansa,Çimento,143.9,27549.2,191.4,sanayi
-AKENR,Akenerji,Elektrik Üretim,6.64,4841.6,729.2,sanayi
-AKFGY,Akfen GYO,GYO,1.75,6825.0,3900.0,sanayi
-AKFIS,Akfen İnşaat,İnşaat- Taahhüt,13.85,52900.1,3819.5,sanayi
-AKFYE,Akfen Yenilenebilir Enerji,Elektrik Üretim,2.58,18529.0,7181.8,sanayi
-AKGRT,Aksigorta,Sigorta,3.88,6254.6,1612.0,sigorta
-AKHAN,Akhan Un,Gıda,25.52,6975.9,273.4,sanayi
-AKMGY,Akmerkez GYO,GYO,180.1,6711.2,37.3,sanayi
-AKSA,Aksa,Endüstriyel Tekstil,9.86,38306.1,3885.0,sanayi
-AKSEN,Aksa Enerji,Elektrik Üretim,62.85,77075.4,1226.3,sanayi
-AKSGY,Akis GYO,GYO,8.12,19609.8,2415.0,sanayi
-AKSUE,Aksu Enerji,Elektrik Üretim,13.4,884.4,66.0,sanayi
+A1CAP,A1 Capital,Aracı Kurumlar,2.77,1869.8,675.0,sanayi
+A1YEN,A1 Yenilenebilir Enerji A.Ş.,Elektrik Üretim,1.26,756.0,600.0,sanayi
+AAGYO,Ağaoğlu GYO,GYO,7.66,5369.7,701.0,sanayi
+ACSEL,Acıselsan Acıpayam Selüloz,Kimyasal Ürün,79.0,847.0,10.7,sanayi
+ADEL,Adel Kalemcilik,Kırtasiye,18.55,4820.7,259.9,sanayi
+ADESE,Adese AVM,GYO,0.43,2167.2,5040.0,sanayi
+ADGYO,Adra GYO,GYO,50.5,27565.6,545.9,sanayi
+AEFES,Anadolu Efes,Meşrubat / İçecek,14.65,86743.4,5921.1,sanayi
+AFYON,Afyon Çimento,Çimento,10.0,4000.0,400.0,sanayi
+AGESA,Agesa Hayat ve Emeklilik,Sigorta,221.0,39780.0,180.0,sigorta
+AGHOL,Anadolu Grubu Holding,Holdingler,23.7,57717.7,2435.3,sanayi
+AGROT,Agrotech Yüksek Teknoloji,Diğer,1.02,2448.0,2400.0,sanayi
+AGYO,Atakule GYO,GYO,5.83,1535.3,263.3,sanayi
+AHGAZ,Ahlatçı Doğalgaz,Elektrik - Doğalgaz Dağıtım,51.4,133640.0,2600.0,sanayi
+AHSGY,Ahes GYO,GYO,8.11,5851.4,721.5,sanayi
+AKBNK,Akbank,Bankacılık,60.25,313300.0,5200.0,banka
+AKCNS,Akçansa,Çimento,145.1,27779.0,191.4,sanayi
+AKENR,Akenerji,Elektrik Üretim,6.89,5023.9,729.2,sanayi
+AKFGY,Akfen GYO,GYO,1.8,7020.0,3900.0,sanayi
+AKFIS,Akfen İnşaat,İnşaat- Taahhüt,14.16,54084.2,3819.5,sanayi
+AKFYE,Akfen Yenilenebilir Enerji,Elektrik Üretim,2.68,19247.2,7181.8,sanayi
+AKGRT,Aksigorta,Sigorta,4.0,6448.0,1612.0,sigorta
+AKHAN,Akhan Un,Gıda,26.28,7183.6,273.4,sanayi
+AKMGY,Akmerkez GYO,GYO,182.5,6800.7,37.3,sanayi
+AKSA,Aksa,Endüstriyel Tekstil,9.99,38811.2,3885.0,sanayi
+AKSEN,Aksa Enerji,Elektrik Üretim,64.0,78485.6,1226.3,sanayi
+AKSGY,Akis GYO,GYO,8.19,19778.9,2415.0,sanayi
+AKSUE,Aksu Enerji,Elektrik Üretim,13.75,907.5,66.0,sanayi
 AKYHO,Akdeniz Yatırım Holding,Holdingler,1.36,337.5,248.2,sanayi
-ALARK,Alarko Holding,Holdingler,103.6,43201.2,417.0,sanayi
-ALBRK,Albaraka Türk,Bankacılık,6.84,17100.0,2500.0,banka
-ALBTN,Albayrak Hazır Beton,Çimento,18.7,4675.0,250.0,sanayi
-ALCAR,Alarko Carrier,Dayanıklı Tüketim,680.0,7344.0,10.8,sanayi
-ALCTL,Alcatel Teletaş,İletişim Cihazları,60.5,2341.4,38.7,sanayi
-ALFAS,Alfa Solar,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,20.7,7617.6,368.0,sanayi
-ALGYO,Alarko GYO,GYO,2.33,4726.6,2028.6,sanayi
-ALKA,Alkim Kağıt,Kağıt Ürünleri,4.31,3167.9,735.0,sanayi
-ALKIM,Alkim,Kimyasal Ürün,9.9,2970.0,300.0,sanayi
-ALKLC,Altınkılıç Gıda,Gıda,24.92,2791.0,112.0,sanayi
-ALTNY,Altınay Savunma,Savunma,12.82,12820.0,1000.0,sanayi
+ALARK,Alarko Holding,Holdingler,105.4,43951.8,417.0,sanayi
+ALBRK,Albaraka Türk,Bankacılık,6.96,17400.0,2500.0,banka
+ALBTN,Albayrak Hazır Beton,Çimento,19.72,4930.0,250.0,sanayi
+ALCAR,Alarko Carrier,Dayanıklı Tüketim,690.0,7452.0,10.8,sanayi
+ALCTL,Alcatel Teletaş,İletişim Cihazları,63.95,2474.9,38.7,sanayi
+ALFAS,Alfa Solar,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,22.76,8375.7,368.0,sanayi
+ALGYO,Alarko GYO,GYO,2.39,4848.4,2028.6,sanayi
+ALKA,Alkim Kağıt,Kağıt Ürünleri,4.41,3241.4,735.0,sanayi
+ALKIM,Alkim,Kimyasal Ürün,10.0,3000.0,300.0,sanayi
+ALKLC,Altınkılıç Gıda,Gıda,25.32,2835.8,112.0,sanayi
+ALTNY,Altınay Savunma,Savunma,13.61,13610.0,1000.0,sanayi
 ALVES,Alves Kablo,Kablo,0.31,496.0,1600.0,sanayi
-ANELE,Anel Elektrik,İnşaat Malzemeleri,10.8,2862.0,265.0,sanayi
-ANGEN,Anatolia Biyoteknoloji,Sağlık ve İlaç,10.41,2290.2,220.0,sanayi
-ANHYT,Anadolu Hayat Emeklilik A.Ş.,Sigorta,83.2,35776.0,430.0,sigorta
-ANSGR,Anadolu Sigorta,Sigorta,23.08,46160.0,2000.0,sigorta
-ARASE,Doğu Aras Enerji,Elektrik - Doğalgaz Dağıtım,45.98,11495.0,250.0,sanayi
-ARCLK,Arçelik,Dayanıklı Tüketim,56.6,38246.2,675.7,sanayi
-ARDYZ,ARD Grup Bilişim,Teknoloji,49.52,15959.0,322.3,sanayi
-ARENA,Arena Bilgisayar,Bilgisayar Toptancılığı,10.22,1022.0,100.0,sanayi
-ARFYE,Arf Bio Enerji,Elektrik Üretim,13.05,2386.0,182.8,sanayi
-ARMGD,Armada Gıda,Gıda,40.16,10601.5,264.0,sanayi
-ARSAN,Arsan Holding,Tekstil Entegre,3.19,5620.8,1762.0,sanayi
-ARTMS,Artemis Halı,Tekstil Entegre,28.4,1988.0,70.0,sanayi
-ARZUM,Arzum Ev Aletleri,Dayanıklı Tüketim,0.74,444.0,600.0,sanayi
-ASELS,Aselsan,Savunma,397.5,1812600.0,4560.0,sanayi
-ASGYO,Asce GYO,GYO,8.23,5423.6,659.0,sanayi
-ASTOR,Astor Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,141.9,141616.2,998.0,sanayi
-ASUZU,Anadolu Isuzu,Otomotiv,34.34,8653.7,252.0,sanayi
-ATAGY,Ata GYO,GYO,7.1,337.3,47.5,sanayi
-ATAKP,Atakey Patates,Gıda,31.82,4415.6,138.8,sanayi
-ATATP,ATP Bilgisayar,Teknoloji,185.9,17428.1,93.8,sanayi
-ATATR,Ata Turizm,Turizm,3.67,2946.4,802.8,sanayi
-ATEKS,Akın Tekstil,Tekstil Entegre,57.3,1444.0,25.2,sanayi
-ATLAS,Atlas YO,Yatırım Ortaklıkları,3.58,214.8,60.0,sanayi
-ATSYH,Atlantis YO,Holdingler,66.0,528.0,8.0,sanayi
-AVGYO,Avrasya YO,GYO,13.53,1509.9,111.6,sanayi
-AVHOL,Avrupa Yatırım Holding,Holdingler,19.04,709.2,37.3,sanayi
-AVOD,Avod Kurutulmuş Gıda,Gıda,1.41,380.7,270.0,sanayi
-AVPGY,Avrupakent GYO,GYO,47.12,18848.0,400.0,sanayi
-AVTUR,Avrasya Petrol&Turistik Tesis,Turizm,7.07,318.2,45.0,sanayi
-AYCES,Altınyunus Çesme,Turizm,285.5,7137.5,25.0,sanayi
-AYDEM,Aydem Enerji,Elektrik Üretim,16.38,11547.9,705.0,sanayi
-AYEN,Ayen Enerji,Elektrik Üretim,21.08,5849.7,277.5,sanayi
-AYES,Ayes Çelik Hasır & Çit,İnşaat Malzemeleri,5.9,2950.0,500.0,sanayi
-AYGAZ,Aygaz,Petrol,260.75,57313.0,219.8,sanayi
-AZTEK,Aztek Teknoloji,Teknoloji,2.19,2190.0,1000.0,sanayi
-BAGFS,Bandırma Gübre Fabrikaları A.Ş,Tarım Kimyasalları,13.03,1759.1,135.0,sanayi
-BAHKM,Bahadır Kimya,Kimyasal Ürün,166.3,9146.5,55.0,sanayi
-BAKAB,Bak Ambalaj,Kağıt Ürünleri,21.2,1526.4,72.0,sanayi
-BALAT,Balatacılar Balatacılık,Otomotiv Parçası,31.04,430.8,13.9,sanayi
+ANELE,Anel Elektrik,İnşaat Malzemeleri,11.23,2976.0,265.0,sanayi
+ANGEN,Anatolia Biyoteknoloji,Sağlık ve İlaç,11.45,2519.0,220.0,sanayi
+ANHYT,Anadolu Hayat Emeklilik A.Ş.,Sigorta,83.65,35969.5,430.0,sigorta
+ANSGR,Anadolu Sigorta,Sigorta,22.98,45960.0,2000.0,sigorta
+ARASE,Doğu Aras Enerji,Elektrik - Doğalgaz Dağıtım,46.5,11625.0,250.0,sanayi
+ARCLK,Arçelik,Dayanıklı Tüketim,57.5,38854.4,675.7,sanayi
+ARDYZ,ARD Grup Bilişim,Teknoloji,52.95,17064.4,322.3,sanayi
+ARENA,Arena Bilgisayar,Bilgisayar Toptancılığı,10.17,1017.0,100.0,sanayi
+ARFYE,Arf Bio Enerji,Elektrik Üretim,13.16,2406.1,182.8,sanayi
+ARMGD,Armada Gıda,Gıda,38.76,10231.9,264.0,sanayi
+ARSAN,Arsan Holding,Tekstil Entegre,3.2,5638.4,1762.0,sanayi
+ARTMS,Artemis Halı,Tekstil Entegre,28.66,2006.2,70.0,sanayi
+ARZUM,Arzum Ev Aletleri,Dayanıklı Tüketim,0.75,450.0,600.0,sanayi
+ASELS,Aselsan,Savunma,394.75,1800060.0,4560.0,sanayi
+ASGYO,Asce GYO,GYO,8.46,5575.1,659.0,sanayi
+ASTOR,Astor Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,142.6,142314.8,998.0,sanayi
+ASUZU,Anadolu Isuzu,Otomotiv,35.68,8991.4,252.0,sanayi
+ATAGY,Ata GYO,GYO,7.09,336.8,47.5,sanayi
+ATAKP,Atakey Patates,Gıda,32.12,4457.2,138.8,sanayi
+ATATP,ATP Bilgisayar,Teknoloji,191.0,17906.3,93.8,sanayi
+ATATR,Ata Turizm,Turizm,3.83,3074.9,802.8,sanayi
+ATEKS,Akın Tekstil,Tekstil Entegre,57.95,1460.3,25.2,sanayi
+ATLAS,Atlas YO,Yatırım Ortaklıkları,3.63,217.8,60.0,sanayi
+ATSYH,Atlantis YO,Holdingler,65.0,520.0,8.0,sanayi
+AVGYO,Avrasya YO,GYO,13.62,1520.0,111.6,sanayi
+AVHOL,Avrupa Yatırım Holding,Holdingler,19.07,710.4,37.3,sanayi
+AVOD,Avod Kurutulmuş Gıda,Gıda,1.46,394.2,270.0,sanayi
+AVPGY,Avrupakent GYO,GYO,47.72,19088.0,400.0,sanayi
+AVTUR,Avrasya Petrol&Turistik Tesis,Turizm,7.11,320.0,45.0,sanayi
+AYCES,Altınyunus Çesme,Turizm,290.5,7262.5,25.0,sanayi
+AYDEM,Aydem Enerji,Elektrik Üretim,17.56,12379.8,705.0,sanayi
+AYEN,Ayen Enerji,Elektrik Üretim,21.46,5955.2,277.5,sanayi
+AYES,Ayes Çelik Hasır & Çit,İnşaat Malzemeleri,6.03,3015.0,500.0,sanayi
+AYGAZ,Aygaz,Petrol,260.5,57258.1,219.8,sanayi
+AZTEK,Aztek Teknoloji,Teknoloji,2.22,2220.0,1000.0,sanayi
+BAGFS,Bandırma Gübre Fabrikaları A.Ş,Tarım Kimyasalları,13.48,1819.8,135.0,sanayi
+BAHKM,Bahadır Kimya,Kimyasal Ürün,165.8,9119.0,55.0,sanayi
+BAKAB,Bak Ambalaj,Kağıt Ürünleri,22.1,1591.2,72.0,sanayi
+BALAT,Balatacılar Balatacılık,Otomotiv Parçası,31.3,434.4,13.9,sanayi
 BALSU,Balsu Gıda,Gıda,7.9,8784.8,1112.0,sanayi
-BANVT,Banvit,Hayvancılık,117.6,11762.8,100.0,sanayi
-BARMA,Barem Ambalaj,Kağıt Ürünleri,2.99,784.9,262.5,sanayi
-BASCM,Baştaş Başkent Çimento Sanayi,Çimento,9.08,5992.8,660.0,sanayi
-BASGZ,Başkent Doğalgaz,Elektrik - Doğalgaz Dağıtım,36.74,25718.0,700.0,sanayi
-BAYRK,Bayrak EBT Taban,Tekstil Entegre,2.07,517.5,250.0,sanayi
-BEGYO,Batı Ege GYO,GYO,2.82,2298.3,815.0,sanayi
-BERA,Bera Holding,Holdingler,9.32,6367.4,683.2,sanayi
-BESLR,Besler Gıda,Gıda,8.7,5759.4,662.0,sanayi
-BESTE,Best Brands Grup,Elektrik Üretim,13.36,2514.4,188.2,sanayi
-BETAE,Beta Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,46.1,18670.5,405.0,sanayi
-BEYAZ,Beyaz Filo,Ulaştırma-Lojistik,11.99,1195.3,99.7,sanayi
-BFREN,Bosch Fren,Otomotiv Parçası,87.95,10775.9,122.5,sanayi
-BIENY,Bien Yapı,Seramik,14.2,5126.2,361.0,sanayi
-BIGCH,BigChefs,Gıda,1.73,925.6,535.0,sanayi
-BIGEN,Birleşim Grup Enerji,Elektrik Üretim,26.28,15163.6,577.0,sanayi
-BIGTK,Big Medya,Medya,38.04,1286.2,33.8,sanayi
-BIMAS,Bim Birleşik Mağazalar A.Ş,Perakande - Ticaret,409.0,490800.0,1200.0,sanayi
-BINBN,BinBin,Ulaştırma-Lojistik,28.6,3203.2,112.0,sanayi
-BINHO,1000 Yatırımlar,Holdingler,2.78,3586.6,1290.2,sanayi
-BIOEN,Biotrend Enerji,Elektrik Üretim,12.73,6365.0,500.0,sanayi
-BIZIM,Bizim Toptan,Perakande - Ticaret,12.0,965.7,80.5,sanayi
-BJKAS,Beşiktaş,Spor,1.1,4801.0,4364.6,sanayi
-BKRGY,Bakırcı GYO,GYO,3.91,2611.9,668.0,sanayi
-BLCYT,Bilici Yatırım,Tekstil Entegre,1.32,1320.0,1000.0,sanayi
-BLUME,Blume Metal Kimya,Turizm,32.54,5685.1,174.7,sanayi
-BMSCH,BMS Çelik Hasır,Demir-Çelik Döküm,6.94,694.0,100.0,sanayi
-BMSTL,BMS Birleşik Metal,Demir-Çelik Döküm,30.5,9150.0,300.0,sanayi
-BNTAS,Bantaş Bandırma Ambalaj,Kimyasal Ürün,5.07,1226.3,241.9,sanayi
-BOBET,Boğaziçi Beton,Çimento,13.73,5217.4,380.0,sanayi
-BORLS,Borlease Otomotiv,Ulaştırma-Lojistik,1.17,819.0,700.0,sanayi
-BORSK,Bor Şeker,Gıda,4.88,4684.8,960.0,sanayi
-BOSSA,Bossa,Tekstil Entegre,4.62,6006.0,1300.0,sanayi
-BRISA,Brisa,Otomotiv Lastiği,66.25,20214.0,305.1,sanayi
-BRKO,Birko Mensucat,Tekstil Entegre,5.39,754.6,140.0,sanayi
-BRKSN,Berkosan Yalıtım,İnşaat Malzemeleri,4.53,424.0,93.6,sanayi
-BRKVY,Birikim Varlık,Varlık Yönetim,26.6,1489.6,56.0,sanayi
-BRLSM,Birlesim Mühendislik,İnşaat Malzemeleri,8.27,1852.5,224.0,sanayi
-BRMEN,Birlik Mensucat,Tekstil Entegre,3.97,354.3,89.3,sanayi
-BRSAN,Borusan Birleşik Boru Fab.,Demir-Çelik Temel,716.5,101579.3,141.8,sanayi
-BRYAT,Borusan Yatırım,Holdingler,1137.0,31978.1,28.1,sanayi
-BSOKE,Batıçim Çimento,Çimento,4.59,7344.0,1600.0,sanayi
-BTCIM,Batıçim,Çimento,1.5,8370.0,5580.0,sanayi
-BUCIM,Bursa Çimento,Çimento,1.4,6300.0,4500.0,sanayi
-BULGS,Bulls GSYO,Yatırım Ortaklıkları,5.33,1428.4,268.0,sanayi
-BURCE,Burçelik,Demir-Çelik Döküm,15.3,1288.9,84.2,sanayi
-BURVA,Burçelik Vana Sanayii,İnşaat Malzemeleri,178.0,1307.9,7.3,sanayi
-BVSAN,Bülbüloğlu Vinç,İnşaat Malzemeleri,53.1,1996.6,37.6,sanayi
-BYDNR,Baydöner,Gıda,11.7,982.8,84.0,sanayi
-CANTE,Çan2 Termik A.S,Elektrik Üretim,0.78,7800.0,10000.0,sanayi
-CASA,Casa Emtia Petrol Kim.Tür.AŞ,Perakande - Ticaret,37.68,184.6,4.9,sanayi
-CATES,Çates Elektrik,Elektrik Üretim,22.98,3796.3,165.2,sanayi
-CCOLA,Coca-Cola İçecek A.Ş,Meşrubat / İçecek,77.95,218110.2,2798.1,sanayi
-CELHA,Çelik Halat,Demir-Çelik Temel,31.1,11989.0,385.5,sanayi
-CEMAS,Çemaş Döküm,Demir-Çelik Döküm,1.58,1249.8,791.0,sanayi
-CEMTS,Çemtas,Demir-Çelik Temel,4.48,2240.0,500.0,sanayi
-CEMZY,Cem Zeytin,Gıda,6.9,15870.0,2300.0,sanayi
-CEOEM,CEO Event Medya,Medya,14.08,619.5,44.0,sanayi
-CGCAM,Çağdaş Cam,Cam,17.9,3007.2,168.0,sanayi
-CIMSA,Çimsa,Çimento,37.5,35459.7,945.6,sanayi
-CITAS,Çitlekçi Gıda,Gıda,101.5,18270.0,180.0,sanayi
-CLEBI,Çelebi,Havayolları ve Hizm.,1226.0,29791.8,24.3,sanayi
-CMBTN,Çimbeton,Çimento,888.0,1571.8,1.8,sanayi
-CMENT,Çimentaş,Çimento,225.0,19600.3,87.1,sanayi
-CONSE,Consus Enerji,Elektrik Üretim,1.19,917.5,771.0,sanayi
-COSMO,Cosmos Yatırım Holding,Holdingler,62.5,432.3,6.9,sanayi
-CRDFA,Creditwest Faktoring,Fin.Kiralama ve Faktoring,4.96,1488.0,300.0,sanayi
-CRFSA,Carrefoursa,Perakande - Ticaret,138.3,17671.1,127.8,sanayi
-CUSAN,Çuhadaroğlu Metal,Demir-Çelik Döküm,10.86,773.8,71.3,sanayi
-CVKMD,Cvk Maden,Madencilik,10.88,41126.4,3780.0,sanayi
-CWENE,Cw Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,15.0,16174.4,1078.3,sanayi
-DAGI,Dagi Giyim,Tekstil Entegre,4.57,1828.0,400.0,sanayi
-DAPGM,Dap Gayrimenkul,GYO,2.19,5803.5,2650.0,sanayi
-DARDL,Dardanel,Gıda,0.77,1805.2,2344.4,sanayi
-DCTTR,Dct Trading,Diğer,3.36,1310.4,390.0,sanayi
-DENGE,Denge Holding,Holdingler,1.21,726.0,600.0,sanayi
-DERHL,Derlüks Yatırım Holding,Deri Giyim,0.82,811.1,989.2,sanayi
-DERIM,Derimod,Deri Giyim,14.82,800.3,54.0,sanayi
-DESA,Desa Deri Sanayii,Deri Giyim,6.36,3116.4,490.0,sanayi
-DESPC,Despec Bilgisayar,Bilgisayar Toptancılığı,16.53,380.2,23.0,sanayi
-DEVA,Deva Holding,Sağlık ve İlaç,71.4,14281.4,200.0,sanayi
-DGATE,Datagate,Bilgisayar Toptancılığı,33.72,1011.6,30.0,sanayi
-DGGYO,Doğuş GYO,GYO,20.2,6706.6,332.0,sanayi
-DGNMO,Doğanlar Mobilya,Mobilya,7.52,2632.0,350.0,sanayi
-DIRIT,Diriteks Diriliş Tekstil,Tekstil Entegre,14.8,157.6,10.7,sanayi
-DITAS,Ditaş BDY,Otomotiv Parçası,4.65,790.5,170.0,sanayi
-DMRGD,DMR Unlu Mamüller,Gıda,9.2,13638.1,1482.4,sanayi
-DMSAS,Demisaş,Demir-Çelik Döküm,4.71,942.0,200.0,sanayi
-DNISI,Dinamik Isı Yalıtım,İnşaat Malzemeleri,2.97,1544.4,520.0,sanayi
-DOAS,Doğuş Otomotiv,Otomotiv,96.5,21230.0,220.0,sanayi
-DOCO,DO & CO Aktiengesellschaft,Ulaştırma-Lojistik,13445.0,147672.6,11.0,sanayi
-DOFER,Dofer Yapı,Demir-Çelik Temel,16.27,907.1,55.8,sanayi
-DOFRB,Dof Robotik,Teknoloji,48.58,7529.9,155.0,sanayi
-DOGUB,Doğusan,İnşaat Malzemeleri,27.36,1067.0,39.0,sanayi
-DOHOL,Doğan Holding,Holdingler,18.95,49592.1,2617.0,sanayi
-DOKTA,Döktaş Dökümcülük,Otomotiv Parçası,13.8,4471.2,324.0,sanayi
-DSTKF,Destek Finans Faktoring,Fin.Kiralama ve Faktoring,100.0,33333.3,333.3,sanayi
-DUNYH,Dünya Holding,Gıda,11.2,411.4,36.7,sanayi
-DURDO,Duran Doğan Basım,Kağıt Ürünleri,3.86,1930.0,500.0,sanayi
-DURKN,Durukan Şekerleme,Gıda,4.86,644.0,132.5,sanayi
-DYOBY,DYO Boya,Boya,7.38,2214.0,300.0,sanayi
-DZGYO,Deniz GYO,GYO,8.84,3536.0,400.0,sanayi
-EBEBK,Ebebek,Perakande - Ticaret,65.4,10464.0,160.0,sanayi
-ECILC,Eczacıbaşı İlaç,Sağlık ve İlaç,44.06,30192.6,685.3,sanayi
-ECOGR,Ecogreen,Elektrik Üretim,15.21,8213.4,540.0,sanayi
-ECZYT,Eczacıbaşı Yatırım,Holdingler,135.4,14217.0,105.0,sanayi
-EDATA,E-Data Teknoloji,Teknoloji,3.71,1492.1,402.2,sanayi
-EDIP,Edip Gayrimenkul Yat. San.,GYO,19.87,1291.6,65.0,sanayi
-EFOR,Efor Yat. San.,Gıda,16.5,35937.0,2178.0,sanayi
-EGEEN,Ege Endüstri,Otomotiv Parçası,3947.5,12434.6,3.2,sanayi
-EGEGY,Egeyapı GYO,GYO,18.5,3700.0,200.0,sanayi
-EGEPO,Egepol Hastanesi,Sağlık ve İlaç,4.36,2180.0,500.0,sanayi
-EGGUB,Ege Gübre,Tarım Kimyasalları,72.25,7225.0,100.0,sanayi
-EGPRO,Ege Profil,İnşaat Malzemeleri,31.84,17352.8,545.0,sanayi
-EGSER,Ege Seramik,Seramik,1.55,1116.0,720.0,sanayi
-EKDMR,Ekinciler,Demir-Çelik Temel,19.75,6320.0,320.0,sanayi
-EKGYO,Emlak Konut GYO,GYO,15.74,59812.0,3800.0,sanayi
-EKIM,Ekim Turizm,Ulaştırma-Lojistik,12.53,10425.0,832.0,sanayi
-EKIZ,Ekiz Yağ ve Sabun,Gıda,34.66,321.8,9.3,sanayi
-EKOS,Ekos Teknoloji,Endüstriyel Makine -Teçhizat Üretim,2.43,2721.6,1120.0,sanayi
-EKSUN,Eksun Gıda,Gıda,3.57,2142.0,600.0,sanayi
-ELITE,Elite Organik Gıda,Gıda,17.91,2321.1,129.6,sanayi
-EMKEL,Emek Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,4.03,604.5,150.0,sanayi
-EMNIS,Eminiş Ambalaj,Boya,124.0,768.8,6.2,sanayi
-EMPAE,Empa Elektronik,Teknoloji,30.1,5117.0,170.0,sanayi
-ENDAE,Enda Enerji,Elektrik Üretim,5.67,2478.9,437.2,sanayi
-ENERY,Enerya Enerji,Elektrik - Doğalgaz Dağıtım,17.32,155880.0,9000.0,sanayi
-ENJSA,Enerjisa Enerji,Elektrik - Doğalgaz Dağıtım,109.8,129681.4,1181.1,sanayi
-ENKAI,Enka İnşaat,İnşaat- Taahhüt,83.2,499200.0,6000.0,sanayi
-ENPRA,Enpara,Bankacılık,36.96,461086.7,12475.3,banka
-ENSRI,Ensari Deri,Deri Giyim,1.92,1048.3,546.0,sanayi
-ENTRA,Ic Enterra Yenilenebilir,Elektrik Üretim,4.64,18748.2,4040.6,sanayi
-EPLAS,Egeplast,İnşaat Malzemeleri,4.36,831.1,190.6,sanayi
-ERBOS,Erbosan,Demir-Çelik Döküm,75.55,1511.0,20.0,sanayi
-ERCB,Erciyas Çelik Boru,Demir-Çelik Temel,22.82,1774.7,77.8,sanayi
-EREGL,Ereğli Demir Çelik,Demir-Çelik Temel,31.68,221760.0,7000.0,sanayi
-ERSU,Ersu Gıda,Meşrubat / İçecek,13.04,469.4,36.0,sanayi
-ESCAR,Escar Filo,Ulaştırma-Lojistik,10.09,5045.0,500.0,sanayi
-ESCOM,Escort Teknoloji,Teknoloji,3.01,2121.6,704.8,sanayi
-ESEN,Esenboğa Elektrik,Elektrik Üretim,1.49,2711.8,1820.0,sanayi
-ETILR,Etiler Gıda,Gıda,5.8,1451.7,250.3,sanayi
-ETYAT,Euro Trend Yatırım,Yatırım Ortaklıkları,6.64,398.4,60.0,sanayi
-EUHOL,Euro Yatırım,Holdingler,3.8,570.0,150.0,sanayi
-EUKYO,Euro Kapital Yatırım Ortaklığı,Yatırım Ortaklıkları,8.76,525.6,60.0,sanayi
-EUPWR,Europower Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,28.34,18704.4,660.0,sanayi
-EUREN,Europen Endüstri,Demir-Çelik Döküm,2.06,4326.0,2100.0,sanayi
-EUYO,Euro Menkul,Yatırım Ortaklıkları,2.34,140.4,60.0,sanayi
-EYGYO,EYG Gayrimenkul,GYO,1.87,1309.0,700.0,sanayi
-FADE,Fade Gıda Yatırım,Gıda,7.81,655.2,83.9,sanayi
-FENER,Fenerbahce Futbol A.Ş.,Spor,1.92,12000.0,6250.0,sanayi
-FLAP,Flap Kongre Hiz.Oto.Tur.A.Ş,Diğer,2.65,1060.0,400.0,sanayi
-FMIZP,F-M İzmit Piston,Otomotiv Parçası,186.2,2658.3,14.3,sanayi
-FONET,Fonet Bilgi Teknolojileri,Teknoloji,3.71,3472.6,936.0,sanayi
-FORMT,Formet Metal ve Cam Sanayii,İnşaat Malzemeleri,0.78,889.7,1140.6,sanayi
-FORTE,Forte Bilgi İletişim,Teknoloji,86.45,5792.2,67.0,sanayi
-FRIGO,Frigo Pak Gıda,Gıda,2.08,1768.0,850.0,sanayi
-FRMPL,Formül Plastik,Kimyasal Ürün,15.82,2531.2,160.0,sanayi
-FROTO,Ford Otosan,Otomotiv,61.95,217388.7,3509.1,sanayi
-FZLGY,Fuzul Gayrimenkul,GYO,5.31,6637.5,1250.0,sanayi
-GARAN,Garanti Bankası,Bankacılık,143.1,601020.0,4200.0,banka
-GARFA,Garanti BBVA Faktoring,Fin.Kiralama ve Faktoring,18.8,7473.0,397.5,sanayi
-GATEG,Gate Group,Medya,70.0,792.4,11.3,sanayi
-GEDIK,Gedik Yatırım,Aracı Kurumlar,4.63,9260.0,2000.0,sanayi
-GEDZA,Gediz Ambalaj Sanayi,Kimyasal Ürün,15.39,718.0,46.7,sanayi
-GENIL,Gen İlaç,Sağlık ve İlaç,4.3,19350.0,4500.0,sanayi
-GENKM,Gentaş Kimya,Kimyasal Ürün,5.42,3300.8,609.0,sanayi
-GENTS,Gentaş,Mobilya,2.41,1807.5,750.0,sanayi
-GEREL,Gersan Elektrik,Kablo,18.5,6890.8,372.5,sanayi
-GESAN,Girişim Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,26.34,12116.4,460.0,sanayi
-GIPTA,Gıpta,Kırtasiye,20.36,2687.5,132.0,sanayi
-GLBMD,Global Menkul Değerler,Aracı Kurumlar,5.25,619.5,118.0,sanayi
-GLCVY,Gelecek Varlık Yön.,Varlık Yönetim,31.98,4467.6,139.7,sanayi
-GLRMK,Gülermak Ağır Sanayi,İnşaat- Taahhüt,124.1,40034.7,322.6,sanayi
-GLRYH,Güler Yatırım Holding,Holdingler,1.43,858.0,600.0,sanayi
-GLYHO,Global Yatırım Holding,Holdingler,15.44,30108.0,1950.0,sanayi
-GMTAS,Gimat Mağazacılık,Perakande - Ticaret,45.54,13662.0,300.0,sanayi
-GOKNR,Göknur Gıda,Gıda,11.89,4161.5,350.0,sanayi
-GOLDA,Golda Gıda,Gıda,5.53,1382.5,250.0,sanayi
-GOLTS,Göltaş Çimento,Çimento,197.3,3551.4,18.0,sanayi
-GOODY,Goodyear,Otomotiv Lastiği,1.56,2371.2,1520.0,sanayi
-GOZDE,Gözde Girisim Sermayesi,Yatırım Ortaklıkları,16.85,6487.3,385.0,sanayi
-GRNYO,Garanti YO,Yatırım Ortaklıkları,5.29,198.4,37.5,sanayi
-GRSEL,Gürsel Taşımacılık,Ulaştırma-Lojistik,240.1,24490.2,102.0,sanayi
-GRTHO,GrainTurk Tarım,Perakande - Ticaret,61.8,7725.0,125.0,sanayi
-GSDDE,GSD Denizcilik Gayrimenkul İnş,Ulaştırma-Lojistik,8.6,1290.0,150.0,sanayi
-GSDHO,GSD Holding A.Ş.,Holdingler,3.9,3900.0,1000.0,sanayi
+BANVT,Banvit,Hayvancılık,119.0,11902.8,100.0,sanayi
+BARMA,Barem Ambalaj,Kağıt Ürünleri,3.09,811.1,262.5,sanayi
+BASCM,Baştaş Başkent Çimento Sanayi,Çimento,9.06,5979.6,660.0,sanayi
+BASGZ,Başkent Doğalgaz,Elektrik - Doğalgaz Dağıtım,38.82,27174.0,700.0,sanayi
+BAYRK,Bayrak EBT Taban,Tekstil Entegre,2.18,545.0,250.0,sanayi
+BEGYO,Batı Ege GYO,GYO,2.85,2322.8,815.0,sanayi
+BERA,Bera Holding,Holdingler,9.71,6633.9,683.2,sanayi
+BESLR,Besler Gıda,Gıda,8.88,5878.6,662.0,sanayi
+BESTE,Best Brands Grup,Elektrik Üretim,14.02,2638.6,188.2,sanayi
+BETAE,Beta Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,47.86,19383.3,405.0,sanayi
+BEYAZ,Beyaz Filo,Ulaştırma-Lojistik,12.2,1216.2,99.7,sanayi
+BFREN,Bosch Fren,Otomotiv Parçası,89.5,10965.8,122.5,sanayi
+BIENY,Bien Yapı,Seramik,14.5,5234.5,361.0,sanayi
+BIGCH,BigChefs,Gıda,1.83,979.1,535.0,sanayi
+BIGEN,Birleşim Grup Enerji,Elektrik Üretim,27.06,15613.6,577.0,sanayi
+BIGTK,Big Medya,Medya,39.24,1326.8,33.8,sanayi
+BIMAS,Bim Birleşik Mağazalar A.Ş,Perakande - Ticaret,408.75,490500.0,1200.0,sanayi
+BINBN,BinBin,Ulaştırma-Lojistik,28.56,3198.7,112.0,sanayi
+BINHO,1000 Yatırımlar,Holdingler,2.91,3754.3,1290.2,sanayi
+BIOEN,Biotrend Enerji,Elektrik Üretim,12.93,6465.0,500.0,sanayi
+BIZIM,Bizim Toptan,Perakande - Ticaret,12.15,977.8,80.5,sanayi
+BJKAS,Beşiktaş,Spor,1.15,5019.3,4364.6,sanayi
+BKRGY,Bakırcı GYO,GYO,4.02,2685.4,668.0,sanayi
+BLCYT,Bilici Yatırım,Tekstil Entegre,1.38,1380.0,1000.0,sanayi
+BLUME,Blume Metal Kimya,Turizm,32.16,5618.7,174.7,sanayi
+BMSCH,BMS Çelik Hasır,Demir-Çelik Döküm,7.22,722.0,100.0,sanayi
+BMSTL,BMS Birleşik Metal,Demir-Çelik Döküm,31.3,9390.0,300.0,sanayi
+BNTAS,Bantaş Bandırma Ambalaj,Kimyasal Ürün,5.12,1238.4,241.9,sanayi
+BOBET,Boğaziçi Beton,Çimento,13.85,5263.0,380.0,sanayi
+BORLS,Borlease Otomotiv,Ulaştırma-Lojistik,1.23,861.0,700.0,sanayi
+BORSK,Bor Şeker,Gıda,4.92,4723.2,960.0,sanayi
+BOSSA,Bossa,Tekstil Entegre,4.61,5993.0,1300.0,sanayi
+BRISA,Brisa,Otomotiv Lastiği,66.5,20290.3,305.1,sanayi
+BRKO,Birko Mensucat,Tekstil Entegre,5.4,756.0,140.0,sanayi
+BRKSN,Berkosan Yalıtım,İnşaat Malzemeleri,4.8,449.3,93.6,sanayi
+BRKVY,Birikim Varlık,Varlık Yönetim,29.26,1638.6,56.0,sanayi
+BRLSM,Birlesim Mühendislik,İnşaat Malzemeleri,8.37,1874.9,224.0,sanayi
+BRMEN,Birlik Mensucat,Tekstil Entegre,4.03,359.7,89.3,sanayi
+BRSAN,Borusan Birleşik Boru Fab.,Demir-Çelik Temel,666.0,94419.9,141.8,sanayi
+BRYAT,Borusan Yatırım,Holdingler,1130.0,31781.3,28.1,sanayi
+BSOKE,Batıçim Çimento,Çimento,4.81,7696.0,1600.0,sanayi
+BTCIM,Batıçim,Çimento,1.65,9207.0,5580.0,sanayi
+BUCIM,Bursa Çimento,Çimento,1.42,6390.0,4500.0,sanayi
+BULGS,Bulls GSYO,Yatırım Ortaklıkları,5.37,1439.2,268.0,sanayi
+BURCE,Burçelik,Demir-Çelik Döküm,15.47,1303.2,84.2,sanayi
+BURVA,Burçelik Vana Sanayii,İnşaat Malzemeleri,179.3,1317.4,7.3,sanayi
+BVSAN,Bülbüloğlu Vinç,İnşaat Malzemeleri,54.65,2054.8,37.6,sanayi
+BYDNR,Baydöner,Gıda,12.57,1055.9,84.0,sanayi
+CANTE,Çan2 Termik A.S,Elektrik Üretim,0.81,8100.0,10000.0,sanayi
+CASA,Casa Emtia Petrol Kim.Tür.AŞ,Perakande - Ticaret,37.9,185.7,4.9,sanayi
+CATES,Çates Elektrik,Elektrik Üretim,23.6,3898.7,165.2,sanayi
+CCOLA,Coca-Cola İçecek A.Ş,Meşrubat / İçecek,78.45,219509.3,2798.1,sanayi
+CELHA,Çelik Halat,Demir-Çelik Temel,31.68,12212.6,385.5,sanayi
+CEMAS,Çemaş Döküm,Demir-Çelik Döküm,1.68,1328.9,791.0,sanayi
+CEMTS,Çemtas,Demir-Çelik Temel,4.86,2430.0,500.0,sanayi
+CEMZY,Cem Zeytin,Gıda,7.56,17388.0,2300.0,sanayi
+CEOEM,CEO Event Medya,Medya,14.35,631.4,44.0,sanayi
+CGCAM,Çağdaş Cam,Cam,18.15,3049.2,168.0,sanayi
+CIMSA,Çimsa,Çimento,39.34,37199.6,945.6,sanayi
+CITAS,Çitlekçi Gıda,Gıda,103.2,18576.0,180.0,sanayi
+CLEBI,Çelebi,Havayolları ve Hizm.,1238.0,30083.4,24.3,sanayi
+CMBTN,Çimbeton,Çimento,904.0,1600.1,1.8,sanayi
+CMENT,Çimentaş,Çimento,235.0,20471.4,87.1,sanayi
+CONSE,Consus Enerji,Elektrik Üretim,1.24,956.0,771.0,sanayi
+COSMO,Cosmos Yatırım Holding,Holdingler,64.5,446.2,6.9,sanayi
+CRDFA,Creditwest Faktoring,Fin.Kiralama ve Faktoring,5.45,1635.0,300.0,sanayi
+CRFSA,Carrefoursa,Perakande - Ticaret,140.5,17952.2,127.8,sanayi
+CUSAN,Çuhadaroğlu Metal,Demir-Çelik Döküm,11.07,788.7,71.3,sanayi
+CVKMD,Cvk Maden,Madencilik,10.9,41202.0,3780.0,sanayi
+CWENE,Cw Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,15.75,16983.1,1078.3,sanayi
+DAGI,Dagi Giyim,Tekstil Entegre,4.73,1892.0,400.0,sanayi
+DAPGM,Dap Gayrimenkul,GYO,2.29,6068.5,2650.0,sanayi
+DARDL,Dardanel,Gıda,0.81,1899.0,2344.4,sanayi
+DCTTR,Dct Trading,Diğer,3.55,1384.5,390.0,sanayi
+DENGE,Denge Holding,Holdingler,1.31,786.0,600.0,sanayi
+DERHL,Derlüks Yatırım Holding,Deri Giyim,0.9,890.3,989.2,sanayi
+DERIM,Derimod,Deri Giyim,15.0,810.0,54.0,sanayi
+DESA,Desa Deri Sanayii,Deri Giyim,6.38,3126.2,490.0,sanayi
+DESPC,Despec Bilgisayar,Bilgisayar Toptancılığı,16.75,385.3,23.0,sanayi
+DEVA,Deva Holding,Sağlık ve İlaç,74.3,14861.4,200.0,sanayi
+DGATE,Datagate,Bilgisayar Toptancılığı,34.34,1030.2,30.0,sanayi
+DGGYO,Doğuş GYO,GYO,20.68,6865.9,332.0,sanayi
+DGNMO,Doğanlar Mobilya,Mobilya,7.15,2502.5,350.0,sanayi
+DIRIT,Diriteks Diriliş Tekstil,Tekstil Entegre,14.26,151.9,10.7,sanayi
+DITAS,Ditaş BDY,Otomotiv Parçası,4.83,821.1,170.0,sanayi
+DMRGD,DMR Unlu Mamüller,Gıda,8.98,13312.0,1482.4,sanayi
+DMSAS,Demisaş,Demir-Çelik Döküm,4.98,996.0,200.0,sanayi
+DNISI,Dinamik Isı Yalıtım,İnşaat Malzemeleri,3.1,1612.0,520.0,sanayi
+DOAS,Doğuş Otomotiv,Otomotiv,100.3,22066.0,220.0,sanayi
+DOCO,DO & CO Aktiengesellschaft,Ulaştırma-Lojistik,13375.0,146903.8,11.0,sanayi
+DOFER,Dofer Yapı,Demir-Çelik Temel,16.81,937.2,55.8,sanayi
+DOFRB,Dof Robotik,Teknoloji,51.45,7974.8,155.0,sanayi
+DOGUB,Doğusan,İnşaat Malzemeleri,27.5,1072.5,39.0,sanayi
+DOHOL,Doğan Holding,Holdingler,19.24,50351.0,2617.0,sanayi
+DOKTA,Döktaş Dökümcülük,Otomotiv Parçası,13.88,4497.1,324.0,sanayi
+DSTKF,Destek Finans Faktoring,Fin.Kiralama ve Faktoring,106.5,35500.0,333.3,sanayi
+DUNYH,Dünya Holding,Gıda,11.45,420.6,36.7,sanayi
+DURDO,Duran Doğan Basım,Kağıt Ürünleri,3.92,1960.0,500.0,sanayi
+DURKN,Durukan Şekerleme,Gıda,5.19,687.7,132.5,sanayi
+DYOBY,DYO Boya,Boya,7.61,2283.0,300.0,sanayi
+DZGYO,Deniz GYO,GYO,9.57,3828.0,400.0,sanayi
+EBEBK,Ebebek,Perakande - Ticaret,65.9,10544.0,160.0,sanayi
+ECILC,Eczacıbaşı İlaç,Sağlık ve İlaç,45.54,31206.7,685.3,sanayi
+ECOGR,Ecogreen,Elektrik Üretim,15.5,8370.0,540.0,sanayi
+ECZYT,Eczacıbaşı Yatırım,Holdingler,140.4,14742.0,105.0,sanayi
+EDATA,E-Data Teknoloji,Teknoloji,3.5,1407.6,402.2,sanayi
+EDIP,Edip Gayrimenkul Yat. San.,GYO,20.5,1332.5,65.0,sanayi
+EFOR,Efor Yat. San.,Gıda,16.55,36045.9,2178.0,sanayi
+EGEEN,Ege Endüstri,Otomotiv Parçası,4032.5,12702.4,3.2,sanayi
+EGEGY,Egeyapı GYO,GYO,18.42,3684.0,200.0,sanayi
+EGEPO,Egepol Hastanesi,Sağlık ve İlaç,4.79,2395.0,500.0,sanayi
+EGGUB,Ege Gübre,Tarım Kimyasalları,73.2,7320.0,100.0,sanayi
+EGPRO,Ege Profil,İnşaat Malzemeleri,32.02,17450.9,545.0,sanayi
+EGSER,Ege Seramik,Seramik,1.57,1130.4,720.0,sanayi
+EKDMR,Ekinciler,Demir-Çelik Temel,20.12,6438.4,320.0,sanayi
+EKGYO,Emlak Konut GYO,GYO,15.9,60420.0,3800.0,sanayi
+EKIM,Ekim Turizm,Ulaştırma-Lojistik,13.13,10924.2,832.0,sanayi
+EKIZ,Ekiz Yağ ve Sabun,Gıda,35.26,327.4,9.3,sanayi
+EKOS,Ekos Teknoloji,Endüstriyel Makine -Teçhizat Üretim,2.5,2800.0,1120.0,sanayi
+EKSUN,Eksun Gıda,Gıda,3.6,2160.0,600.0,sanayi
+ELITE,Elite Organik Gıda,Gıda,18.39,2383.3,129.6,sanayi
+EMKEL,Emek Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,4.22,633.0,150.0,sanayi
+EMNIS,Eminiş Ambalaj,Boya,125.8,780.0,6.2,sanayi
+EMPAE,Empa Elektronik,Teknoloji,31.0,5270.0,170.0,sanayi
+ENDAE,Enda Enerji,Elektrik Üretim,6.15,2688.8,437.2,sanayi
+ENERY,Enerya Enerji,Elektrik - Doğalgaz Dağıtım,17.47,157230.0,9000.0,sanayi
+ENJSA,Enerjisa Enerji,Elektrik - Doğalgaz Dağıtım,112.5,132870.3,1181.1,sanayi
+ENKAI,Enka İnşaat,İnşaat- Taahhüt,81.3,487800.0,6000.0,sanayi
+ENPRA,Enpara,Bankacılık,37.14,463332.3,12475.3,banka
+ENSRI,Ensari Deri,Deri Giyim,1.94,1059.2,546.0,sanayi
+ENTRA,Ic Enterra Yenilenebilir,Elektrik Üretim,4.56,18424.9,4040.6,sanayi
+EPLAS,Egeplast,İnşaat Malzemeleri,4.43,844.4,190.6,sanayi
+ERBOS,Erbosan,Demir-Çelik Döküm,77.9,1558.0,20.0,sanayi
+ERCB,Erciyas Çelik Boru,Demir-Çelik Temel,23.24,1807.4,77.8,sanayi
+EREGL,Ereğli Demir Çelik,Demir-Çelik Temel,32.02,224140.0,7000.0,sanayi
+ERSU,Ersu Gıda,Meşrubat / İçecek,13.06,470.2,36.0,sanayi
+ESCAR,Escar Filo,Ulaştırma-Lojistik,11.09,5545.0,500.0,sanayi
+ESCOM,Escort Teknoloji,Teknoloji,3.1,2185.0,704.8,sanayi
+ESEN,Esenboğa Elektrik,Elektrik Üretim,1.52,2766.4,1820.0,sanayi
+ETILR,Etiler Gıda,Gıda,6.0,1501.7,250.3,sanayi
+ETYAT,Euro Trend Yatırım,Yatırım Ortaklıkları,6.86,411.6,60.0,sanayi
+EUHOL,Euro Yatırım,Holdingler,3.85,577.5,150.0,sanayi
+EUKYO,Euro Kapital Yatırım Ortaklığı,Yatırım Ortaklıkları,9.11,546.6,60.0,sanayi
+EUPWR,Europower Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,29.5,19470.0,660.0,sanayi
+EUREN,Europen Endüstri,Demir-Çelik Döküm,2.12,4452.0,2100.0,sanayi
+EUYO,Euro Menkul,Yatırım Ortaklıkları,2.36,141.6,60.0,sanayi
+EYGYO,EYG Gayrimenkul,GYO,1.88,1316.0,700.0,sanayi
+FADE,Fade Gıda Yatırım,Gıda,7.96,667.8,83.9,sanayi
+FENER,Fenerbahce Futbol A.Ş.,Spor,1.99,12437.5,6250.0,sanayi
+FLAP,Flap Kongre Hiz.Oto.Tur.A.Ş,Diğer,2.63,1052.0,400.0,sanayi
+FMIZP,F-M İzmit Piston,Otomotiv Parçası,187.2,2672.6,14.3,sanayi
+FONET,Fonet Bilgi Teknolojileri,Teknoloji,3.75,3510.0,936.0,sanayi
+FORMT,Formet Metal ve Cam Sanayii,İnşaat Malzemeleri,0.82,935.3,1140.6,sanayi
+FORTE,Forte Bilgi İletişim,Teknoloji,87.95,5892.7,67.0,sanayi
+FRIGO,Frigo Pak Gıda,Gıda,2.22,1887.0,850.0,sanayi
+FRMPL,Formül Plastik,Kimyasal Ürün,16.34,2614.4,160.0,sanayi
+FROTO,Ford Otosan,Otomotiv,61.85,217037.8,3509.1,sanayi
+FZLGY,Fuzul Gayrimenkul,GYO,5.84,7300.0,1250.0,sanayi
+GARAN,Garanti Bankası,Bankacılık,142.2,597240.0,4200.0,banka
+GARFA,Garanti BBVA Faktoring,Fin.Kiralama ve Faktoring,19.29,7667.8,397.5,sanayi
+GATEG,Gate Group,Medya,73.2,828.6,11.3,sanayi
+GEDIK,Gedik Yatırım,Aracı Kurumlar,4.69,9380.0,2000.0,sanayi
+GEDZA,Gediz Ambalaj Sanayi,Kimyasal Ürün,15.87,740.4,46.7,sanayi
+GENIL,Gen İlaç,Sağlık ve İlaç,4.63,20835.0,4500.0,sanayi
+GENKM,Gentaş Kimya,Kimyasal Ürün,5.48,3337.3,609.0,sanayi
+GENTS,Gentaş,Mobilya,2.45,1837.5,750.0,sanayi
+GEREL,Gersan Elektrik,Kablo,19.4,7226.0,372.5,sanayi
+GESAN,Girişim Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,27.56,12677.6,460.0,sanayi
+GIPTA,Gıpta,Kırtasiye,21.5,2838.0,132.0,sanayi
+GLBMD,Global Menkul Değerler,Aracı Kurumlar,5.77,680.9,118.0,sanayi
+GLCVY,Gelecek Varlık Yön.,Varlık Yönetim,33.0,4610.1,139.7,sanayi
+GLRMK,Gülermak Ağır Sanayi,İnşaat- Taahhüt,129.2,41679.9,322.6,sanayi
+GLRYH,Güler Yatırım Holding,Holdingler,1.57,942.0,600.0,sanayi
+GLYHO,Global Yatırım Holding,Holdingler,15.06,29367.0,1950.0,sanayi
+GMTAS,Gimat Mağazacılık,Perakande - Ticaret,45.3,13590.0,300.0,sanayi
+GOKNR,Göknur Gıda,Gıda,12.01,4203.5,350.0,sanayi
+GOLDA,Golda Gıda,Gıda,5.66,1415.0,250.0,sanayi
+GOLTS,Göltaş Çimento,Çimento,199.2,3585.6,18.0,sanayi
+GOODY,Goodyear,Otomotiv Lastiği,1.58,2401.6,1520.0,sanayi
+GOZDE,Gözde Girisim Sermayesi,Yatırım Ortaklıkları,17.44,6714.4,385.0,sanayi
+GRNYO,Garanti YO,Yatırım Ortaklıkları,5.28,198.0,37.5,sanayi
+GRSEL,Gürsel Taşımacılık,Ulaştırma-Lojistik,257.5,26265.0,102.0,sanayi
+GRTHO,GrainTurk Tarım,Perakande - Ticaret,62.9,7862.5,125.0,sanayi
+GSDDE,GSD Denizcilik Gayrimenkul İnş,Ulaştırma-Lojistik,8.71,1306.5,150.0,sanayi
+GSDHO,GSD Holding A.Ş.,Holdingler,3.96,3960.0,1000.0,sanayi
 GSRAY,Galatasaray Sportif A.Ş,Spor,0.67,9045.0,13500.0,sanayi
-GUBRF,Gübre Fabrikaları,Tarım Kimyasalları,274.5,91683.0,334.0,sanayi
-GUNDG,Gündoğdu Gıda,Gıda,42.7,1665.3,39.0,sanayi
-GWIND,Galata Wind Enerji,Elektrik Üretim,16.48,8899.2,540.0,sanayi
-GZNMI,Gezinomi Seyahat,Turizm,15.64,1016.6,65.0,sanayi
-HALKB,Halkbank,Bankacılık,40.06,287822.2,7184.8,banka
-HATEK,Hateks Hatay Tekstil,Tekstil Entegre,5.18,326.3,63.0,sanayi
-HATSN,Hat-San,Ulaştırma-Lojistik,22.36,4952.7,221.5,sanayi
-HDFGS,Hedef Girişim Sermayesi,Yatırım Ortaklıkları,1.13,1276.9,1130.0,sanayi
-HEDEF,Hedef Holding,Holdingler,4.15,12450.0,3000.0,sanayi
-HEKTS,Hektaş,Tarım Kimyasalları,1.49,13606.8,9132.1,sanayi
-HKTM,Hidropar,Endüstriyel Makine -Teçhizat Üretim,11.77,1235.9,105.0,sanayi
-HLGYO,Halk GYO,GYO,1.93,11580.0,6000.0,sanayi
-HOROZ,Horoz Lojistik,Ulaştırma-Lojistik,27.62,2499.3,90.5,sanayi
-HRKET,Hareket Proje,Endüstriyel Makine -Teçhizat Üretim,6.82,10999.3,1612.8,sanayi
-HTTBT,Hitit Bilgisayar,Teknoloji,23.72,7116.0,300.0,sanayi
+GUBRF,Gübre Fabrikaları,Tarım Kimyasalları,276.25,92267.5,334.0,sanayi
+GUNDG,Gündoğdu Gıda,Gıda,46.96,1831.4,39.0,sanayi
+GWIND,Galata Wind Enerji,Elektrik Üretim,16.9,9126.0,540.0,sanayi
+GZNMI,Gezinomi Seyahat,Turizm,16.25,1056.3,65.0,sanayi
+HALKB,Halkbank,Bankacılık,40.76,292851.6,7184.8,banka
+HATEK,Hateks Hatay Tekstil,Tekstil Entegre,5.26,331.4,63.0,sanayi
+HATSN,Hat-San,Ulaştırma-Lojistik,22.78,5045.8,221.5,sanayi
+HDFGS,Hedef Girişim Sermayesi,Yatırım Ortaklıkları,1.2,1356.0,1130.0,sanayi
+HEDEF,Hedef Holding,Holdingler,4.56,13680.0,3000.0,sanayi
+HEKTS,Hektaş,Tarım Kimyasalları,1.52,13880.7,9132.1,sanayi
+HKTM,Hidropar,Endüstriyel Makine -Teçhizat Üretim,12.0,1260.0,105.0,sanayi
+HLGYO,Halk GYO,GYO,1.97,11820.0,6000.0,sanayi
+HOROZ,Horoz Lojistik,Ulaştırma-Lojistik,28.28,2559.0,90.5,sanayi
+HRKET,Hareket Proje,Endüstriyel Makine -Teçhizat Üretim,6.7,10805.8,1612.8,sanayi
+HTTBT,Hitit Bilgisayar,Teknoloji,24.36,7308.0,300.0,sanayi
 HUBVC,Hub Girişim Ser. Y.O.,Yatırım Ortaklıkları,2.05,574.0,280.0,sanayi
-HUNER,Hun Enerji,Elektrik Üretim,3.66,3660.0,1000.0,sanayi
-HURGZ,Hürriyet,Medya,3.29,1947.7,592.0,sanayi
-ICBCT,ICBC Turkey Bank,Bankacılık,9.57,8230.2,860.0,banka
-ICUGS,Icu Girişim Ser. Y.O.,Yatırım Ortaklıkları,1.11,385.7,347.5,sanayi
-IDGYO,İdealist GYO,GYO,1.91,286.5,150.0,sanayi
-IEYHO,Işıklar Enerji ve Yapı Holding,Holdingler,6.85,3723.6,543.6,sanayi
-IHAAS,İhlas Haber Ajansı,Medya,8.85,1442.6,163.0,sanayi
-IHEVA,İhlas Ev Aletleri,Dayanıklı Tüketim,1.35,473.2,350.5,sanayi
+HUNER,Hun Enerji,Elektrik Üretim,3.69,3690.0,1000.0,sanayi
+HURGZ,Hürriyet,Medya,3.4,2012.8,592.0,sanayi
+ICBCT,ICBC Turkey Bank,Bankacılık,10.03,8625.8,860.0,banka
+ICUGS,Icu Girişim Ser. Y.O.,Yatırım Ortaklıkları,1.14,396.2,347.5,sanayi
+IDGYO,İdealist GYO,GYO,2.0,300.0,150.0,sanayi
+IEYHO,Işıklar Enerji ve Yapı Holding,Holdingler,7.5,4077.0,543.6,sanayi
+IHAAS,İhlas Haber Ajansı,Medya,9.23,1504.5,163.0,sanayi
+IHEVA,İhlas Ev Aletleri,Dayanıklı Tüketim,1.41,494.2,350.5,sanayi
 IHGZT,İhlas Gazetecilik,Medya,0.71,568.0,800.0,sanayi
-IHLAS,İhlas Holding,Holdingler,0.69,2070.0,3000.0,sanayi
-IHLGM,İhlas Gayrimenkul,GYO,1.16,1160.0,1000.0,sanayi
+IHLAS,İhlas Holding,Holdingler,0.71,2130.0,3000.0,sanayi
+IHLGM,İhlas Gayrimenkul,GYO,1.2,1200.0,1000.0,sanayi
 IHYAY,İhlas Yayın Holding,Medya,0.74,333.0,450.0,sanayi
-IMASM,İmaş Makine,Endüstriyel Makine -Teçhizat Üretim,1.59,1470.8,925.0,sanayi
-INDES,İndeks Bilgisayar,Bilgisayar Toptancılığı,8.2,6150.0,750.0,sanayi
-INFO,İnfo Yatırım,Aracı Kurumlar,0.84,1613.4,1920.7,sanayi
-INGRM,İngram Bilişim,Bilgisayar Toptancılığı,162.0,3888.0,24.0,sanayi
-INTEK,Innosa Teknoloji,Teknoloji,175.0,1400.0,8.0,sanayi
-INTEM,İntema,İnşaat Malzemeleri,139.0,2702.2,19.4,sanayi
-INTET,Intetra Teknoloji,Teknoloji,37.14,5942.4,160.0,sanayi
-INVEO,İnveo Yatırım Holding,Holdingler,3.52,3520.0,1000.0,sanayi
-INVES,Investco Holding,Holdingler,677.0,126937.5,187.5,sanayi
+IMASM,İmaş Makine,Endüstriyel Makine -Teçhizat Üretim,1.61,1489.3,925.0,sanayi
+INDES,İndeks Bilgisayar,Bilgisayar Toptancılığı,8.34,6255.0,750.0,sanayi
+INFO,İnfo Yatırım,Aracı Kurumlar,0.91,1747.8,1920.7,sanayi
+INGRM,İngram Bilişim,Bilgisayar Toptancılığı,167.0,4008.0,24.0,sanayi
+INTEK,Innosa Teknoloji,Teknoloji,192.5,1540.0,8.0,sanayi
+INTEM,İntema,İnşaat Malzemeleri,139.7,2715.8,19.4,sanayi
+INTET,Intetra Teknoloji,Teknoloji,37.26,5961.6,160.0,sanayi
+INVEO,İnveo Yatırım Holding,Holdingler,3.6,3600.0,1000.0,sanayi
+INVES,Investco Holding,Holdingler,674.0,126375.0,187.5,sanayi
 ISATR,İş Bankası (A),Bankacılık,4950000.0,4950.0,0.0,banka
-ISBIR,İşbir Holding,Holdingler,41.7,1350.5,32.4,sanayi
-ISBTR,İş Bankası (B),Bankacılık,344997.5,10004.9,0.0,banka
-ISCTR,İş Bankası (C),Bankacılık,13.9,347499.6,25000.0,banka
-ISDMR,İskenderun Demir Çelik,Demir-Çelik Temel,52.15,151235.0,2900.0,sanayi
+ISBIR,İşbir Holding,Holdingler,42.52,1377.1,32.4,sanayi
+ISBTR,İş Bankası (B),Bankacılık,350002.5,10150.1,0.0,banka
+ISCTR,İş Bankası (C),Bankacılık,13.77,344249.6,25000.0,banka
+ISDMR,İskenderun Demir Çelik,Demir-Çelik Temel,51.95,150655.0,2900.0,sanayi
 ISFIN,İş Finansal Kiralama,Fin.Kiralama ve Faktoring,13.68,9511.7,695.3,sanayi
-ISGSY,İş Girişim,Yatırım Ortaklıkları,10.85,5425.0,500.0,sanayi
-ISGYO,İş GYO,GYO,17.93,17190.4,958.8,sanayi
-ISKPL,Işıklar Plastik,Kimyasal Ürün,2.35,3525.0,1500.0,sanayi
+ISGSY,İş Girişim,Yatırım Ortaklıkları,11.93,5965.0,500.0,sanayi
+ISGYO,İş GYO,GYO,17.72,16989.1,958.8,sanayi
+ISKPL,Işıklar Plastik,Kimyasal Ürün,2.45,3675.0,1500.0,sanayi
 ISKUR,İş Bankası Kurucu,Bankacılık,4125000.0,0.0,0.0,banka
-ISMEN,İş Yatırım,Aracı Kurumlar,27.52,41280.0,1500.0,sanayi
-ISSEN,İşbir Sentetik,Tekstil Entegre,5.09,2160.2,424.4,sanayi
-ISVEA,İsvea Seramik,Seramik,15.8,4424.0,280.0,sanayi
-ISYAT,İs YO,Yatırım Ortaklıkları,5.27,846.4,160.6,sanayi
-IZENR,İzdemir Enerji,Elektrik Üretim,3.1,7575.6,2443.8,sanayi
-IZFAS,İzmir Fırça,Boya,7.22,1279.3,177.2,sanayi
-IZINV,İz Yatırım Holding,Gıda,18.3,320.5,17.5,sanayi
-IZMDC,İzmir Demir Çelik,Demir-Çelik Temel,5.82,8730.0,1500.0,sanayi
-JANTS,Jantsa Jant,Otomotiv Parçası,9.71,6797.0,700.0,sanayi
-KAPLM,Kaplamin,Kağıt Ürünleri,82.0,1640.0,20.0,sanayi
-KARCL,Kardemir Çelik Sanayi,Demir-Çelik Temel,35.44,29415.2,830.0,sanayi
-KAREL,Karel Elektronik,İletişim Cihazları,3.99,3215.5,805.9,sanayi
-KARSN,Karsan Otomotiv,Otomotiv,6.01,5409.0,900.0,sanayi
-KARTN,Kartonsan,Kağıt Ürünleri,74.05,5553.8,75.0,sanayi
-KATMR,Katmerciler Araç Üstü Ekipman,Otomotiv Parçası,1.09,2347.0,2153.3,sanayi
-KAYSE,Kayseri Şeker,Gıda,1.83,5490.0,3000.0,sanayi
-KBORU,Kuzey Boru,İnşaat Malzemeleri,9.51,5706.0,600.0,sanayi
-KCAER,Kocaer Çelik Sanayi,Demir-Çelik Temel,10.6,20299.0,1915.0,sanayi
-KCHOL,Koç Holding,Holdingler,184.8,468634.0,2535.9,sanayi
-KENT,Kent Gıda,Gıda,220.9,72897.0,330.0,sanayi
-KERVN,Kervansaray Yat. Holding,Holdingler,3.93,2312.8,588.5,sanayi
-KFEIN,Kafein Yazılım,Teknoloji,4.54,896.7,197.5,sanayi
-KGYO,Koray GYO,GYO,5.09,5090.0,1000.0,sanayi
-KIMMR,Ersan Alışveriş Hizmetleri,Perakande - Ticaret,10.54,2529.6,240.0,sanayi
-KLGYO,Kiler GYO,GYO,3.24,4519.8,1395.0,sanayi
-KLKIM,Kalekim Kimyevi Maddeler,Seramik,17.49,8045.4,460.0,sanayi
-KLMSN,Klimasan,Dayanıklı Tüketim,14.17,1122.3,79.2,sanayi
-KLNMA,T. Kalkınma Bankası,Bankacılık,5.57,55700.0,10000.0,banka
-KLRHO,Kiler Holding,Holdingler,7.69,22493.3,2925.0,sanayi
-KLSER,Kaleseramik,Seramik,14.07,7242.9,514.8,sanayi
-KLSYN,Koleksiyon Mobilya,Mobilya,16.01,6907.0,431.4,sanayi
-KLYPV,Kalyon Güneş Teknolojileri,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,47.8,21991.7,460.1,sanayi
-KMPUR,Kimteks Poliüretan,Kimyasal Ürün,10.98,5338.5,486.2,sanayi
-KNFRT,Konfrut Gıda,Meşrubat / İçecek,9.21,2431.4,264.0,sanayi
-KOCMT,Koç Metalurji,Demir-Çelik Temel,1.87,4675.0,2500.0,sanayi
-KONKA,Konya Kağıt,Kağıt Ürünleri,6.34,2472.6,390.0,sanayi
-KONTR,Kontrolmatik Teknoloji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,1.68,2184.0,1300.0,sanayi
-KONYA,Konya Çimento,Çimento,2612.5,12731.9,4.9,sanayi
-KOPOL,Koza Polyester,Endüstriyel Tekstil,2.46,3190.5,1297.0,sanayi
-KORDS,Kordsa Teknik Tekstil,Endüstriyel Tekstil,2.17,8020.0,3695.9,sanayi
-KOTON,Koton,Tekstil Entegre,7.57,6280.5,829.7,sanayi
-KPEKS,Kapeks Kimya,Kimyasal Ürün,49.02,6132.4,125.1,sanayi
-KRDMA,Kardemir (A),Demir-Çelik Temel,25.76,6190.2,240.3,sanayi
-KRDMB,Kardemir (B),Demir-Çelik Temel,38.84,4640.2,119.5,sanayi
-KRDMD,Kardemir (D),Demir-Çelik Temel,32.68,25497.8,780.2,sanayi
-KRGYO,Korfez GYO,GYO,3.51,3474.9,990.0,sanayi
-KRONT,Kron Teknoloji,Teknoloji,22.38,3832.0,171.2,sanayi
-KRPLS,Koroplast Temizlik Ambalaj,Kağıt Ürünleri,11.89,2076.0,174.6,sanayi
-KRSTL,Kristal Kola,Meşrubat / İçecek,4.96,952.3,192.0,sanayi
-KRTEK,Karsu Tekstil,Tekstil Entegre,3.69,509.2,138.0,sanayi
+ISMEN,İş Yatırım,Aracı Kurumlar,29.7,44550.0,1500.0,sanayi
+ISSEN,İşbir Sentetik,Tekstil Entegre,5.59,2372.4,424.4,sanayi
+ISVEA,İsvea Seramik,Seramik,17.38,4866.4,280.0,sanayi
+ISYAT,İs YO,Yatırım Ortaklıkları,5.39,865.6,160.6,sanayi
+IZENR,İzdemir Enerji,Elektrik Üretim,3.15,7697.8,2443.8,sanayi
+IZFAS,İzmir Fırça,Boya,7.48,1325.4,177.2,sanayi
+IZINV,İz Yatırım Holding,Gıda,19.17,335.7,17.5,sanayi
+IZMDC,İzmir Demir Çelik,Demir-Çelik Temel,5.88,8820.0,1500.0,sanayi
+JANTS,Jantsa Jant,Otomotiv Parçası,9.89,6923.0,700.0,sanayi
+KAPLM,Kaplamin,Kağıt Ürünleri,89.9,1798.0,20.0,sanayi
+KARCL,Kardemir Çelik Sanayi,Demir-Çelik Temel,37.62,31224.6,830.0,sanayi
+KAREL,Karel Elektronik,İletişim Cihazları,4.38,3529.8,805.9,sanayi
+KARSN,Karsan Otomotiv,Otomotiv,6.15,5535.0,900.0,sanayi
+KARTN,Kartonsan,Kağıt Ürünleri,75.6,5670.0,75.0,sanayi
+KATMR,Katmerciler Araç Üstü Ekipman,Otomotiv Parçası,1.12,2411.6,2153.3,sanayi
+KAYSE,Kayseri Şeker,Gıda,1.96,5880.0,3000.0,sanayi
+KBORU,Kuzey Boru,İnşaat Malzemeleri,9.92,5952.0,600.0,sanayi
+KCAER,Kocaer Çelik Sanayi,Demir-Çelik Temel,10.3,19724.5,1915.0,sanayi
+KCHOL,Koç Holding,Holdingler,184.2,467112.4,2535.9,sanayi
+KENT,Kent Gıda,Gıda,220.6,72798.0,330.0,sanayi
+KERVN,Kervansaray Yat. Holding,Holdingler,3.65,2148.0,588.5,sanayi
+KFEIN,Kafein Yazılım,Teknoloji,4.64,916.4,197.5,sanayi
+KGYO,Koray GYO,GYO,5.5,5500.0,1000.0,sanayi
+KIMMR,Ersan Alışveriş Hizmetleri,Perakande - Ticaret,10.72,2572.8,240.0,sanayi
+KLGYO,Kiler GYO,GYO,3.4,4743.0,1395.0,sanayi
+KLKIM,Kalekim Kimyevi Maddeler,Seramik,17.79,8183.4,460.0,sanayi
+KLMSN,Klimasan,Dayanıklı Tüketim,14.65,1160.3,79.2,sanayi
+KLNMA,T. Kalkınma Bankası,Bankacılık,5.61,56100.0,10000.0,banka
+KLRHO,Kiler Holding,Holdingler,8.45,24716.3,2925.0,sanayi
+KLSER,Kaleseramik,Seramik,14.81,7623.9,514.8,sanayi
+KLSYN,Koleksiyon Mobilya,Mobilya,16.27,7019.2,431.4,sanayi
+KLYPV,Kalyon Güneş Teknolojileri,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,47.4,21807.7,460.1,sanayi
+KMPUR,Kimteks Poliüretan,Kimyasal Ürün,11.15,5421.1,486.2,sanayi
+KNFRT,Konfrut Gıda,Meşrubat / İçecek,9.4,2481.6,264.0,sanayi
+KOCMT,Koç Metalurji,Demir-Çelik Temel,1.95,4875.0,2500.0,sanayi
+KONKA,Konya Kağıt,Kağıt Ürünleri,6.49,2531.1,390.0,sanayi
+KONTR,Kontrolmatik Teknoloji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,1.71,2223.0,1300.0,sanayi
+KONYA,Konya Çimento,Çimento,2657.5,12951.2,4.9,sanayi
+KOPOL,Koza Polyester,Endüstriyel Tekstil,2.55,3307.2,1297.0,sanayi
+KORDS,Kordsa Teknik Tekstil,Endüstriyel Tekstil,2.24,8278.7,3695.9,sanayi
+KOTON,Koton,Tekstil Entegre,7.69,6380.0,829.7,sanayi
+KPEKS,Kapeks Kimya,Kimyasal Ürün,50.0,6255.0,125.1,sanayi
+KRDMA,Kardemir (A),Demir-Çelik Temel,25.7,6175.8,240.3,sanayi
+KRDMB,Kardemir (B),Demir-Çelik Temel,38.66,4618.7,119.5,sanayi
+KRDMD,Kardemir (D),Demir-Çelik Temel,32.74,25544.6,780.2,sanayi
+KRGYO,Korfez GYO,GYO,3.62,3583.8,990.0,sanayi
+KRONT,Kron Teknoloji,Teknoloji,23.86,4085.4,171.2,sanayi
+KRPLS,Koroplast Temizlik Ambalaj,Kağıt Ürünleri,11.44,1997.4,174.6,sanayi
+KRSTL,Kristal Kola,Meşrubat / İçecek,5.06,971.5,192.0,sanayi
+KRTEK,Karsu Tekstil,Tekstil Entegre,3.68,507.8,138.0,sanayi
 KRVGD,Kervan Gıda,Gıda,1.26,2721.6,2160.0,sanayi
-KSTUR,Kuştur Turizm,Turizm,1360.0,5772.6,4.2,sanayi
-KTLEV,Katılımevim,Diğer,10.3,72100.0,7000.0,sanayi
-KTSKR,Kütahya Şeker,Gıda,41.38,1903.5,46.0,sanayi
-KUTPO,Kütahya Porselen,Seramik,49.52,1976.7,39.9,sanayi
-KUVVA,Kuvva Gıda,Gıda,63.15,1960.3,31.0,sanayi
-KUYAS,Kuyas Yatırım AŞ,İnşaat- Taahhüt,7.67,3068.0,400.0,sanayi
-KZBGY,Kızılbük GYO,GYO,1.07,4280.0,4000.0,sanayi
-KZGYO,Kuzugrup GYO,GYO,15.27,3054.0,200.0,sanayi
-LIDER,Lider Turizm,Ulaştırma-Lojistik,4.04,3333.0,825.0,sanayi
-LIDFA,Lider Faktoring,Fin.Kiralama ve Faktoring,1.58,2607.0,1650.0,sanayi
-LILAK,Lila Kağıt,Kağıt Ürünleri,18.02,10631.8,590.0,sanayi
-LINK,Link Bilgisayar,Teknoloji,2.35,2095.6,891.8,sanayi
-LKMNH,Lokman Hekim Engurusag,Sağlık ve İlaç,9.06,1957.0,216.0,sanayi
-LMKDC,Limak Doğu Anadolu Çimento,Çimento,18.58,9590.6,516.2,sanayi
-LOGO,Logo Yazılım,Teknoloji,118.1,11219.5,95.0,sanayi
-LRSHO,Loras Holding,Holdingler,1.32,1013.8,768.0,sanayi
-LUKSK,Lüks Kadife,Tekstil Entegre,36.28,1015.8,28.0,sanayi
-LXGYO,Luxera GYO,GYO,6.1,2013.0,330.0,sanayi
-LYDHO,Lydia Holding,Holdingler,11.11,3910.6,352.0,sanayi
-LYDYE,Lydia Yeşil Enerji,Gıda,2187.0,4135.8,1.9,sanayi
-MAALT,Marmaris Altınyunus,Turizm,654.5,5654.9,8.6,sanayi
-MACKO,Maçkolik,Eğlence Hizmetleri,21.04,2104.0,100.0,sanayi
-MAGEN,Margün Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,1.64,4838.0,2950.0,sanayi
-MAKIM,Makim Makina,Endüstriyel Makine -Teçhizat Üretim,10.56,1182.7,112.0,sanayi
-MAKTK,Makina Takım,İnşaat Malzemeleri,4.54,908.0,200.0,sanayi
-MANAS,Manas Enerji Yönetimi,Teknoloji,4.57,1512.9,331.1,sanayi
-MARBL,Tureks Turunç,Madencilik,7.12,1627.6,228.6,sanayi
-MARMR,Marmara Holding,Kimyasal Ürün,0.96,2895.6,3016.3,sanayi
-MARTI,Martı Otel İşletmeleri,Turizm,0.92,1380.0,1500.0,sanayi
-MASFN,Masfen Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,28.02,15551.1,555.0,sanayi
-MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,25.6,20339.5,794.5,sanayi
-MCARD,MetropolCard,Teknoloji,94.6,8760.0,92.6,sanayi
-MEDTR,Meditera Tıbbi Malzeme,Sağlık ve İlaç,17.21,2048.0,119.0,sanayi
+KSTUR,Kuştur Turizm,Turizm,1402.0,5950.9,4.2,sanayi
+KTLEV,Katılımevim,Diğer,11.33,79310.0,7000.0,sanayi
+KTSKR,Kütahya Şeker,Gıda,42.94,1975.2,46.0,sanayi
+KUTPO,Kütahya Porselen,Seramik,50.65,2021.8,39.9,sanayi
+KUVVA,Kuvva Gıda,Gıda,62.95,1954.1,31.0,sanayi
+KUYAS,Kuyas Yatırım AŞ,İnşaat- Taahhüt,8.01,3204.0,400.0,sanayi
+KZBGY,Kızılbük GYO,GYO,1.11,4440.0,4000.0,sanayi
+KZGYO,Kuzugrup GYO,GYO,16.16,3232.0,200.0,sanayi
+LIDER,Lider Turizm,Ulaştırma-Lojistik,4.29,3539.3,825.0,sanayi
+LIDFA,Lider Faktoring,Fin.Kiralama ve Faktoring,1.6,2640.0,1650.0,sanayi
+LILAK,Lila Kağıt,Kağıt Ürünleri,18.44,10879.6,590.0,sanayi
+LINK,Link Bilgisayar,Teknoloji,2.44,2175.9,891.8,sanayi
+LKMNH,Lokman Hekim Engurusag,Sağlık ve İlaç,9.96,2151.4,216.0,sanayi
+LMKDC,Limak Doğu Anadolu Çimento,Çimento,18.87,9740.3,516.2,sanayi
+LOGO,Logo Yazılım,Teknoloji,119.8,11381.0,95.0,sanayi
+LRSHO,Loras Holding,Holdingler,1.36,1044.5,768.0,sanayi
+LUKSK,Lüks Kadife,Tekstil Entegre,38.0,1064.0,28.0,sanayi
+LXGYO,Luxera GYO,GYO,6.47,2135.1,330.0,sanayi
+LYDHO,Lydia Holding,Holdingler,12.22,4301.3,352.0,sanayi
+LYDYE,Lydia Yeşil Enerji,Gıda,2245.0,4245.4,1.9,sanayi
+MAALT,Marmaris Altınyunus,Turizm,666.0,5754.3,8.6,sanayi
+MACKO,Maçkolik,Eğlence Hizmetleri,21.5,2150.0,100.0,sanayi
+MAGEN,Margün Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,1.72,5074.0,2950.0,sanayi
+MAKIM,Makim Makina,Endüstriyel Makine -Teçhizat Üretim,10.81,1210.7,112.0,sanayi
+MAKTK,Makina Takım,İnşaat Malzemeleri,4.69,938.0,200.0,sanayi
+MANAS,Manas Enerji Yönetimi,Teknoloji,4.74,1569.2,331.1,sanayi
+MARBL,Tureks Turunç,Madencilik,7.31,1671.1,228.6,sanayi
+MARMR,Marmara Holding,Kimyasal Ürün,1.0,3016.3,3016.3,sanayi
+MARTI,Martı Otel İşletmeleri,Turizm,0.95,1425.0,1500.0,sanayi
+MASFN,Masfen Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,28.94,16061.7,555.0,sanayi
+MAVI,Mavi Giyim Sanayi Tic.A.S,Tekstil Entegre,26.04,20689.1,794.5,sanayi
+MCARD,MetropolCard,Teknoloji,97.75,9051.7,92.6,sanayi
+MEDTR,Meditera Tıbbi Malzeme,Sağlık ve İlaç,18.93,2252.7,119.0,sanayi
 MEGAP,Mega Polietilen Köpük,Tekstil Entegre,0.85,233.8,275.0,sanayi
-MEGMT,Mega Metal,İnşaat Malzemeleri,2.97,7555.7,2544.0,sanayi
-MEKAG,Meka Beton,İnşaat Malzemeleri,1.26,1008.0,800.0,sanayi
-MEPET,MEPET Metro,Petrol,14.5,1092.6,75.4,sanayi
-MERCN,Mercan Kimya,Kimyasal Ürün,2.82,1610.5,571.1,sanayi
-MERIT,Merit Turizm Yatırım,Turizm,8.93,3005.8,336.6,sanayi
-MERKO,Merko Gıda,Gıda,0.93,790.5,850.0,sanayi
-METEN,Metgün Enerji,Elektrik Üretim,21.36,13563.6,635.0,sanayi
-METRO,Metro Tic. Mali Yat.,Holdingler,7.77,4195.8,540.0,sanayi
-MEYSU,Meysu Gıda,Gıda,6.52,5672.4,870.0,sanayi
-MGROS,Migros,Perakande - Ticaret,413.5,74865.9,181.1,sanayi
-MHRGY,Mhr GYO,GYO,2.85,5303.1,1860.8,sanayi
-MIATK,Mia Teknoloji,Teknoloji,21.8,21506.0,986.5,sanayi
-MMCAS,MMC San.ve Tic. Yatırımlar A.Ş,Holdingler,9.9,132.0,13.3,sanayi
-MNDRS,Menderes Tekstil,Tekstil Entegre,7.49,2076.9,277.3,sanayi
-MNDTR,Mondi Tire,Kağıt Ürünleri,2.73,2863.9,1049.0,sanayi
-MOBTL,Mobitel İletişim,İletişim,8.74,8958.5,1025.0,sanayi
-MOGAN,Mogan Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,7.01,17105.2,2440.1,sanayi
-MOPAS,Mopaş,Perakande - Ticaret,13.03,3557.2,273.0,sanayi
+MEGMT,Mega Metal,İnşaat Malzemeleri,3.02,7682.9,2544.0,sanayi
+MEKAG,Meka Beton,İnşaat Malzemeleri,1.29,1032.0,800.0,sanayi
+MEPET,MEPET Metro,Petrol,14.83,1117.4,75.4,sanayi
+MERCN,Mercan Kimya,Kimyasal Ürün,2.89,1650.5,571.1,sanayi
+MERIT,Merit Turizm Yatırım,Turizm,9.16,3083.3,336.6,sanayi
+MERKO,Merko Gıda,Gıda,1.02,867.0,850.0,sanayi
+METEN,Metgün Enerji,Elektrik Üretim,22.32,14173.2,635.0,sanayi
+METRO,Metro Tic. Mali Yat.,Holdingler,7.78,4201.2,540.0,sanayi
+MEYSU,Meysu Gıda,Gıda,6.72,5846.4,870.0,sanayi
+MGROS,Migros,Perakande - Ticaret,415.25,75182.8,181.1,sanayi
+MHRGY,Mhr GYO,GYO,2.91,5414.8,1860.8,sanayi
+MIATK,Mia Teknoloji,Teknoloji,21.96,21663.8,986.5,sanayi
+MMCAS,MMC San.ve Tic. Yatırımlar A.Ş,Holdingler,10.1,134.7,13.3,sanayi
+MNDRS,Menderes Tekstil,Tekstil Entegre,7.68,2129.6,277.3,sanayi
+MNDTR,Mondi Tire,Kağıt Ürünleri,2.75,2884.9,1049.0,sanayi
+MOBTL,Mobitel İletişim,İletişim,8.7,8917.5,1025.0,sanayi
+MOGAN,Mogan Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,7.4,18056.8,2440.1,sanayi
+MOPAS,Mopaş,Perakande - Ticaret,13.48,3680.0,273.0,sanayi
 MPARK,MLP Sağlık Hizmetleri,Sağlık ve İlaç,459.75,87817.9,191.0,sanayi
-MRGYO,Martı GYO,GYO,0.83,1992.1,2400.2,sanayi
-MRSHL,Marshall,Boya,950.5,10449.9,11.0,sanayi
-MSGYO,Mistral GYO,GYO,4.0,1879.1,469.8,sanayi
-MTRKS,Matriks Finansal Teknolojiler,Teknoloji,12.31,1237.2,100.5,sanayi
+MRGYO,Martı GYO,GYO,0.87,2088.1,2400.2,sanayi
+MRSHL,Marshall,Boya,971.0,10675.3,11.0,sanayi
+MSGYO,Mistral GYO,GYO,4.08,1916.7,469.8,sanayi
+MTRKS,Matriks Finansal Teknolojiler,Teknoloji,12.81,1287.4,100.5,sanayi
 MTRYO,Metro YO,Yatırım Ortaklıkları,4.86,204.1,42.0,sanayi
-MZHLD,Mazhar Zorlu Holding,İnşaat Malzemeleri,2.99,324.6,108.6,sanayi
-NATEN,Naturel Yenilenebilir Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,2.33,1922.3,825.0,sanayi
-NETAS,Netaş,İletişim Cihazları,51.4,3334.1,64.9,sanayi
-NETCD,Netcad Yazılım,Teknoloji,73.0,10001.0,137.0,sanayi
-NETGL,Net Global,Kimyasal Ürün,19.57,6115.6,312.5,sanayi
-NIBAS,Niğde Beton Sanayi,Çimento,2.04,661.0,324.0,sanayi
-NTGAZ,Naturel Gaz,Petrol,8.33,5747.7,690.0,sanayi
-NTHOL,Net Holding,Holdingler,26.7,13350.0,500.0,sanayi
-NUGYO,Nurol GYO,GYO,5.48,1837.7,335.3,sanayi
-NUHCM,Nuh Çimento,Çimento,174.8,26257.3,150.2,sanayi
-OBAMS,Oba Makarnacılık,Gıda,3.15,9061.1,2876.5,sanayi
-OBASE,Obase Bilgisayar Danışmanlık,Teknoloji,14.41,655.7,45.5,sanayi
-ODAS,Odaş Elektrik Üretim,Elektrik Üretim,3.38,4732.0,1400.0,sanayi
-ODINE,Odine Solutions,Teknoloji,43.58,4815.6,110.5,sanayi
-OFSYM,Ofis Yem,Gıda,36.38,5320.6,146.3,sanayi
-ONCSM,Oncosem,Sağlık ve İlaç,8.47,2626.1,310.1,sanayi
-ONRYT,Onur Yüksek Teknoloji,Savunma,7.75,1947.7,251.3,sanayi
-ORCAY,Ortaköy Çay Sanayi,Meşrubat / İçecek,1.54,369.6,240.0,sanayi
-ORGE,ORGE Enerji Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,18.47,7388.0,400.0,sanayi
-ORMA,Orma Orman Mahsulleri,Kağıt Ürünleri,107.2,2915.8,27.2,sanayi
-ORZAX,Orzaks İlaç,Sağlık ve İlaç,64.9,21968.7,338.5,sanayi
-OSMEN,Osmanlı Menkul Değ.,Aracı Kurumlar,3.98,1597.6,401.4,sanayi
-OSTIM,Ostim Endüst. Yatırımlar,Diğer,0.88,700.9,796.5,sanayi
-OTKAR,Otokar,Otomotiv,287.5,34500.0,120.0,sanayi
-OTTO,Otto Holding,Gıda,73.8,563.5,7.6,sanayi
-OYAKC,Oyak Çimento,Çimento,16.53,80363.2,4861.7,sanayi
-OYAYO,Oyak Yatırım Ortaklığı,Yatırım Ortaklıkları,24.38,487.6,20.0,sanayi
-OYLUM,Oylum Sınai Yatırımlar,Gıda,5.65,480.3,85.0,sanayi
-OYYAT,Oyak Yatırım,Aracı Kurumlar,18.12,5436.0,300.0,sanayi
-OZATD,Özata Denizcilik,Endüstriyel Makine -Teçhizat Üretim,91.0,6492.9,71.4,sanayi
-OZGYO,Özderici GYO,GYO,1.32,1320.0,1000.0,sanayi
-OZKGY,Özak GYO,GYO,10.71,15593.8,1456.0,sanayi
-OZRDN,Özerden Plastik,Kimyasal Ürün,10.19,749.0,73.5,sanayi
-OZSUB,Özsu Balık,Hayvancılık,25.78,3093.6,120.0,sanayi
-OZYSR,Özyaşar Tel,Demir-Çelik Temel,16.51,6985.7,423.1,sanayi
-PAGYO,Panora GYO,GYO,94.3,8204.1,87.0,sanayi
-PAHOL,Pasifik Holding,Holdingler,0.63,12600.0,20000.0,sanayi
-PAMEL,Pamel Yenilenebilir Elekt.,Elektrik Üretim,38.22,1188.5,31.1,sanayi
+MZHLD,Mazhar Zorlu Holding,İnşaat Malzemeleri,3.05,331.1,108.6,sanayi
+NATEN,Naturel Yenilenebilir Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,2.42,1996.5,825.0,sanayi
+NETAS,Netaş,İletişim Cihazları,51.5,3340.5,64.9,sanayi
+NETCD,Netcad Yazılım,Teknoloji,75.0,10275.0,137.0,sanayi
+NETGL,Net Global,Kimyasal Ürün,19.25,6015.6,312.5,sanayi
+NIBAS,Niğde Beton Sanayi,Çimento,2.11,683.6,324.0,sanayi
+NTGAZ,Naturel Gaz,Petrol,8.48,5851.2,690.0,sanayi
+NTHOL,Net Holding,Holdingler,28.8,14400.0,500.0,sanayi
+NUGYO,Nurol GYO,GYO,5.82,1951.7,335.3,sanayi
+NUHCM,Nuh Çimento,Çimento,176.0,26437.6,150.2,sanayi
+OBAMS,Oba Makarnacılık,Gıda,3.22,9262.4,2876.5,sanayi
+OBASE,Obase Bilgisayar Danışmanlık,Teknoloji,15.1,687.1,45.5,sanayi
+ODAS,Odaş Elektrik Üretim,Elektrik Üretim,3.58,5012.0,1400.0,sanayi
+ODINE,Odine Solutions,Teknoloji,47.92,5295.2,110.5,sanayi
+OFSYM,Ofis Yem,Gıda,37.24,5446.4,146.3,sanayi
+ONCSM,Oncosem,Sağlık ve İlaç,9.31,2886.6,310.1,sanayi
+ONRYT,Onur Yüksek Teknoloji,Savunma,7.8,1960.3,251.3,sanayi
+ORCAY,Ortaköy Çay Sanayi,Meşrubat / İçecek,1.57,376.8,240.0,sanayi
+ORGE,ORGE Enerji Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,18.42,7368.0,400.0,sanayi
+ORMA,Orma Orman Mahsulleri,Kağıt Ürünleri,108.7,2956.6,27.2,sanayi
+ORZAX,Orzaks İlaç,Sağlık ve İlaç,67.6,22882.6,338.5,sanayi
+OSMEN,Osmanlı Menkul Değ.,Aracı Kurumlar,4.23,1698.0,401.4,sanayi
+OSTIM,Ostim Endüst. Yatırımlar,Diğer,0.91,724.8,796.5,sanayi
+OTKAR,Otokar,Otomotiv,289.25,34710.0,120.0,sanayi
+OTTO,Otto Holding,Gıda,75.1,573.4,7.6,sanayi
+OYAKC,Oyak Çimento,Çimento,16.89,82113.4,4861.7,sanayi
+OYAYO,Oyak Yatırım Ortaklığı,Yatırım Ortaklıkları,25.42,508.4,20.0,sanayi
+OYLUM,Oylum Sınai Yatırımlar,Gıda,5.8,493.0,85.0,sanayi
+OYYAT,Oyak Yatırım,Aracı Kurumlar,19.93,5979.0,300.0,sanayi
+OZATD,Özata Denizcilik,Endüstriyel Makine -Teçhizat Üretim,92.4,6592.7,71.4,sanayi
+OZGYO,Özderici GYO,GYO,1.34,1340.0,1000.0,sanayi
+OZKGY,Özak GYO,GYO,10.8,15724.8,1456.0,sanayi
+OZRDN,Özerden Plastik,Kimyasal Ürün,10.25,753.4,73.5,sanayi
+OZSUB,Özsu Balık,Hayvancılık,26.54,3184.8,120.0,sanayi
+OZYSR,Özyaşar Tel,Demir-Çelik Temel,16.88,7142.3,423.1,sanayi
+PAGYO,Panora GYO,GYO,94.9,8256.3,87.0,sanayi
+PAHOL,Pasifik Holding,Holdingler,0.64,12800.0,20000.0,sanayi
+PAMEL,Pamel Yenilenebilir Elekt.,Elektrik Üretim,39.48,1227.6,31.1,sanayi
 PAPIL,Papilon Savunma,Teknoloji,5.48,1130.3,206.3,sanayi
-PARSN,Parsan,Otomotiv Parçası,40.6,3523.6,86.8,sanayi
-PASEU,Pasifik Eurasia,Ulaştırma-Lojistik,20.9,14044.8,672.0,sanayi
-PATEK,Pasifik Teknoloji,Teknoloji,7.08,4778.5,674.9,sanayi
-PCILT,PC İletişim ve Medya,Medya,26.86,3178.9,118.4,sanayi
-PEKGY,Peker GYO,GYO,0.76,3800.0,5000.0,sanayi
-PENGD,Penguen Gıda,Gıda,5.75,1006.3,175.0,sanayi
-PENTA,Penta Teknoloji,Bilgisayar Toptancılığı,8.33,3278.0,393.5,sanayi
-PETKM,Petkim,Petrol,15.2,38522.9,2534.4,sanayi
-PETUN,Pınar Et ve Un,Gıda,8.4,2548.1,303.3,sanayi
+PARSN,Parsan,Otomotiv Parçası,41.48,3600.0,86.8,sanayi
+PASEU,Pasifik Eurasia,Ulaştırma-Lojistik,21.54,14474.9,672.0,sanayi
+PATEK,Pasifik Teknoloji,Teknoloji,6.95,4690.8,674.9,sanayi
+PCILT,PC İletişim ve Medya,Medya,27.36,3238.1,118.4,sanayi
+PEKGY,Peker GYO,GYO,0.83,4150.0,5000.0,sanayi
+PENGD,Penguen Gıda,Gıda,5.92,1036.0,175.0,sanayi
+PENTA,Penta Teknoloji,Bilgisayar Toptancılığı,8.79,3459.0,393.5,sanayi
+PETKM,Petkim,Petrol,15.27,38700.3,2534.4,sanayi
+PETUN,Pınar Et ve Un,Gıda,8.67,2630.0,303.3,sanayi
 PGSUS,Pegasus Hava Taşımacılığı,Havayolları ve Hizm.,168.2,84100.0,500.0,sanayi
-PINSU,Pınar Su,Meşrubat / İçecek,6.24,1774.0,284.3,sanayi
-PKART,Plastikkart A.Ş,Teknoloji,4.79,1437.0,300.0,sanayi
-PKENT,Petrokent,Turizm,101.5,2525.6,24.9,sanayi
-PLTUR,Platform Turizm,Ulaştırma-Lojistik,13.7,3353.1,244.8,sanayi
-PNLSN,Panelsan Çatı Cephe,İnşaat Malzemeleri,26.26,1969.5,75.0,sanayi
-PNSUT,Pınar Süt,Meşrubat / İçecek,8.27,2602.2,314.7,sanayi
-POLHO,Polisan Holding,Holdingler,20.1,15245.9,758.5,sanayi
-POLTK,Politeknik Metal,Kimyasal Ürün,1895.0,7106.3,3.8,sanayi
-PRDGS,Pardus Girişim,Yatırım Ortaklıkları,2.82,552.7,196.0,sanayi
-PRKAB,Prysmian Kablo,Kablo,16.92,3667.1,216.7,sanayi
-PRKME,Park Elek. Madencilik,Madencilik,9.14,1360.6,148.9,sanayi
-PRZMA,Prizma Pres Matbaacılık,Kağıt Ürünleri,3.81,295.1,77.4,sanayi
-PSDTC,Pergamon Status,Perakande - Ticaret,26.4,392.0,14.9,sanayi
-PSGYO,Pasifik GYO,GYO,1.08,7452.9,6900.8,sanayi
-QNBFK,QNB Finans Fin. Kir.,Fin.Kiralama ve Faktoring,30.32,75800.0,2500.0,sanayi
+PINSU,Pınar Su,Meşrubat / İçecek,6.41,1822.3,284.3,sanayi
+PKART,Plastikkart A.Ş,Teknoloji,4.95,1485.0,300.0,sanayi
+PKENT,Petrokent,Turizm,103.8,2582.9,24.9,sanayi
+PLTUR,Platform Turizm,Ulaştırma-Lojistik,13.99,3424.1,244.8,sanayi
+PNLSN,Panelsan Çatı Cephe,İnşaat Malzemeleri,27.28,2046.0,75.0,sanayi
+PNSUT,Pınar Süt,Meşrubat / İçecek,8.44,2655.7,314.7,sanayi
+POLHO,Polisan Holding,Holdingler,20.22,15336.9,758.5,sanayi
+POLTK,Politeknik Metal,Kimyasal Ürün,1967.0,7376.3,3.8,sanayi
+PRDGS,Pardus Girişim,Yatırım Ortaklıkları,2.88,564.5,196.0,sanayi
+PRKAB,Prysmian Kablo,Kablo,17.3,3749.5,216.7,sanayi
+PRKME,Park Elek. Madencilik,Madencilik,9.49,1412.8,148.9,sanayi
+PRZMA,Prizma Pres Matbaacılık,Kağıt Ürünleri,3.84,297.4,77.4,sanayi
+PSDTC,Pergamon Status,Perakande - Ticaret,27.2,403.9,14.9,sanayi
+PSGYO,Pasifik GYO,GYO,1.12,7728.9,6900.8,sanayi
+QNBFK,QNB Finans Fin. Kir.,Fin.Kiralama ve Faktoring,30.8,77000.0,2500.0,sanayi
 QNBTR,QNB Bank,Bankacılık,130.0,715000.0,5500.0,banka
-QUAGR,QUA Granite,İnşaat Malzemeleri,1.29,3405.6,2640.0,sanayi
-QUICK,Quick Sigorta,Sigorta,56.85,27379.7,481.6,sigorta
-RALYH,Ral Yatırım Holding,Tekstil Entegre,3.97,1322.0,333.0,sanayi
-RAYSG,Ray Sigorta,Sigorta,87.15,14211.5,163.1,sigorta
-REEDR,Reeder,İletişim Cihazları,1.79,1700.5,950.0,sanayi
-RGYAS,Rönesans Gayrimenkul,GYO,155.5,51470.5,331.0,sanayi
-RNPOL,Rainbow Polikarbonat,Kimyasal Ürün,2.31,1386.0,600.0,sanayi
-RODRG,Rodrigo Tekstil,Tekstil Entegre,9.23,261.6,28.3,sanayi
-RTALB,RTA laboratuvarlari,Sağlık ve İlaç,4.59,2295.0,500.0,sanayi
-RUBNS,Rubenis Tekstil,Tekstil Entegre,10.79,884.2,82.0,sanayi
-RUZYE,Ruzy Madencilik ve Enerji,Madencilik,4.81,1322.8,275.0,sanayi
-RYGYO,Reysaş GYO,GYO,43.94,87880.0,2000.0,sanayi
-RYSAS,Reysaş Taşımacılık,Ulaştırma-Lojistik,22.52,45040.0,2000.0,sanayi
-SAFKR,Safkar Ege Soğutmacılık,Dayanıklı Tüketim,11.51,2302.0,200.0,sanayi
-SAHOL,Sabancı Holding,Holdingler,76.1,159838.6,2100.4,sanayi
-SAMAT,Saray Matbaacılık,Kağıt Ürünleri,3.2,359.7,112.4,sanayi
-SANEL,San-El Muhendislik,Endüstriyel Makine -Teçhizat Üretim,29.18,532.7,18.3,sanayi
-SANFM,Sanifoam Sünger Sanayi,Kimyasal Ürün,5.36,2010.0,375.0,sanayi
-SANKO,Sanko Pazarlama,Pazarlama,19.2,2880.0,150.0,sanayi
-SARAE,Şa-Ra Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,41.88,18615.7,444.5,sanayi
-SARKY,Sarkuysan,İnşaat Malzemeleri,13.1,13100.0,1000.0,sanayi
-SASA,Sasa Polyester Sanayi A.Ş.,Endüstriyel Tekstil,1.27,66677.5,52501.9,sanayi
-SAYAS,Say Yenilenebilir Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,35.56,2747.0,77.3,sanayi
-SDTTR,SDT Uzay,Savunma,10.49,6692.6,638.0,sanayi
-SEGMN,Seğmen Gıda,Gıda,14.0,2506.0,179.0,sanayi
+QUAGR,QUA Granite,İnşaat Malzemeleri,1.32,3484.8,2640.0,sanayi
+QUICK,Quick Sigorta,Sigorta,58.05,27957.6,481.6,sigorta
+RALYH,Ral Yatırım Holding,Tekstil Entegre,4.13,1375.3,333.0,sanayi
+RAYSG,Ray Sigorta,Sigorta,89.75,14635.5,163.1,sigorta
+REEDR,Reeder,İletişim Cihazları,1.96,1862.0,950.0,sanayi
+RGYAS,Rönesans Gayrimenkul,GYO,155.1,51338.1,331.0,sanayi
+RNPOL,Rainbow Polikarbonat,Kimyasal Ürün,2.43,1458.0,600.0,sanayi
+RODRG,Rodrigo Tekstil,Tekstil Entegre,9.16,259.6,28.3,sanayi
+RTALB,RTA laboratuvarlari,Sağlık ve İlaç,5.04,2520.0,500.0,sanayi
+RUBNS,Rubenis Tekstil,Tekstil Entegre,11.16,914.6,82.0,sanayi
+RUZYE,Ruzy Madencilik ve Enerji,Madencilik,4.9,1347.5,275.0,sanayi
+RYGYO,Reysaş GYO,GYO,44.42,88840.0,2000.0,sanayi
+RYSAS,Reysaş Taşımacılık,Ulaştırma-Lojistik,22.72,45440.0,2000.0,sanayi
+SAFKR,Safkar Ege Soğutmacılık,Dayanıklı Tüketim,11.97,2394.0,200.0,sanayi
+SAHOL,Sabancı Holding,Holdingler,76.75,161203.9,2100.4,sanayi
+SAMAT,Saray Matbaacılık,Kağıt Ürünleri,3.34,375.4,112.4,sanayi
+SANEL,San-El Muhendislik,Endüstriyel Makine -Teçhizat Üretim,29.5,538.5,18.3,sanayi
+SANFM,Sanifoam Sünger Sanayi,Kimyasal Ürün,5.49,2058.8,375.0,sanayi
+SANKO,Sanko Pazarlama,Pazarlama,19.24,2886.0,150.0,sanayi
+SARAE,Şa-Ra Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,43.88,19504.7,444.5,sanayi
+SARKY,Sarkuysan,İnşaat Malzemeleri,13.28,13280.0,1000.0,sanayi
+SASA,Sasa Polyester Sanayi A.Ş.,Endüstriyel Tekstil,1.29,67727.5,52501.9,sanayi
+SAYAS,Say Yenilenebilir Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,36.36,2808.8,77.3,sanayi
+SDTTR,SDT Uzay,Savunma,10.53,6718.1,638.0,sanayi
+SEGMN,Seğmen Gıda,Gıda,14.61,2615.2,179.0,sanayi
 SEGYO,Şeker GYO,GYO,1.92,1562.0,813.6,sanayi
-SEKFK,Şeker Finansal Kiralama A.Ş,Fin.Kiralama ve Faktoring,2.32,464.0,200.0,sanayi
-SEKUR,Sekuro Plastik,Kimyasal Ürün,1.83,343.4,187.6,sanayi
-SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,111.6,69303.6,621.0,sanayi
-SELVA,Selva Gıda,Gıda,0.84,884.5,1053.0,sanayi
-SERNT,Seranit Granit,İnşaat Malzemeleri,4.87,2011.3,413.0,sanayi
-SEYKM,Seyitler Kimya,Kimyasal Ürün,2.83,566.0,200.0,sanayi
-SILVR,Silverline,Endüstriyel Makine -Teçhizat Üretim,1.08,378.0,350.0,sanayi
-SISE,Şişecam,Cam,31.7,97103.9,3063.2,sanayi
-SKBNK,Şekerbank,Bankacılık,3.38,11830.0,3500.0,banka
-SKTAS,Söktaş,Tekstil Entegre,1.2,600.0,500.0,sanayi
-SKYLP,Skyalp Fin. Tek.ve Danışmanlık,Diğer,50.25,477.4,9.5,sanayi
-SKYMD,Şeker Yatırım,Aracı Kurumlar,6.04,936.2,155.0,sanayi
-SMART,Smartiks Yazılım,Teknoloji,20.04,638.5,31.9,sanayi
-SMRTG,Smart Güneş Enerjisi,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,3.6,6543.5,1817.6,sanayi
-SMRVA,Sümer Varlık Yönetim,Varlık Yönetim,3.06,1836.0,600.0,sanayi
-SNGYO,Sinpas GYO,GYO,2.22,8880.0,4000.0,sanayi
-SNICA,Sanica Isı Sanayi,Dayanıklı Tüketim,1.9,1140.0,600.0,sanayi
-SNPAM,Sönmez Pamuklu,Tekstil Entegre,12.8,4992.0,390.0,sanayi
-SODSN,Sodaş Sodyum Sanayii,Kimyasal Ürün,5.27,632.4,120.0,sanayi
-SOHOE,Soho Giyim,Tekstil Entegre,3.88,1190.2,306.8,sanayi
-SOKE,Söke Değirmencilik,Gıda,6.55,2531.6,386.5,sanayi
-SOKM,Şok Marketler,Perakande - Ticaret,36.02,21370.3,593.3,sanayi
-SONME,Sönmez Filament,Tekstil Entegre,83.8,6201.2,74.0,sanayi
-SRVGY,Servet GYO,GYO,1.46,4745.0,3250.0,sanayi
-SSAAT,Saat ve Saat,Perakande - Ticaret,20.58,13590.8,660.4,sanayi
-SUMAS,Sumas Mobilya,Mobilya,137.0,852.7,6.2,sanayi
-SUNTK,Sun Tekstil,Tekstil Entegre,11.47,5443.7,474.6,sanayi
-SURGY,Sur GYO,GYO,13.64,2284.7,167.5,sanayi
-SUWEN,Suwen Tekstil,Tekstil Entegre,3.6,2016.0,560.0,sanayi
-SVGYO,Savur GYO,GYO,2.54,2750.8,1083.0,sanayi
-TABGD,Tab Gıda,Gıda,184.3,48156.1,261.3,sanayi
-TARKM,Tarkim,Tarım Kimyasalları,278.75,5853.8,21.0,sanayi
-TATEN,Tatlıpınar Enerji,Elektrik Üretim,3.17,3556.7,1122.0,sanayi
-TATGD,Tat Gıda,Gıda,14.63,3581.4,244.8,sanayi
-TAVHL,TAV Holding,Havayolları ve Hizm.,279.0,101355.5,363.3,sanayi
-TBORG,Tuborg,Meşrubat / İçecek,103.7,33444.1,322.5,sanayi
-TCELL,Turkcell,İletişim,83.25,183150.0,2200.0,sanayi
-TCKRC,Kıraç Galvaniz,Diğer,114.3,19431.0,170.0,sanayi
-TDGYO,Trend GYO,GYO,4.77,329.1,69.0,sanayi
-TEHOL,Tera Holding,Holdingler,2.03,4051.6,1995.8,sanayi
-TEKTU,Tek-Art Turizm,Turizm,3.03,909.0,300.0,sanayi
-TEZOL,Europap Tezol,Kağıt Ürünleri,6.16,3080.0,500.0,sanayi
-TGSAS,TGS Dış Ticaret,Pazarlama,101.5,1522.5,15.0,sanayi
-THYAO,Türk Hava Yolları,Havayolları ve Hizm.,336.0,463680.0,1380.0,sanayi
-TKFEN,Tekfen Holding,İnşaat- Taahhüt,172.0,63640.0,370.0,sanayi
-TKNKA,Teknika Plastik,Petrol,32.82,4102.5,125.0,sanayi
-TKNSA,Teknosa İç ve Dış Tic.,Perakande - Ticaret,10.88,2186.9,201.0,sanayi
-TLMAN,Trabzon Liman İşletmeciliği,Ulaştırma-Lojistik,42.5,892.5,21.0,sanayi
-TMPOL,TE-MAPOL Polimer Plastik,Kimyasal Ürün,57.35,812.9,14.2,sanayi
-TMSN,Tümosan Motor ve Traktör,Otomotiv,43.3,4979.5,115.0,sanayi
-TNZTP,Tapdi Oksijen,Sağlık ve İlaç,17.25,6900.0,400.0,sanayi
-TOASO,Tofaş Fabrika,Otomotiv,297.25,148625.0,500.0,sanayi
-TRALT,Türk Altın,Madencilik,32.86,105234.2,3202.5,sanayi
-TRCAS,Turcas Holding,Petrol,34.2,8741.5,255.6,sanayi
-TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,69.0,17925.2,259.8,sanayi
-TRGYO,Torunlar GYO,GYO,84.2,84200.0,1000.0,sanayi
+SEKFK,Şeker Finansal Kiralama A.Ş,Fin.Kiralama ve Faktoring,2.46,492.0,200.0,sanayi
+SEKUR,Sekuro Plastik,Kimyasal Ürün,2.01,377.2,187.6,sanayi
+SELEC,Selçuk Ecza Deposu,Sağlık ve İlaç,119.3,74085.3,621.0,sanayi
+SELVA,Selva Gıda,Gıda,0.87,916.1,1053.0,sanayi
+SERNT,Seranit Granit,İnşaat Malzemeleri,5.16,2131.1,413.0,sanayi
+SEYKM,Seyitler Kimya,Kimyasal Ürün,2.97,594.0,200.0,sanayi
+SILVR,Silverline,Endüstriyel Makine -Teçhizat Üretim,1.12,392.0,350.0,sanayi
+SISE,Şişecam,Cam,32.12,98390.4,3063.2,sanayi
+SKBNK,Şekerbank,Bankacılık,3.54,12390.0,3500.0,banka
+SKTAS,Söktaş,Tekstil Entegre,1.25,625.0,500.0,sanayi
+SKYLP,Skyalp Fin. Tek.ve Danışmanlık,Diğer,51.9,493.1,9.5,sanayi
+SKYMD,Şeker Yatırım,Aracı Kurumlar,6.15,953.3,155.0,sanayi
+SMART,Smartiks Yazılım,Teknoloji,20.24,644.9,31.9,sanayi
+SMRTG,Smart Güneş Enerjisi,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,3.96,7197.9,1817.6,sanayi
+SMRVA,Sümer Varlık Yönetim,Varlık Yönetim,3.26,1956.0,600.0,sanayi
+SNGYO,Sinpas GYO,GYO,2.4,9600.0,4000.0,sanayi
+SNICA,Sanica Isı Sanayi,Dayanıklı Tüketim,1.93,1158.0,600.0,sanayi
+SNPAM,Sönmez Pamuklu,Tekstil Entegre,13.28,5179.2,390.0,sanayi
+SODSN,Sodaş Sodyum Sanayii,Kimyasal Ürün,5.2,624.0,120.0,sanayi
+SOHOE,Soho Giyim,Tekstil Entegre,4.03,1236.2,306.8,sanayi
+SOKE,Söke Değirmencilik,Gıda,6.75,2608.9,386.5,sanayi
+SOKM,Şok Marketler,Perakande - Ticaret,36.96,21928.0,593.3,sanayi
+SONME,Sönmez Filament,Tekstil Entegre,85.75,6345.5,74.0,sanayi
+SRVGY,Servet GYO,GYO,1.55,5037.5,3250.0,sanayi
+SSAAT,Saat ve Saat,Perakande - Ticaret,20.8,13736.1,660.4,sanayi
+SUMAS,Sumas Mobilya,Mobilya,139.4,867.7,6.2,sanayi
+SUNTK,Sun Tekstil,Tekstil Entegre,11.82,5609.8,474.6,sanayi
+SURGY,Sur GYO,GYO,14.74,2469.0,167.5,sanayi
+SUWEN,Suwen Tekstil,Tekstil Entegre,3.67,2055.2,560.0,sanayi
+SVGYO,Savur GYO,GYO,2.61,2826.6,1083.0,sanayi
+TABGD,Tab Gıda,Gıda,173.6,45360.3,261.3,sanayi
+TARKM,Tarkim,Tarım Kimyasalları,286.25,6011.3,21.0,sanayi
+TATEN,Tatlıpınar Enerji,Elektrik Üretim,3.28,3680.2,1122.0,sanayi
+TATGD,Tat Gıda,Gıda,15.41,3772.4,244.8,sanayi
+TAVHL,TAV Holding,Havayolları ve Hizm.,281.5,102263.7,363.3,sanayi
+TBORG,Tuborg,Meşrubat / İçecek,105.0,33863.4,322.5,sanayi
+TCELL,Turkcell,İletişim,83.2,183040.0,2200.0,sanayi
+TCKRC,Kıraç Galvaniz,Diğer,114.5,19465.0,170.0,sanayi
+TDGYO,Trend GYO,GYO,4.94,340.9,69.0,sanayi
+TEHOL,Tera Holding,Holdingler,2.13,4251.1,1995.8,sanayi
+TEKTU,Tek-Art Turizm,Turizm,3.14,942.0,300.0,sanayi
+TEZOL,Europap Tezol,Kağıt Ürünleri,6.31,3155.0,500.0,sanayi
+TGSAS,TGS Dış Ticaret,Pazarlama,97.45,1461.8,15.0,sanayi
+THYAO,Türk Hava Yolları,Havayolları ve Hizm.,343.0,473340.0,1380.0,sanayi
+TKFEN,Tekfen Holding,İnşaat- Taahhüt,173.3,64121.0,370.0,sanayi
+TKNKA,Teknika Plastik,Petrol,34.1,4262.5,125.0,sanayi
+TKNSA,Teknosa İç ve Dış Tic.,Perakande - Ticaret,11.02,2215.0,201.0,sanayi
+TLMAN,Trabzon Liman İşletmeciliği,Ulaştırma-Lojistik,43.22,907.6,21.0,sanayi
+TMPOL,TE-MAPOL Polimer Plastik,Kimyasal Ürün,60.7,860.4,14.2,sanayi
+TMSN,Tümosan Motor ve Traktör,Otomotiv,44.18,5080.7,115.0,sanayi
+TNZTP,Tapdi Oksijen,Sağlık ve İlaç,17.65,7060.0,400.0,sanayi
+TOASO,Tofaş Fabrika,Otomotiv,302.5,151250.0,500.0,sanayi
+TRALT,Türk Altın,Madencilik,33.22,106387.1,3202.5,sanayi
+TRCAS,Turcas Holding,Petrol,35.4,9048.2,255.6,sanayi
+TRENJ,TR Doğal Enerji Kaynakları,Elektrik Üretim,71.0,18444.8,259.8,sanayi
+TRGYO,Torunlar GYO,GYO,84.0,84000.0,1000.0,sanayi
 TRHOL,Tera Finansal Yat. Holding,Holdingler,65.65,1969.5,30.0,sanayi
-TRILC,Turk İlaç ve Serum Sanayi,Sağlık ve İlaç,0.79,819.2,1037.0,sanayi
-TRMET,TR Anadolu Metal,Madencilik,104.9,40709.6,388.1,sanayi
-TSGYO,TSKB GYO,GYO,3.87,2515.5,650.0,sanayi
-TSKB,TSKB,Bankacılık,8.84,24752.0,2800.0,banka
-TSPOR,Trabzonspor A.Ş,Spor,0.68,5100.0,7500.0,sanayi
-TTKOM,Türk Telekom,İletişim,41.86,146510.0,3500.0,sanayi
-TTRAK,Türk Traktör,Otomotiv,347.0,34723.2,100.1,sanayi
-TUCLK,Tuğçelik Alüminyum ve Metal,Otomotiv Parçası,0.72,259.2,360.0,sanayi
-TUKAS,Tukaş,Gıda,1.74,7830.0,4500.0,sanayi
-TUPRS,Tüpraş,Petrol,362.0,697500.0,1926.8,sanayi
-TUREX,Tureks Tur.Taşımacılık,Ulaştırma-Lojistik,4.01,4330.8,1080.0,sanayi
-TURGG,Türker Proje Gay.Gel.,GYO,22.0,2819.8,128.2,sanayi
-TURSG,Türkiye Sigorta,Sigorta,2.6,52000.0,20000.0,sigorta
-UCAYM,Üçay Mühendislik,Diğer,9.7,2182.5,225.0,sanayi
-UFUK,Ufuk Yat.Yön.ve Gay. AŞ.,Fin.Kiralama ve Faktoring,75.7,3546.3,46.8,sanayi
-ULAS,Ulaşlar Turizm Yatırımları,Turizm,9.39,238.3,25.4,sanayi
-ULKER,Ülker Bisküvi,Gıda,61.3,22636.6,369.3,sanayi
-ULUFA,Ulusal Faktoring,Fin.Kiralama ve Faktoring,1.54,1663.2,1080.0,sanayi
-ULUSE,Ulusoy Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,101.5,8120.0,80.0,sanayi
-ULUUN,Ulusoy Un,Gıda,5.41,4057.5,750.0,sanayi
-UNLU,Ünlü Yatırım Holding,Aracı Kurumlar,7.2,1265.3,175.7,sanayi
+TRILC,Turk İlaç ve Serum Sanayi,Sağlık ve İlaç,0.86,891.8,1037.0,sanayi
+TRMET,TR Anadolu Metal,Madencilik,103.9,40321.5,388.1,sanayi
+TSGYO,TSKB GYO,GYO,3.94,2561.0,650.0,sanayi
+TSKB,TSKB,Bankacılık,8.96,25088.0,2800.0,banka
+TSPOR,Trabzonspor A.Ş,Spor,0.7,5250.0,7500.0,sanayi
+TTKOM,Türk Telekom,İletişim,42.12,147420.0,3500.0,sanayi
+TTRAK,Türk Traktör,Otomotiv,344.5,34473.0,100.1,sanayi
+TUCLK,Tuğçelik Alüminyum ve Metal,Otomotiv Parçası,0.75,270.0,360.0,sanayi
+TUKAS,Tukaş,Gıda,1.9,8550.0,4500.0,sanayi
+TUPRS,Tüpraş,Petrol,357.75,689311.1,1926.8,sanayi
+TUREX,Tureks Tur.Taşımacılık,Ulaştırma-Lojistik,4.08,4406.4,1080.0,sanayi
+TURGG,Türker Proje Gay.Gel.,GYO,22.1,2832.6,128.2,sanayi
+TURSG,Türkiye Sigorta,Sigorta,2.73,54600.0,20000.0,sigorta
+UCAYM,Üçay Mühendislik,Diğer,10.01,2252.3,225.0,sanayi
+UFUK,Ufuk Yat.Yön.ve Gay. AŞ.,Fin.Kiralama ve Faktoring,83.25,3900.0,46.8,sanayi
+ULAS,Ulaşlar Turizm Yatırımları,Turizm,9.48,240.6,25.4,sanayi
+ULKER,Ülker Bisküvi,Gıda,64.35,23762.9,369.3,sanayi
+ULUFA,Ulusal Faktoring,Fin.Kiralama ve Faktoring,1.57,1695.6,1080.0,sanayi
+ULUSE,Ulusoy Elektrik,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,108.3,8664.0,80.0,sanayi
+ULUUN,Ulusoy Un,Gıda,5.77,4327.5,750.0,sanayi
+UNLU,Ünlü Yatırım Holding,Aracı Kurumlar,7.41,1302.2,175.7,sanayi
 USAK,Uşak Seramik,Seramik,0.29,710.5,2450.0,sanayi
-USHOL,Marka Yatırım Holding,Holdingler,45.5,955.0,21.0,sanayi
-VAKBN,Vakıfbank,Bankacılık,27.36,271299.6,9915.9,banka
-VAKFA,Vakıf Faktoring,Fin.Kiralama ve Faktoring,7.29,6561.0,900.0,sanayi
-VAKFN,Vakıf Fin. Kir.,Fin.Kiralama ve Faktoring,0.75,4500.0,6000.0,sanayi
-VAKKO,Vakko Tekstil,Perakande - Ticaret,39.48,6316.8,160.0,sanayi
-VANGD,Vanet Gıda Sanayi,Gıda,42.0,1050.0,25.0,sanayi
-VBTYZ,VBT Yazılım,Teknoloji,17.68,2068.6,117.0,sanayi
-VERTU,Verusatürk Girişim Sermayesi,Yatırım Ortaklıkları,25.48,1325.0,52.0,sanayi
-VERUS,Verusa Holding,Holdingler,490.0,34300.0,70.0,sanayi
-VESBE,Vestel Beyaz Esya,Dayanıklı Tüketim,3.1,4960.0,1600.0,sanayi
+USHOL,Marka Yatırım Holding,Holdingler,45.7,959.2,21.0,sanayi
+VAKBN,Vakıfbank,Bankacılık,27.52,272886.2,9915.9,banka
+VAKFA,Vakıf Faktoring,Fin.Kiralama ve Faktoring,7.49,6741.0,900.0,sanayi
+VAKFN,Vakıf Fin. Kir.,Fin.Kiralama ve Faktoring,0.78,4680.0,6000.0,sanayi
+VAKKO,Vakko Tekstil,Perakande - Ticaret,40.52,6483.2,160.0,sanayi
+VANGD,Vanet Gıda Sanayi,Gıda,45.8,1145.0,25.0,sanayi
+VBTYZ,VBT Yazılım,Teknoloji,17.64,2063.9,117.0,sanayi
+VERTU,Verusatürk Girişim Sermayesi,Yatırım Ortaklıkları,26.7,1388.4,52.0,sanayi
+VERUS,Verusa Holding,Holdingler,510.0,35700.0,70.0,sanayi
+VESBE,Vestel Beyaz Esya,Dayanıklı Tüketim,3.16,5056.0,1600.0,sanayi
 VESTL,Vestel Elektronik,Dayanıklı Tüketim,11.74,3938.3,335.5,sanayi
-VEYAS,Vangölü Enerj,Elektrik - Doğalgaz Dağıtım,82.0,46482.1,566.9,sanayi
-VKFYO,Vakıf YO,Yatırım Ortaklıkları,13.1,393.0,30.0,sanayi
-VKGYO,Vakıf GYO,GYO,1.38,6072.0,4400.0,sanayi
-VKING,Viking Kağıt,Kağıt Ürünleri,8.52,357.8,42.0,sanayi
-VRGYO,Vera GYO,GYO,0.79,647.8,820.0,sanayi
-VSNMD,Vişne Madencilik,Madencilik,16.21,2939.7,181.4,sanayi
-YAPRK,Yaprak Süt & Besi Çiftlikleri,Gıda,5.52,1646.1,298.2,sanayi
-YATAS,Yataş Yatak,Mobilya,18.27,2736.8,149.8,sanayi
-YAYLA,Yayla Enerji Uretim Turizm,Elektrik Üretim,7.01,349.6,49.9,sanayi
-YBTAS,Yibitaş İnş. Malzemeleri,İnşaat Malzemeleri,8.6,2580.0,300.0,sanayi
-YEOTK,YEO Teknoloji,İnşaat- Taahhüt,24.9,20667.0,830.0,sanayi
-YESIL,Yeşil Yatırım Holding,Holdingler,0.62,399.9,645.0,sanayi
-YGGYO,Yeni Gimat GYO,GYO,160.5,38828.2,241.9,sanayi
-YIGIT,Yiğit Akü,Otomotiv Parçası,12.1,3636.1,300.5,sanayi
-YKBNK,Yapı Kredi Bankası,Bankacılık,34.32,289902.8,8447.1,banka
-YKSLN,Yükselen Çelik,Demir-Çelik Temel,1.36,680.0,500.0,sanayi
+VEYAS,Vangölü Enerj,Elektrik - Doğalgaz Dağıtım,83.5,47332.4,566.9,sanayi
+VKFYO,Vakıf YO,Yatırım Ortaklıkları,13.35,400.5,30.0,sanayi
+VKGYO,Vakıf GYO,GYO,1.39,6116.0,4400.0,sanayi
+VKING,Viking Kağıt,Kağıt Ürünleri,8.8,369.6,42.0,sanayi
+VRGYO,Vera GYO,GYO,0.8,656.0,820.0,sanayi
+VSNMD,Vişne Madencilik,Madencilik,17.36,3148.2,181.4,sanayi
+YAPRK,Yaprak Süt & Besi Çiftlikleri,Gıda,5.73,1708.7,298.2,sanayi
+YATAS,Yataş Yatak,Mobilya,18.8,2816.2,149.8,sanayi
+YAYLA,Yayla Enerji Uretim Turizm,Elektrik Üretim,7.17,357.6,49.9,sanayi
+YBTAS,Yibitaş İnş. Malzemeleri,İnşaat Malzemeleri,8.65,2595.0,300.0,sanayi
+YEOTK,YEO Teknoloji,İnşaat- Taahhüt,25.72,21347.6,830.0,sanayi
+YESIL,Yeşil Yatırım Holding,Holdingler,0.68,438.6,645.0,sanayi
+YGGYO,Yeni Gimat GYO,GYO,162.9,39408.8,241.9,sanayi
+YIGIT,Yiğit Akü,Otomotiv Parçası,12.37,3717.2,300.5,sanayi
+YKBNK,Yapı Kredi Bankası,Bankacılık,34.56,291930.1,8447.1,banka
+YKSLN,Yükselen Çelik,Demir-Çelik Temel,1.4,700.0,500.0,sanayi
 YONGA,Yonga Mobilya Sanayi,Mobilya,24.24,407.2,16.8,sanayi
-YUNSA,Yünsa,Tekstil Entegre,6.29,3019.2,480.0,sanayi
-YYAPI,Yesil Yapi,İnşaat- Taahhüt,0.5,852.5,1705.0,sanayi
-YYLGD,Yayla Agro Gıda,Gıda,6.25,6793.6,1087.0,sanayi
-ZEDUR,Zedur Enerji,Elektrik Üretim,3.13,547.0,174.8,sanayi
-ZERGY,Zeray GYO,GYO,3.07,1921.8,626.0,sanayi
-ZGYO,Z GYO,GYO,11.18,2353.3,210.5,sanayi
-ZOREN,Zorlu Enerji,Elektrik Üretim,1.19,5950.0,5000.0,sanayi
-ZRGYO,Ziraat GYO,GYO,18.24,85611.6,4693.6,sanayi
+YUNSA,Yünsa,Tekstil Entegre,6.34,3043.2,480.0,sanayi
+YYAPI,Yesil Yapi,İnşaat- Taahhüt,0.55,937.8,1705.0,sanayi
+YYLGD,Yayla Agro Gıda,Gıda,6.39,6945.8,1087.0,sanayi
+ZEDUR,Zedur Enerji,Elektrik Üretim,3.14,548.7,174.8,sanayi
+ZERGY,Zeray GYO,GYO,3.2,2003.2,626.0,sanayi
+ZGYO,Z GYO,GYO,11.37,2393.3,210.5,sanayi
+ZOREN,Zorlu Enerji,Elektrik Üretim,1.24,6200.0,5000.0,sanayi
+ZRGYO,Ziraat GYO,GYO,17.32,81293.5,4693.6,sanayi
