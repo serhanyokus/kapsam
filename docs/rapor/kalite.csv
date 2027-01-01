@@ -12,13 +12,13 @@ AGESA,Agesa Hayat ve Emeklilik,Sigorta,
 AGHOL,Anadolu Grubu Holding,Holdingler,PARASAL0 PARASAL KUCULME PAHALI
 AGROT,Agrotech Yüksek Teknoloji,Diğer,ZARAR NAKIT- KUCULME
 AGYO,Atakule GYO,GYO,ZARAR KUCULME
-AHGAZ,Ahlatçı Doğalgaz,Elektrik - Doğalgaz Dağıtım,PAHALI
+AHGAZ,Ahlatçı Doğalgaz,Elektrik - Doğalgaz Dağıtım,PAHALI HABER-
 AHSGY,Ahes GYO,GYO,NAKIT- KUCULME
 AKBNK,Akbank,Bankacılık,
 AKCNS,Akçansa,Çimento,KUCULME
 AKENR,Akenerji,Elektrik Üretim,ZARAR PARASAL0 NAKIT- BORC KUCULME
 AKFGY,Akfen GYO,GYO,PARASAL0 PARASAL KUCULME
-AKFIS,Akfen İnşaat,İnşaat- Taahhüt,PAHALI
+AKFIS,Akfen İnşaat,İnşaat- Taahhüt,PAHALI HABER-
 AKFYE,Akfen Yenilenebilir Enerji,Elektrik Üretim,PARASAL KUCULME
 AKGRT,Aksigorta,Sigorta,
 AKHAN,Akhan Un,Gıda,ZARAR PARASAL0 NAKIT- BORC PARASAL
@@ -55,7 +55,7 @@ ARTMS,Artemis Halı,Tekstil Entegre,PARASAL0 PARASAL FDISI KUCULME SERBEST PAHAL
 ARZUM,Arzum Ev Aletleri,Dayanıklı Tüketim,ZARAR PARASAL0 KUCULME
 ASELS,Aselsan,Savunma,SERBEST
 ASGYO,Asce GYO,GYO,NAKIT- KUCULME
-ASTOR,Astor Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,SERBEST PAHALI
+ASTOR,Astor Enerji,Elektrik Enerji Ürt.Teçh/Tesis Kurulum,SERBEST PAHALI HABER-
 ASUZU,Anadolu Isuzu,Otomotiv,ZARAR PARASAL0 BORC SERBEST
 ATAGY,Ata GYO,GYO,ZARAR NAKIT- KUCULME
 ATAKP,Atakey Patates,Gıda,ZARAR KUCULME SERBEST
